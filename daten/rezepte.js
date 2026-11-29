@@ -3672,6 +3672,108 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "hot-toddy",
+  "name": "Hot Toddy",
+  "kategorie": "klassiker",
+  "glas": "Glas mit Henkel",
+  "technik": "Bauen",
+  "staerke": 2,
+  "zeit": 4,
+  "geschmack": [
+   "würzig",
+   "süß"
+  ],
+  "beschreibung": "Whisky mit Honig, Zitrone und heißem Wasser, dazu Nelke und Zimt: der wärmende Klassiker für kalte Winterabende.",
+  "garnitur": "Zitronenscheibe mit Nelken, Zimtstange",
+  "zutaten": [
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Whisky",
+    "v": 40
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Honig",
+    "v": 0
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Frischer Zitronensaft",
+    "v": 0
+   },
+   {
+    "m": 120,
+    "e": "ml",
+    "n": "Heißes Wasser",
+    "v": 0
+   },
+   {
+    "m": 3,
+    "e": "Stk",
+    "n": "Gewürznelken",
+    "v": 0,
+    "ml": 0
+   },
+   {
+    "m": 1,
+    "e": "Stk",
+    "n": "Zimtstange",
+    "v": 0,
+    "ml": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Glas mit heißem Wasser vorwärmen, dann ausleeren.",
+    "z": []
+   },
+   {
+    "t": "Honig und Zitronensaft ins Glas geben.",
+    "z": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Mit heißem Wasser aufgießen und umrühren, bis sich der Honig löst.",
+    "z": [
+     3
+    ]
+   },
+   {
+    "t": "Whisky dazugeben.",
+    "z": [
+     0
+    ]
+   },
+   {
+    "t": "Zitronenscheibe mit Nelken spicken, mit der Zimtstange ins Glas geben.",
+    "z": [
+     4,
+     5
+    ]
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "wuerzig": 3,
+   "suess": 2,
+   "sauer": 1
+  },
+  "basis": [
+   "whiskey"
+  ],
+  "stil": [
+   "klassiker"
+  ]
+ },
+ {
   "id": "espresso-martini",
   "name": "Espresso Martini",
   "kategorie": "modern",
@@ -5446,6 +5548,106 @@ window.REZEPTE = [
   },
   "basis": [
    "gin"
+  ],
+  "stil": [
+   "modern"
+  ]
+ },
+ {
+  "id": "pornstar-martini",
+  "name": "Pornstar Martini",
+  "kategorie": "modern",
+  "glas": "Cocktailschale",
+  "technik": "Shaken",
+  "staerke": 3,
+  "zeit": 4,
+  "geschmack": [
+   "fruchtig",
+   "süß"
+  ],
+  "beschreibung": "Vanillewodka mit Maracuja und Limette, dazu ein Gläschen Prosecco: der fruchtige Londoner Bar-Hit der 2000er.",
+  "garnitur": "Halbe Maracuja, Prosecco als Shot daneben",
+  "zutaten": [
+   {
+    "m": 50,
+    "e": "ml",
+    "n": "Vanillewodka",
+    "v": 37.5
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Maracujalikör",
+    "v": 20
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Frischer Limettensaft",
+    "v": 0
+   },
+   {
+    "m": 10,
+    "e": "ml",
+    "n": "Vanillesirup",
+    "v": 0
+   },
+   {
+    "m": 0.5,
+    "e": "Stk",
+    "n": "Maracuja (Fruchtfleisch)",
+    "v": 0,
+    "ml": 15
+   },
+   {
+    "m": 60,
+    "e": "ml",
+    "n": "Prosecco (separat)",
+    "v": 11
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Cocktailschale kühlen.",
+    "z": []
+   },
+   {
+    "t": "Fruchtfleisch einer halben Maracuja mit Wodka, Maracujalikör, Limettensaft und Vanillesirup in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "t": "Mit Eis füllen und kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "Doppelt in die gekühlte Schale abseihen.",
+    "z": []
+   },
+   {
+    "t": "Mit der anderen Maracuja-Hälfte garnieren und den Prosecco in einem kleinen Glas dazu servieren.",
+    "z": [
+     5
+    ]
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Moderner Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 3,
+   "suess": 2,
+   "sauer": 2
+  },
+  "basis": [
+   "wodka",
+   "schaumwein"
   ],
   "stil": [
    "modern"
@@ -8390,6 +8592,93 @@ window.REZEPTE = [
   },
   "basis": [
    "wodka"
+  ],
+  "stil": [
+   "longdrink",
+   "exotisch"
+  ]
+ },
+ {
+  "id": "el-diablo",
+  "name": "El Diablo",
+  "kategorie": "longdrink",
+  "glas": "Highball",
+  "technik": "Bauen",
+  "staerke": 2,
+  "zeit": 2,
+  "geschmack": [
+   "würzig",
+   "fruchtig"
+  ],
+  "beschreibung": "Tequila, Cassis und Limette mit scharfem Ginger Beer: beerig, würzig und mit teuflisch roter Farbe.",
+  "garnitur": "Limettenspalte",
+  "zutaten": [
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Tequila Reposado",
+    "v": 40
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Crème de Cassis",
+    "v": 15
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Frischer Limettensaft",
+    "v": 0
+   },
+   {
+    "m": 100,
+    "e": "ml",
+    "n": "Ginger Beer",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Highball-Glas mit Eiswürfeln füllen.",
+    "z": []
+   },
+   {
+    "t": "Tequila und Limettensaft hineingeben.",
+    "z": [
+     0,
+     2
+    ]
+   },
+   {
+    "t": "Mit Ginger Beer auffüllen.",
+    "z": [
+     3
+    ]
+   },
+   {
+    "t": "Crème de Cassis langsam darüberträufeln, damit sie nach unten sinkt.",
+    "z": [
+     1
+    ]
+   },
+   {
+    "t": "Mit einer Limettenspalte garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "wuerzig": 3,
+   "fruchtig": 2,
+   "sauer": 1,
+   "suess": 1
+  },
+  "basis": [
+   "tequila"
   ],
   "stil": [
    "longdrink",
