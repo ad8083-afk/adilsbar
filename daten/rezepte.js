@@ -3774,6 +3774,109 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "gluehwein",
+  "name": "Glühwein",
+  "kategorie": "klassiker",
+  "glas": "Glühweinbecher",
+  "technik": "Bauen",
+  "staerke": 1,
+  "zeit": 10,
+  "geschmack": [
+   "würzig",
+   "süß"
+  ],
+  "beschreibung": "Rotwein mit Orange, Zimt, Nelken und Sternanis sanft erhitzt: der Duft des Weihnachtsmarkts im Becher.",
+  "garnitur": "Orangenscheibe und Zimtstange",
+  "zutaten": [
+   {
+    "m": 200,
+    "e": "ml",
+    "n": "Trockener Rotwein",
+    "v": 13
+   },
+   {
+    "m": 1,
+    "e": "Scheibe",
+    "n": "Bio-Orange",
+    "v": 0,
+    "ml": 0
+   },
+   {
+    "m": 1,
+    "e": "Stk",
+    "n": "Zimtstange",
+    "v": 0,
+    "ml": 0
+   },
+   {
+    "m": 3,
+    "e": "Stk",
+    "n": "Gewürznelken",
+    "v": 0,
+    "ml": 0
+   },
+   {
+    "m": 1,
+    "e": "Stk",
+    "n": "Sternanis",
+    "v": 0,
+    "ml": 0
+   },
+   {
+    "m": 1,
+    "e": "EL",
+    "n": "Zucker oder Honig",
+    "v": 0,
+    "ml": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Rotwein in einen Topf gießen.",
+    "z": [
+     0
+    ]
+   },
+   {
+    "t": "Orangenscheibe, Zimt, Nelken, Sternanis und Zucker dazugeben.",
+    "z": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   {
+    "t": "Langsam erhitzen, aber nicht kochen lassen, sonst verfliegen Alkohol und Aroma.",
+    "z": []
+   },
+   {
+    "t": "Etwa 10 Minuten ziehen lassen.",
+    "z": []
+   },
+   {
+    "t": "In vorgewärmte Becher gießen und mit Orangenscheibe und Zimtstange servieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Traditionelles Rezept, Mengen redaktionell festgelegt. Der Alkoholgehalt bleibt beim sanften Erhitzen weitgehend erhalten.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "wuerzig": 3,
+   "suess": 2,
+   "fruchtig": 2
+  },
+  "basis": [
+   "wein"
+  ],
+  "stil": [
+   "klassiker"
+  ]
+ },
+ {
   "id": "espresso-martini",
   "name": "Espresso Martini",
   "kategorie": "modern",
@@ -7017,6 +7120,99 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "hurricane",
+  "name": "Hurricane",
+  "kategorie": "exotisch",
+  "glas": "Hurricane-Glas",
+  "technik": "Shaken",
+  "staerke": 3,
+  "zeit": 3,
+  "geschmack": [
+   "fruchtig",
+   "süß"
+  ],
+  "beschreibung": "Weißer und dunkler Rum mit Maracuja, Orange, Limette und Grenadine: der kräftige Party-Klassiker aus New Orleans.",
+  "garnitur": "Orangenscheibe und Cocktailkirsche",
+  "zutaten": [
+   {
+    "m": 50,
+    "e": "ml",
+    "n": "Weißer Rum",
+    "v": 40
+   },
+   {
+    "m": 50,
+    "e": "ml",
+    "n": "Dunkler Rum",
+    "v": 40
+   },
+   {
+    "m": 50,
+    "e": "ml",
+    "n": "Maracujasaft",
+    "v": 0
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Orangensaft",
+    "v": 0
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Frischer Limettensaft",
+    "v": 0
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Grenadine",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Hurricane-Glas mit Eiswürfeln füllen.",
+    "z": []
+   },
+   {
+    "t": "Beide Rumsorten, Maracujasaft, Orangensaft, Limettensaft und Grenadine in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   {
+    "t": "Mit Eis füllen und kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "Ins Glas auf das Eis abseihen und mit Orangenscheibe und Kirsche garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 3,
+   "suess": 3,
+   "sauer": 1
+  },
+  "basis": [
+   "rum"
+  ],
+  "stil": [
+   "exotisch"
+  ]
+ },
+ {
   "id": "mojito",
   "name": "Mojito",
   "kategorie": "longdrink",
@@ -8683,6 +8879,72 @@ window.REZEPTE = [
   "stil": [
    "longdrink",
    "exotisch"
+  ]
+ },
+ {
+  "id": "gin-tonic",
+  "name": "Gin Tonic",
+  "kategorie": "longdrink",
+  "glas": "Ballonglas oder Highball",
+  "technik": "Bauen",
+  "staerke": 2,
+  "zeit": 2,
+  "geschmack": [
+   "herb",
+   "frisch"
+  ],
+  "beschreibung": "Gin und Tonic Water auf viel Eis mit einer Zitrusscheibe: herb, prickelnd und der meistbestellte Longdrink überhaupt.",
+  "garnitur": "Limetten- oder Gurkenscheibe",
+  "zutaten": [
+   {
+    "m": 50,
+    "e": "ml",
+    "n": "Gin",
+    "v": 40
+   },
+   {
+    "m": 150,
+    "e": "ml",
+    "n": "Tonic Water, gut gekühlt",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Glas randvoll mit Eiswürfeln füllen.",
+    "z": []
+   },
+   {
+    "t": "Gin eingießen.",
+    "z": [
+     0
+    ]
+   },
+   {
+    "t": "Tonic Water langsam am Barlöffel entlang dazugießen, damit die Kohlensäure bleibt.",
+    "z": [
+     1
+    ]
+   },
+   {
+    "t": "Einmal kurz umrühren und mit einer Limetten- oder Gurkenscheibe garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "herb": 3,
+   "bitter": 2,
+   "sauer": 1
+  },
+  "basis": [
+   "gin"
+  ],
+  "stil": [
+   "longdrink"
   ]
  },
  {
