@@ -3877,6 +3877,105 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "eggnog",
+  "name": "Eggnog",
+  "kategorie": "klassiker",
+  "glas": "Punschglas oder Tumbler",
+  "technik": "Shaken",
+  "staerke": 2,
+  "zeit": 4,
+  "geschmack": [
+   "cremig",
+   "süß"
+  ],
+  "beschreibung": "Brandy und Rum mit Milch, Sahne, Ei und Zucker, mit Muskat bestäubt: der cremige Wintertrunk aus der Weihnachtszeit.",
+  "garnitur": "Frisch geriebene Muskatnuss",
+  "zutaten": [
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Brandy",
+    "v": 40
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Dunkler Rum",
+    "v": 40
+   },
+   {
+    "m": 60,
+    "e": "ml",
+    "n": "Vollmilch",
+    "v": 0
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Sahne",
+    "v": 0
+   },
+   {
+    "m": 1,
+    "e": "Stk",
+    "n": "Frisches Ei",
+    "v": 0,
+    "ml": 50
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Zuckersirup",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Brandy, Rum, Milch, Sahne, Ei und Zuckersirup in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   {
+    "t": "Zuerst ohne Eis kräftig shaken, damit sich alles cremig verbindet.",
+    "z": []
+   },
+   {
+    "t": "Eis hinzufügen und nochmals kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "Ins Glas abseihen.",
+    "z": []
+   },
+   {
+    "t": "Etwas Muskatnuss darüberreiben.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Traditionelles Rezept, Mengen redaktionell festgelegt. Enthält rohes Ei.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "cremig": 3,
+   "suess": 2,
+   "wuerzig": 1
+  },
+  "basis": [
+   "brandy",
+   "rum"
+  ],
+  "stil": [
+   "klassiker"
+  ]
+ },
+ {
   "id": "espresso-martini",
   "name": "Espresso Martini",
   "kategorie": "modern",
@@ -5750,6 +5849,82 @@ window.REZEPTE = [
   },
   "basis": [
    "wodka",
+   "schaumwein"
+  ],
+  "stil": [
+   "modern"
+  ]
+ },
+ {
+  "id": "negroni-sbagliato",
+  "name": "Negroni Sbagliato",
+  "kategorie": "modern",
+  "glas": "Tumbler (Rocks)",
+  "technik": "Bauen",
+  "staerke": 2,
+  "zeit": 2,
+  "geschmack": [
+   "bitter",
+   "frisch"
+  ],
+  "beschreibung": "Campari und roter Wermut, aufgefüllt mit Prosecco statt Gin: der „falsche“ Negroni aus Mailand, leichter und prickelnd.",
+  "garnitur": "Orangenscheibe",
+  "zutaten": [
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Campari",
+    "v": 25
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Roter Wermut",
+    "v": 16
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Prosecco",
+    "v": 11
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Tumbler mit Eiswürfeln füllen.",
+    "z": []
+   },
+   {
+    "t": "Campari und Wermut eingießen.",
+    "z": [
+     0,
+     1
+    ]
+   },
+   {
+    "t": "Mit Prosecco auffüllen.",
+    "z": [
+     2
+    ]
+   },
+   {
+    "t": "Einmal sanft umrühren und mit einer Orangenscheibe garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannte Negroni-Variante außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "bitter": 3,
+   "suess": 1,
+   "herb": 1,
+   "fruchtig": 1
+  },
+  "basis": [
+   "bitter",
+   "wermut",
    "schaumwein"
   ],
   "stil": [
@@ -10194,6 +10369,110 @@ window.REZEPTE = [
   "stil": [
    "alkoholfrei",
    "exotisch"
+  ]
+ },
+ {
+  "id": "kinderpunsch",
+  "name": "Kinderpunsch",
+  "kategorie": "alkoholfrei",
+  "glas": "Glühweinbecher",
+  "technik": "Bauen",
+  "staerke": 0,
+  "zeit": 10,
+  "geschmack": [
+   "fruchtig",
+   "würzig"
+  ],
+  "beschreibung": "Früchtetee mit Orangen- und Apfelsaft, Zimt, Nelken und Sternanis heiß serviert: der alkoholfreie Weihnachtsmarkt-Klassiker.",
+  "garnitur": "Orangenscheibe und Zimtstange",
+  "zutaten": [
+   {
+    "m": 100,
+    "e": "ml",
+    "n": "Früchtetee (Hagebutte/Hibiskus), heiß",
+    "v": 0
+   },
+   {
+    "m": 60,
+    "e": "ml",
+    "n": "Orangensaft",
+    "v": 0
+   },
+   {
+    "m": 60,
+    "e": "ml",
+    "n": "Apfelsaft",
+    "v": 0
+   },
+   {
+    "m": 1,
+    "e": "Stk",
+    "n": "Zimtstange",
+    "v": 0,
+    "ml": 0
+   },
+   {
+    "m": 2,
+    "e": "Stk",
+    "n": "Gewürznelken",
+    "v": 0,
+    "ml": 0
+   },
+   {
+    "m": 1,
+    "e": "Stk",
+    "n": "Sternanis",
+    "v": 0,
+    "ml": 0
+   },
+   {
+    "m": 1,
+    "e": "TL",
+    "n": "Honig",
+    "v": 0,
+    "ml": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Früchtetee, Orangen- und Apfelsaft in einen Topf geben.",
+    "z": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Zimt, Nelken, Sternanis und Honig dazugeben.",
+    "z": [
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "t": "Langsam erhitzen und etwa 10 Minuten ziehen lassen, nicht kochen.",
+    "z": []
+   },
+   {
+    "t": "In vorgewärmte Becher gießen und mit Orangenscheibe und Zimtstange servieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Alkoholfreies Traditionsrezept, Mengen redaktionell festgelegt.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 3,
+   "wuerzig": 2,
+   "suess": 2,
+   "sauer": 1
+  },
+  "basis": [],
+  "stil": [
+   "alkoholfrei"
   ]
  }
 ];
