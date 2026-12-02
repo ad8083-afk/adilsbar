@@ -3976,6 +3976,78 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "jack-rose",
+  "name": "Jack Rose",
+  "kategorie": "klassiker",
+  "glas": "Cocktailschale",
+  "technik": "Shaken",
+  "staerke": 3,
+  "zeit": 3,
+  "geschmack": [
+   "fruchtig",
+   "sauer"
+  ],
+  "beschreibung": "Apfelbrand mit Grenadine und Zitrone: rosig, apfelig und ein Klassiker aus den 1920er-Jahren.",
+  "garnitur": "Apfelscheibe (optional)",
+  "zutaten": [
+   {
+    "m": 50,
+    "e": "ml",
+    "n": "Calvados oder Applejack",
+    "v": 40
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Grenadine",
+    "v": 0
+   },
+   {
+    "m": 20,
+    "e": "ml",
+    "n": "Frischer Zitronensaft",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Cocktailschale kühlen.",
+    "z": []
+   },
+   {
+    "t": "Apfelbrand, Grenadine und Zitronensaft in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Mit Eis füllen und kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "In die gekühlte Schale abseihen.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 3,
+   "sauer": 2,
+   "suess": 2
+  },
+  "basis": [
+   "brandy"
+  ],
+  "stil": [
+   "klassiker"
+  ]
+ },
+ {
   "id": "espresso-martini",
   "name": "Espresso Martini",
   "kategorie": "modern",
@@ -5932,6 +6004,79 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "gold-rush",
+  "name": "Gold Rush",
+  "kategorie": "modern",
+  "glas": "Tumbler (Rocks)",
+  "technik": "Shaken",
+  "staerke": 3,
+  "zeit": 3,
+  "geschmack": [
+   "süß",
+   "sauer"
+  ],
+  "beschreibung": "Bourbon, Honigsirup und Zitrone: ein Whiskey Sour mit Honig statt Zucker, rund und goldgelb.",
+  "garnitur": "Zitronenzeste",
+  "zutaten": [
+   {
+    "m": 60,
+    "e": "ml",
+    "n": "Bourbon",
+    "v": 40
+   },
+   {
+    "m": 22.5,
+    "e": "ml",
+    "n": "Honigsirup",
+    "v": 0
+   },
+   {
+    "m": 22.5,
+    "e": "ml",
+    "n": "Frischer Zitronensaft",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Tumbler mit einem großen Eiswürfel füllen.",
+    "z": []
+   },
+   {
+    "t": "Bourbon, Honigsirup und Zitronensaft in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Mit Eis füllen und kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "Ins Glas auf das Eis abseihen und mit Zitronenzeste garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Moderner Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "suess": 2,
+   "sauer": 2,
+   "herb": 1,
+   "wuerzig": 1
+  },
+  "basis": [
+   "whiskey"
+  ],
+  "stil": [
+   "modern"
+  ]
+ },
+ {
   "id": "pina-colada",
   "name": "Piña Colada",
   "kategorie": "exotisch",
@@ -7379,6 +7524,90 @@ window.REZEPTE = [
    "fruchtig": 3,
    "suess": 3,
    "sauer": 1
+  },
+  "basis": [
+   "rum"
+  ],
+  "stil": [
+   "exotisch"
+  ]
+ },
+ {
+  "id": "painkiller",
+  "name": "Painkiller",
+  "kategorie": "exotisch",
+  "glas": "Tumbler oder Tiki-Becher",
+  "technik": "Shaken",
+  "staerke": 2,
+  "zeit": 3,
+  "geschmack": [
+   "cremig",
+   "fruchtig"
+  ],
+  "beschreibung": "Dunkler Rum mit Ananas, Orange und Kokoscreme, Muskat obendrauf: der Karibik-Klassiker von den Britischen Jungferninseln.",
+  "garnitur": "Frisch geriebene Muskatnuss und Ananasstück",
+  "zutaten": [
+   {
+    "m": 60,
+    "e": "ml",
+    "n": "Dunkler Rum",
+    "v": 40
+   },
+   {
+    "m": 120,
+    "e": "ml",
+    "n": "Ananassaft",
+    "v": 0
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Orangensaft",
+    "v": 0
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Kokoscreme",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Glas mit crushed Eis füllen.",
+    "z": []
+   },
+   {
+    "t": "Rum, Ananassaft, Orangensaft und Kokoscreme in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "t": "Mit Eis füllen und kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "Ins Glas gießen.",
+    "z": []
+   },
+   {
+    "t": "Muskatnuss darüberreiben und mit Ananas garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Tiki-Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "cremig": 2,
+   "fruchtig": 3,
+   "suess": 2,
+   "wuerzig": 1
   },
   "basis": [
    "rum"
