@@ -4048,6 +4048,94 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "whiskey-smash",
+  "name": "Whiskey Smash",
+  "kategorie": "klassiker",
+  "glas": "Tumbler (Rocks)",
+  "technik": "Shaken",
+  "staerke": 3,
+  "zeit": 4,
+  "geschmack": [
+   "frisch",
+   "sauer"
+  ],
+  "beschreibung": "Bourbon mit angedrückter Zitrone, Minze und Zucker auf crushed Eis: frisch, kräuterig und ein Vorfahre des Mojito-Gefühls im Whiskey-Glas.",
+  "garnitur": "Minzzweig",
+  "zutaten": [
+   {
+    "m": 0.5,
+    "e": "Stk",
+    "n": "Zitrone, in Viertel geschnitten",
+    "v": 0,
+    "ml": 15
+   },
+   {
+    "m": 6,
+    "e": "Blätter",
+    "n": "Frische Minze",
+    "v": 0,
+    "ml": 0
+   },
+   {
+    "m": 20,
+    "e": "ml",
+    "n": "Zuckersirup",
+    "v": 0
+   },
+   {
+    "m": 60,
+    "e": "ml",
+    "n": "Bourbon",
+    "v": 40
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Zitronenviertel im Shaker kräftig andrücken.",
+    "z": [
+     0
+    ]
+   },
+   {
+    "t": "Minze und Zuckersirup dazugeben und sanft andrücken.",
+    "z": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Bourbon und Eis dazugeben und kräftig shaken.",
+    "z": [
+     3
+    ]
+   },
+   {
+    "t": "Doppelt in einen Tumbler auf crushed Eis abseihen.",
+    "z": []
+   },
+   {
+    "t": "Mit einem Minzzweig garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "sauer": 2,
+   "wuerzig": 2,
+   "suess": 2,
+   "herb": 1
+  },
+  "basis": [
+   "whiskey"
+  ],
+  "stil": [
+   "klassiker"
+  ]
+ },
+ {
   "id": "espresso-martini",
   "name": "Espresso Martini",
   "kategorie": "modern",
@@ -6074,6 +6162,92 @@ window.REZEPTE = [
   ],
   "stil": [
    "modern"
+  ]
+ },
+ {
+  "id": "air-mail",
+  "name": "Air Mail",
+  "kategorie": "modern",
+  "glas": "Sektflöte",
+  "technik": "Shaken",
+  "staerke": 2,
+  "zeit": 3,
+  "geschmack": [
+   "frisch",
+   "süß"
+  ],
+  "beschreibung": "Goldener Rum mit Limette und Honig, aufgefüllt mit Champagner: wie ein prickelnder Daiquiri mit Honignote.",
+  "garnitur": "Limettenzeste",
+  "zutaten": [
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Goldener Rum",
+    "v": 40
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Frischer Limettensaft",
+    "v": 0
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Honigsirup",
+    "v": 0
+   },
+   {
+    "m": 60,
+    "e": "ml",
+    "n": "Champagner oder trockener Sekt",
+    "v": 12
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Sektflöte kühlen.",
+    "z": []
+   },
+   {
+    "t": "Rum, Limettensaft und Honigsirup in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Mit Eis füllen und kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "In die gekühlte Flöte abseihen.",
+    "z": []
+   },
+   {
+    "t": "Mit Champagner auffüllen und mit Limettenzeste garnieren.",
+    "z": [
+     3
+    ]
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "sauer": 2,
+   "suess": 2,
+   "fruchtig": 1
+  },
+  "basis": [
+   "rum",
+   "schaumwein"
+  ],
+  "stil": [
+   "modern",
+   "exotisch"
   ]
  },
  {
@@ -9349,6 +9523,90 @@ window.REZEPTE = [
   ],
   "stil": [
    "longdrink"
+  ]
+ },
+ {
+  "id": "batanga",
+  "name": "Batanga",
+  "kategorie": "longdrink",
+  "glas": "Highball",
+  "technik": "Bauen",
+  "staerke": 2,
+  "zeit": 2,
+  "geschmack": [
+   "salzig",
+   "frisch"
+  ],
+  "beschreibung": "Tequila mit Limette und Cola im Glas mit Salzrand: der einfache, kultige Longdrink aus Tequila in Mexiko.",
+  "garnitur": "Salzrand und Limettenspalte",
+  "zutaten": [
+   {
+    "m": 1,
+    "e": "Prise",
+    "n": "Salz für den Rand",
+    "v": 0,
+    "ml": 0
+   },
+   {
+    "m": 50,
+    "e": "ml",
+    "n": "Tequila Blanco",
+    "v": 40
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Frischer Limettensaft",
+    "v": 0
+   },
+   {
+    "m": 120,
+    "e": "ml",
+    "n": "Cola",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Glasrand mit Limette befeuchten und in Salz tauchen.",
+    "z": [
+     0
+    ]
+   },
+   {
+    "t": "Glas mit Eiswürfeln füllen.",
+    "z": []
+   },
+   {
+    "t": "Tequila und Limettensaft hineingeben.",
+    "z": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Mit Cola auffüllen, kurz umrühren und mit einer Limettenspalte garnieren.",
+    "z": [
+     3
+    ]
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "salzig": 2,
+   "suess": 2,
+   "sauer": 1,
+   "herb": 1
+  },
+  "basis": [
+   "tequila"
+  ],
+  "stil": [
+   "longdrink",
+   "exotisch"
   ]
  },
  {
