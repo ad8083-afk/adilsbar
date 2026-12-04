@@ -6251,6 +6251,81 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "mezcal-negroni",
+  "name": "Mezcal Negroni",
+  "kategorie": "modern",
+  "glas": "Tumbler (Rocks)",
+  "technik": "Rühren",
+  "staerke": 4,
+  "zeit": 3,
+  "geschmack": [
+   "rauchig",
+   "bitter"
+  ],
+  "beschreibung": "Der Negroni mit Mezcal statt Gin: bittersüß wie das Original, dazu ein rauchiger Hauch.",
+  "garnitur": "Orangenzeste",
+  "zutaten": [
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Mezcal",
+    "v": 40
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Campari",
+    "v": 25
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Roter Wermut",
+    "v": 16
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Rührglas mit Eis füllen.",
+    "z": []
+   },
+   {
+    "t": "Mezcal, Campari und Wermut dazugeben.",
+    "z": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Etwa 20 Sekunden rühren.",
+    "z": []
+   },
+   {
+    "t": "In einen Tumbler auf frisches Eis abseihen und mit Orangenzeste garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannte Negroni-Variante außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "rauchig": 2,
+   "bitter": 3,
+   "suess": 1,
+   "herb": 2
+  },
+  "basis": [
+   "mezcal",
+   "bitter",
+   "wermut"
+  ],
+  "stil": [
+   "modern"
+  ]
+ },
+ {
   "id": "pina-colada",
   "name": "Piña Colada",
   "kategorie": "exotisch",
@@ -7782,6 +7857,87 @@ window.REZEPTE = [
    "fruchtig": 3,
    "suess": 2,
    "wuerzig": 1
+  },
+  "basis": [
+   "rum"
+  ],
+  "stil": [
+   "exotisch"
+  ]
+ },
+ {
+  "id": "corn-n-oil",
+  "name": "Corn 'n' Oil",
+  "kategorie": "exotisch",
+  "glas": "Tumbler (Rocks)",
+  "technik": "Bauen",
+  "staerke": 4,
+  "zeit": 2,
+  "geschmack": [
+   "würzig",
+   "süß"
+  ],
+  "beschreibung": "Dunkler Rum mit Falernum, Limette und Bitters: ein Klassiker aus Barbados, dicht, würzig und nach Nelke duftend.",
+  "garnitur": "Limettenspalte",
+  "zutaten": [
+   {
+    "m": 60,
+    "e": "ml",
+    "n": "Dunkler Rum (Blackstrap)",
+    "v": 40
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Falernum",
+    "v": 11
+   },
+   {
+    "m": 7.5,
+    "e": "ml",
+    "n": "Frischer Limettensaft",
+    "v": 0
+   },
+   {
+    "m": 2,
+    "e": "Dash",
+    "n": "Angostura Bitters",
+    "v": 44.7,
+    "ml": 0.4
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Tumbler mit Eiswürfeln füllen.",
+    "z": []
+   },
+   {
+    "t": "Rum, Falernum, Limettensaft und Bitters direkt ins Glas geben.",
+    "z": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "t": "Gut umrühren.",
+    "z": []
+   },
+   {
+    "t": "Mit einer Limettenspalte garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "wuerzig": 3,
+   "suess": 2,
+   "herb": 1,
+   "sauer": 1
   },
   "basis": [
    "rum"
@@ -10956,6 +11112,87 @@ window.REZEPTE = [
    "wuerzig": 2,
    "suess": 2,
    "sauer": 1
+  },
+  "basis": [],
+  "stil": [
+   "alkoholfrei"
+  ]
+ },
+ {
+  "id": "virgin-strawberry-daiquiri",
+  "name": "Virgin Strawberry Daiquiri",
+  "kategorie": "alkoholfrei",
+  "glas": "Cocktailschale oder Margaritaglas",
+  "technik": "Mixen",
+  "staerke": 0,
+  "zeit": 3,
+  "geschmack": [
+   "fruchtig",
+   "süß"
+  ],
+  "beschreibung": "Frische Erdbeeren, Limette und Zucker mit Eis püriert: fruchtig-kalt wie ein Sommertag, ganz ohne Alkohol.",
+  "garnitur": "Erdbeere am Glasrand",
+  "zutaten": [
+   {
+    "m": 6,
+    "e": "Stk",
+    "n": "Erdbeeren",
+    "v": 0,
+    "ml": 90
+   },
+   {
+    "m": 25,
+    "e": "ml",
+    "n": "Frischer Limettensaft",
+    "v": 0
+   },
+   {
+    "m": 20,
+    "e": "ml",
+    "n": "Zuckersirup",
+    "v": 0
+   },
+   {
+    "m": 1,
+    "e": "Handvoll",
+    "n": "Eiswürfel",
+    "v": 0,
+    "ml": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Erdbeeren waschen und den Strunk entfernen.",
+    "z": [
+     0
+    ]
+   },
+   {
+    "t": "Erdbeeren, Limettensaft, Zuckersirup und Eis in den Mixer geben.",
+    "z": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "t": "Fein pürieren, bis alles cremig ist.",
+    "z": []
+   },
+   {
+    "t": "Ins Glas füllen und mit einer Erdbeere garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Alkoholfreie Variante nach gängigem Standardrezept, Mengen redaktionell festgelegt.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 3,
+   "suess": 2,
+   "sauer": 2
   },
   "basis": [],
   "stil": [
