@@ -4136,6 +4136,84 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "rob-roy",
+  "name": "Rob Roy",
+  "kategorie": "klassiker",
+  "glas": "Cocktailschale",
+  "technik": "Rühren",
+  "staerke": 4,
+  "zeit": 3,
+  "geschmack": [
+   "herb",
+   "würzig"
+  ],
+  "beschreibung": "Der Manhattan mit Scotch statt Rye: Scotch Whisky, roter Wermut und Bitters, rund und leicht malzig.",
+  "garnitur": "Cocktailkirsche",
+  "zutaten": [
+   {
+    "m": 50,
+    "e": "ml",
+    "n": "Blended Scotch Whisky",
+    "v": 40
+   },
+   {
+    "m": 20,
+    "e": "ml",
+    "n": "Roter Wermut",
+    "v": 16
+   },
+   {
+    "m": 2,
+    "e": "Dash",
+    "n": "Angostura Bitters",
+    "v": 44.7,
+    "ml": 0.4
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Cocktailschale kühlen.",
+    "z": []
+   },
+   {
+    "t": "Rührglas mit Eis füllen.",
+    "z": []
+   },
+   {
+    "t": "Scotch, Wermut und Bitters dazugeben.",
+    "z": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Etwa 20 Sekunden rühren.",
+    "z": []
+   },
+   {
+    "t": "In die gekühlte Schale abseihen und mit einer Kirsche garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "herb": 3,
+   "wuerzig": 2,
+   "suess": 1,
+   "rauchig": 1
+  },
+  "basis": [
+   "whiskey"
+  ],
+  "stil": [
+   "klassiker"
+  ]
+ },
+ {
   "id": "espresso-martini",
   "name": "Espresso Martini",
   "kategorie": "modern",
@@ -6323,6 +6401,93 @@ window.REZEPTE = [
   ],
   "stil": [
    "modern"
+  ]
+ },
+ {
+  "id": "oaxaca-old-fashioned",
+  "name": "Oaxaca Old Fashioned",
+  "kategorie": "modern",
+  "glas": "Tumbler (Rocks)",
+  "technik": "Rühren",
+  "staerke": 5,
+  "zeit": 3,
+  "geschmack": [
+   "rauchig",
+   "herb"
+  ],
+  "beschreibung": "Reposado-Tequila und Mezcal mit Agavensirup und Bitters: ein Old Fashioned aus Agave, rauchig und tief.",
+  "garnitur": "Abgeflämmte Orangenzeste",
+  "zutaten": [
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Tequila Reposado",
+    "v": 40
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Mezcal",
+    "v": 40
+   },
+   {
+    "m": 5,
+    "e": "ml",
+    "n": "Agavensirup",
+    "v": 0
+   },
+   {
+    "m": 2,
+    "e": "Dash",
+    "n": "Angostura Bitters",
+    "v": 44.7,
+    "ml": 0.4
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Rührglas mit Eis füllen.",
+    "z": []
+   },
+   {
+    "t": "Tequila, Mezcal, Agavensirup und Bitters dazugeben.",
+    "z": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "t": "Etwa 20 Sekunden rühren.",
+    "z": []
+   },
+   {
+    "t": "In einen Tumbler auf einen großen Eiswürfel abseihen.",
+    "z": []
+   },
+   {
+    "t": "Orangenzeste über einer Flamme ausdrücken und hineingeben.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Moderner Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "rauchig": 2,
+   "herb": 3,
+   "wuerzig": 2,
+   "suess": 1
+  },
+  "basis": [
+   "tequila",
+   "mezcal"
+  ],
+  "stil": [
+   "modern",
+   "exotisch"
   ]
  },
  {
@@ -9763,6 +9928,79 @@ window.REZEPTE = [
   "stil": [
    "longdrink",
    "exotisch"
+  ]
+ },
+ {
+  "id": "gin-rickey",
+  "name": "Gin Rickey",
+  "kategorie": "longdrink",
+  "glas": "Highball",
+  "technik": "Bauen",
+  "staerke": 2,
+  "zeit": 2,
+  "geschmack": [
+   "sauer",
+   "frisch"
+  ],
+  "beschreibung": "Gin, frische Limette und Soda, ganz ohne Zucker: trocken, spritzig und eine echte Erfrischung.",
+  "garnitur": "Limettenhälfte im Glas",
+  "zutaten": [
+   {
+    "m": 50,
+    "e": "ml",
+    "n": "Gin",
+    "v": 40
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Frischer Limettensaft",
+    "v": 0
+   },
+   {
+    "m": 120,
+    "e": "ml",
+    "n": "Sodawasser",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Highball-Glas mit Eiswürfeln füllen.",
+    "z": []
+   },
+   {
+    "t": "Limettensaft hineinpressen und die ausgepresste Hälfte ins Glas geben.",
+    "z": [
+     1
+    ]
+   },
+   {
+    "t": "Gin dazugießen.",
+    "z": [
+     0
+    ]
+   },
+   {
+    "t": "Mit Sodawasser auffüllen und kurz umrühren.",
+    "z": [
+     2
+    ]
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "sauer": 3,
+   "herb": 2
+  },
+  "basis": [
+   "gin"
+  ],
+  "stil": [
+   "longdrink"
   ]
  },
  {
