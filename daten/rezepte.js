@@ -4214,6 +4214,79 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "brown-derby",
+  "name": "Brown Derby",
+  "kategorie": "klassiker",
+  "glas": "Cocktailschale",
+  "technik": "Shaken",
+  "staerke": 3,
+  "zeit": 3,
+  "geschmack": [
+   "fruchtig",
+   "herb"
+  ],
+  "beschreibung": "Bourbon, Grapefruit und Honig: ein Hollywood-Klassiker der 1930er, herb-fruchtig und rund.",
+  "garnitur": "Grapefruitzeste",
+  "zutaten": [
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Bourbon",
+    "v": 40
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Grapefruitsaft",
+    "v": 0
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Honigsirup",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Cocktailschale kühlen.",
+    "z": []
+   },
+   {
+    "t": "Bourbon, Grapefruitsaft und Honigsirup in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Mit Eis füllen und kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "In die gekühlte Schale abseihen und mit Grapefruitzeste garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 2,
+   "herb": 2,
+   "suess": 2,
+   "sauer": 1
+  },
+  "basis": [
+   "whiskey"
+  ],
+  "stil": [
+   "klassiker"
+  ]
+ },
+ {
   "id": "espresso-martini",
   "name": "Espresso Martini",
   "kategorie": "modern",
@@ -6491,6 +6564,95 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "siesta",
+  "name": "Siesta",
+  "kategorie": "modern",
+  "glas": "Cocktailschale",
+  "technik": "Shaken",
+  "staerke": 3,
+  "zeit": 3,
+  "geschmack": [
+   "bitter",
+   "fruchtig"
+  ],
+  "beschreibung": "Tequila mit Campari, Limette und Grapefruit: eine bittersüße Kreuzung aus Margarita und Negroni.",
+  "garnitur": "Grapefruitzeste",
+  "zutaten": [
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Tequila Blanco",
+    "v": 40
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Campari",
+    "v": 25
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Frischer Limettensaft",
+    "v": 0
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Grapefruitsaft",
+    "v": 0
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Zuckersirup",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Cocktailschale kühlen.",
+    "z": []
+   },
+   {
+    "t": "Tequila, Campari, Limetten- und Grapefruitsaft sowie Zuckersirup in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "t": "Mit Eis füllen und kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "In die gekühlte Schale abseihen und mit Grapefruitzeste garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Moderner Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "bitter": 2,
+   "fruchtig": 2,
+   "sauer": 2,
+   "suess": 1
+  },
+  "basis": [
+   "tequila",
+   "bitter"
+  ],
+  "stil": [
+   "modern",
+   "exotisch"
+  ]
+ },
+ {
   "id": "pina-colada",
   "name": "Piña Colada",
   "kategorie": "exotisch",
@@ -8103,6 +8265,97 @@ window.REZEPTE = [
    "suess": 2,
    "herb": 1,
    "sauer": 1
+  },
+  "basis": [
+   "rum"
+  ],
+  "stil": [
+   "exotisch"
+  ]
+ },
+ {
+  "id": "navy-grog",
+  "name": "Navy Grog",
+  "kategorie": "exotisch",
+  "glas": "Tumbler (Doppel-Rocks)",
+  "technik": "Shaken",
+  "staerke": 3,
+  "zeit": 4,
+  "geschmack": [
+   "fruchtig",
+   "würzig"
+  ],
+  "beschreibung": "Weißer und dunkler Rum mit Limette, Grapefruit und Honig: ein kräftiger Tiki-Klassiker aus den 1940ern.",
+  "garnitur": "Minzzweig und Limettenscheibe",
+  "zutaten": [
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Weißer Rum",
+    "v": 40
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Dunkler Rum",
+    "v": 40
+   },
+   {
+    "m": 22.5,
+    "e": "ml",
+    "n": "Frischer Limettensaft",
+    "v": 0
+   },
+   {
+    "m": 22.5,
+    "e": "ml",
+    "n": "Grapefruitsaft",
+    "v": 0
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Honigsirup",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Glas mit crushed Eis füllen.",
+    "z": []
+   },
+   {
+    "t": "Beide Rumsorten, Limetten- und Grapefruitsaft sowie Honigsirup in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "t": "Mit Eis füllen und kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "Ins Glas auf das crushed Eis abseihen.",
+    "z": []
+   },
+   {
+    "t": "Mit Minzzweig und Limettenscheibe garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Tiki-Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation (vereinfacht auf zwei Rumsorten).",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 2,
+   "sauer": 2,
+   "suess": 2,
+   "wuerzig": 1
   },
   "basis": [
    "rum"
