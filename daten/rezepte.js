@@ -4287,6 +4287,98 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "pink-lady",
+  "name": "Pink Lady",
+  "kategorie": "klassiker",
+  "glas": "Cocktailschale",
+  "technik": "Shaken",
+  "staerke": 3,
+  "zeit": 4,
+  "geschmack": [
+   "fruchtig",
+   "cremig"
+  ],
+  "beschreibung": "Gin und Apfelbrand mit Zitrone, Grenadine und Eiweiß: zartrosa, schaumig und ein Liebling der 1930er.",
+  "garnitur": "Cocktailkirsche",
+  "zutaten": [
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Gin",
+    "v": 40
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Calvados oder Applejack",
+    "v": 40
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Frischer Zitronensaft",
+    "v": 0
+   },
+   {
+    "m": 10,
+    "e": "ml",
+    "n": "Grenadine",
+    "v": 0
+   },
+   {
+    "m": 20,
+    "e": "ml",
+    "n": "Eiweiß",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Cocktailschale kühlen.",
+    "z": []
+   },
+   {
+    "t": "Alle Zutaten in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "t": "Zuerst ohne Eis kräftig shaken (Dry Shake).",
+    "z": []
+   },
+   {
+    "t": "Eis hinzufügen und nochmals kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "In die gekühlte Schale abseihen und mit einer Kirsche garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 2,
+   "cremig": 2,
+   "sauer": 2,
+   "suess": 1
+  },
+  "basis": [
+   "gin",
+   "brandy"
+  ],
+  "stil": [
+   "klassiker"
+  ]
+ },
+ {
   "id": "espresso-martini",
   "name": "Espresso Martini",
   "kategorie": "modern",
@@ -6650,6 +6742,100 @@ window.REZEPTE = [
   "stil": [
    "modern",
    "exotisch"
+  ]
+ },
+ {
+  "id": "gin-gin-mule",
+  "name": "Gin Gin Mule",
+  "kategorie": "modern",
+  "glas": "Highball",
+  "technik": "Shaken",
+  "staerke": 2,
+  "zeit": 3,
+  "geschmack": [
+   "frisch",
+   "würzig"
+  ],
+  "beschreibung": "Gin, Limette und Minze, kurz geshakt und mit Ginger Beer aufgefüllt: halb Mojito, halb Moscow Mule.",
+  "garnitur": "Minzzweig und Limettenscheibe",
+  "zutaten": [
+   {
+    "m": 6,
+    "e": "Blätter",
+    "n": "Frische Minze",
+    "v": 0,
+    "ml": 0
+   },
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Gin",
+    "v": 40
+   },
+   {
+    "m": 22.5,
+    "e": "ml",
+    "n": "Frischer Limettensaft",
+    "v": 0
+   },
+   {
+    "m": 22.5,
+    "e": "ml",
+    "n": "Zuckersirup",
+    "v": 0
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Ginger Beer",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Minze mit Limettensaft und Zuckersirup im Shaker sanft andrücken.",
+    "z": [
+     0,
+     2,
+     3
+    ]
+   },
+   {
+    "t": "Gin und Eis dazugeben und kräftig shaken.",
+    "z": [
+     1
+    ]
+   },
+   {
+    "t": "In ein Highball-Glas auf frisches Eis abseihen.",
+    "z": []
+   },
+   {
+    "t": "Mit Ginger Beer auffüllen.",
+    "z": [
+     4
+    ]
+   },
+   {
+    "t": "Mit Minzzweig und Limettenscheibe garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Moderner Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "wuerzig": 2,
+   "sauer": 2,
+   "suess": 2,
+   "herb": 1
+  },
+  "basis": [
+   "gin"
+  ],
+  "stil": [
+   "modern"
   ]
  },
  {
@@ -11684,6 +11870,70 @@ window.REZEPTE = [
    "fruchtig": 3,
    "suess": 2,
    "sauer": 2
+  },
+  "basis": [],
+  "stil": [
+   "alkoholfrei"
+  ]
+ },
+ {
+  "id": "virgin-bellini",
+  "name": "Virgin Bellini",
+  "kategorie": "alkoholfrei",
+  "glas": "Sektflöte",
+  "technik": "Rühren",
+  "staerke": 0,
+  "zeit": 2,
+  "geschmack": [
+   "fruchtig",
+   "frisch"
+  ],
+  "beschreibung": "Weißes Pfirsichpüree mit alkoholfreiem Traubensekt: der venezianische Klassiker, prickelnd und ohne Alkohol.",
+  "garnitur": "Pfirsichspalte (optional)",
+  "zutaten": [
+   {
+    "m": 50,
+    "e": "ml",
+    "n": "Weißes Pfirsichpüree",
+    "v": 0
+   },
+   {
+    "m": 100,
+    "e": "ml",
+    "n": "Alkoholfreier Sekt oder weißer Traubensaft mit Soda",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Sektflöte kühlen.",
+    "z": []
+   },
+   {
+    "t": "Pfirsichpüree in ein Rührglas mit Eis geben.",
+    "z": [
+     0
+    ]
+   },
+   {
+    "t": "Alkoholfreien Sekt dazugießen und sanft umrühren.",
+    "z": [
+     1
+    ]
+   },
+   {
+    "t": "In die gekühlte Flöte gießen.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Alkoholfreie Variante nach gängigem Standardrezept, Mengen redaktionell festgelegt. Alkoholfreier Sekt kann Spuren von Alkohol enthalten.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 3,
+   "suess": 2,
+   "sauer": 1
   },
   "basis": [],
   "stil": [
