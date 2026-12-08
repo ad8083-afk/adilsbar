@@ -4379,6 +4379,86 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "ward-eight",
+  "name": "Ward Eight",
+  "kategorie": "klassiker",
+  "glas": "Cocktailschale",
+  "technik": "Shaken",
+  "staerke": 4,
+  "zeit": 3,
+  "geschmack": [
+   "sauer",
+   "fruchtig"
+  ],
+  "beschreibung": "Rye Whiskey mit Zitrone, Orange und Grenadine: ein Bostoner Klassiker von 1898, fruchtig-sauer mit würzigem Rückgrat.",
+  "garnitur": "Orangenzeste",
+  "zutaten": [
+   {
+    "m": 60,
+    "e": "ml",
+    "n": "Rye Whiskey",
+    "v": 40
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Frischer Zitronensaft",
+    "v": 0
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Frischer Orangensaft",
+    "v": 0
+   },
+   {
+    "m": 10,
+    "e": "ml",
+    "n": "Grenadine",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Cocktailschale kühlen.",
+    "z": []
+   },
+   {
+    "t": "Rye, Zitronen- und Orangensaft sowie Grenadine in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "t": "Mit Eis füllen und kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "In die gekühlte Schale abseihen und mit Orangenzeste garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "sauer": 2,
+   "fruchtig": 2,
+   "wuerzig": 1,
+   "suess": 1
+  },
+  "basis": [
+   "whiskey"
+  ],
+  "stil": [
+   "klassiker"
+  ]
+ },
+ {
   "id": "espresso-martini",
   "name": "Espresso Martini",
   "kategorie": "modern",
@@ -8551,6 +8631,93 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "scorpion",
+  "name": "Scorpion",
+  "kategorie": "exotisch",
+  "glas": "Tiki-Becher oder großes Glas",
+  "technik": "Shaken",
+  "staerke": 3,
+  "zeit": 3,
+  "geschmack": [
+   "fruchtig",
+   "süß"
+  ],
+  "beschreibung": "Weißer Rum und Brandy mit Orange, Zitrone und Mandelsirup: ein Tiki-Klassiker, ursprünglich als Bowle für viele.",
+  "garnitur": "Gardenie oder Orangenscheibe",
+  "zutaten": [
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Weißer Rum",
+    "v": 40
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Brandy",
+    "v": 40
+   },
+   {
+    "m": 60,
+    "e": "ml",
+    "n": "Orangensaft",
+    "v": 0
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Frischer Zitronensaft",
+    "v": 0
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Mandelsirup (Orgeat)",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Glas mit crushed Eis füllen.",
+    "z": []
+   },
+   {
+    "t": "Rum, Brandy, Orangen- und Zitronensaft sowie Mandelsirup in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "t": "Mit Eis füllen und kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "Ins Glas auf das crushed Eis abseihen und mit einer Orangenscheibe garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Tiki-Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 3,
+   "suess": 2,
+   "sauer": 2
+  },
+  "basis": [
+   "rum",
+   "brandy"
+  ],
+  "stil": [
+   "exotisch"
+  ]
+ },
+ {
   "id": "mojito",
   "name": "Mojito",
   "kategorie": "longdrink",
@@ -10437,6 +10604,80 @@ window.REZEPTE = [
   },
   "basis": [
    "gin"
+  ],
+  "stil": [
+   "longdrink"
+  ]
+ },
+ {
+  "id": "blue-lagoon",
+  "name": "Blue Lagoon",
+  "kategorie": "longdrink",
+  "glas": "Highball",
+  "technik": "Bauen",
+  "staerke": 2,
+  "zeit": 2,
+  "geschmack": [
+   "fruchtig",
+   "süß"
+  ],
+  "beschreibung": "Wodka mit Blue Curaçao und Zitronenlimonade: knallblau wie eine Lagune, süß-zitrisch und einfach gemacht.",
+  "garnitur": "Zitronenscheibe und Cocktailkirsche",
+  "zutaten": [
+   {
+    "m": 40,
+    "e": "ml",
+    "n": "Wodka",
+    "v": 40
+   },
+   {
+    "m": 20,
+    "e": "ml",
+    "n": "Blue Curaçao",
+    "v": 25
+   },
+   {
+    "m": 120,
+    "e": "ml",
+    "n": "Zitronenlimonade",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Highball-Glas mit Eiswürfeln füllen.",
+    "z": []
+   },
+   {
+    "t": "Wodka und Blue Curaçao eingießen.",
+    "z": [
+     0,
+     1
+    ]
+   },
+   {
+    "t": "Mit Zitronenlimonade auffüllen und kurz umrühren.",
+    "z": [
+     2
+    ]
+   },
+   {
+    "t": "Mit Zitronenscheibe und Kirsche garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 2,
+   "suess": 3,
+   "sauer": 1
+  },
+  "basis": [
+   "wodka",
+   "likoer"
   ],
   "stil": [
    "longdrink"
