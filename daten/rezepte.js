@@ -4459,6 +4459,91 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "toronto",
+  "name": "Toronto",
+  "kategorie": "klassiker",
+  "glas": "Cocktailschale",
+  "technik": "Rühren",
+  "staerke": 5,
+  "zeit": 3,
+  "geschmack": [
+   "herb",
+   "bitter"
+  ],
+  "beschreibung": "Rye Whiskey mit einem Schuss Fernet, Zucker und Bitters: ein kräftiger, kräuterig-bitterer Old-Fashioned-Verwandter aus Kanada.",
+  "garnitur": "Orangenzeste",
+  "zutaten": [
+   {
+    "m": 60,
+    "e": "ml",
+    "n": "Rye Whiskey",
+    "v": 40
+   },
+   {
+    "m": 7.5,
+    "e": "ml",
+    "n": "Fernet-Branca",
+    "v": 39
+   },
+   {
+    "m": 7.5,
+    "e": "ml",
+    "n": "Zuckersirup",
+    "v": 0
+   },
+   {
+    "m": 2,
+    "e": "Dash",
+    "n": "Angostura Bitters",
+    "v": 44.7,
+    "ml": 0.4
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Cocktailschale kühlen.",
+    "z": []
+   },
+   {
+    "t": "Rührglas mit Eis füllen.",
+    "z": []
+   },
+   {
+    "t": "Rye, Fernet, Zuckersirup und Bitters dazugeben.",
+    "z": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "t": "Etwa 20 Sekunden rühren.",
+    "z": []
+   },
+   {
+    "t": "In die gekühlte Schale abseihen und mit Orangenzeste garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "herb": 3,
+   "bitter": 2,
+   "wuerzig": 2,
+   "suess": 1
+  },
+  "basis": [
+   "whiskey"
+  ],
+  "stil": [
+   "klassiker"
+  ]
+ },
+ {
   "id": "espresso-martini",
   "name": "Espresso Martini",
   "kategorie": "modern",
@@ -6919,6 +7004,93 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "breakfast-martini",
+  "name": "Breakfast Martini",
+  "kategorie": "modern",
+  "glas": "Martiniglas",
+  "technik": "Shaken",
+  "staerke": 3,
+  "zeit": 3,
+  "geschmack": [
+   "fruchtig",
+   "sauer"
+  ],
+  "beschreibung": "Gin, Orangenlikör, Zitrone und ein Löffel Orangenmarmelade: ein Londoner Klassiker der 1990er, bittersüß und fruchtig.",
+  "garnitur": "Orangenzeste oder ein Stück Toast",
+  "zutaten": [
+   {
+    "m": 1,
+    "e": "BL",
+    "n": "Orangenmarmelade",
+    "v": 0,
+    "ml": 10
+   },
+   {
+    "m": 50,
+    "e": "ml",
+    "n": "Gin",
+    "v": 40
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Cointreau",
+    "v": 40
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Frischer Zitronensaft",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Martiniglas kühlen.",
+    "z": []
+   },
+   {
+    "t": "Marmelade mit dem Gin im Shaker verrühren, bis sie sich löst.",
+    "z": [
+     0,
+     1
+    ]
+   },
+   {
+    "t": "Cointreau und Zitronensaft dazugeben.",
+    "z": [
+     2,
+     3
+    ]
+   },
+   {
+    "t": "Mit Eis füllen und kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "Doppelt in das gekühlte Glas abseihen und mit Orangenzeste garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Moderner Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 2,
+   "sauer": 2,
+   "bitter": 1,
+   "suess": 2
+  },
+  "basis": [
+   "gin",
+   "likoer"
+  ],
+  "stil": [
+   "modern"
+  ]
+ },
+ {
   "id": "pina-colada",
   "name": "Piña Colada",
   "kategorie": "exotisch",
@@ -8715,6 +8887,88 @@ window.REZEPTE = [
   ],
   "stil": [
    "exotisch"
+  ]
+ },
+ {
+  "id": "mexican-firing-squad",
+  "name": "Mexican Firing Squad",
+  "kategorie": "exotisch",
+  "glas": "Tumbler (Rocks)",
+  "technik": "Shaken",
+  "staerke": 3,
+  "zeit": 3,
+  "geschmack": [
+   "fruchtig",
+   "sauer"
+  ],
+  "beschreibung": "Tequila mit Limette, Grenadine und Bitters: ein mexikanischer Klassiker aus den 1930ern, fruchtig-herb und knallrot.",
+  "garnitur": "Limettenscheibe",
+  "zutaten": [
+   {
+    "m": 60,
+    "e": "ml",
+    "n": "Tequila Blanco",
+    "v": 40
+   },
+   {
+    "m": 22.5,
+    "e": "ml",
+    "n": "Frischer Limettensaft",
+    "v": 0
+   },
+   {
+    "m": 22.5,
+    "e": "ml",
+    "n": "Grenadine",
+    "v": 0
+   },
+   {
+    "m": 4,
+    "e": "Dash",
+    "n": "Angostura Bitters",
+    "v": 44.7,
+    "ml": 0.8
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Tumbler mit Eiswürfeln füllen.",
+    "z": []
+   },
+   {
+    "t": "Tequila, Limettensaft, Grenadine und Bitters in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "t": "Mit Eis füllen und kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "Ins Glas auf das Eis abseihen und mit einer Limettenscheibe garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 2,
+   "sauer": 2,
+   "suess": 2,
+   "wuerzig": 1
+  },
+  "basis": [
+   "tequila"
+  ],
+  "stil": [
+   "exotisch",
+   "klassiker"
   ]
  },
  {
