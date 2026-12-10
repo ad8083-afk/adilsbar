@@ -4544,6 +4544,91 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "bijou",
+  "name": "Bijou",
+  "kategorie": "klassiker",
+  "glas": "Cocktailschale",
+  "technik": "Rühren",
+  "staerke": 4,
+  "zeit": 3,
+  "geschmack": [
+   "würzig",
+   "süß"
+  ],
+  "beschreibung": "Gin, roter Wermut und grüner Chartreuse zu gleichen Teilen: ein Juwel aus den 1890ern, kräuterig und vollmundig.",
+  "garnitur": "Cocktailkirsche und Zitronenzeste",
+  "zutaten": [
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Gin",
+    "v": 40
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Roter Wermut",
+    "v": 16
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Grüner Chartreuse",
+    "v": 55
+   },
+   {
+    "m": 1,
+    "e": "Dash",
+    "n": "Orange Bitters",
+    "v": 28,
+    "ml": 0.2
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Cocktailschale kühlen.",
+    "z": []
+   },
+   {
+    "t": "Rührglas mit Eis füllen.",
+    "z": []
+   },
+   {
+    "t": "Gin, Wermut, Chartreuse und Orange Bitters dazugeben.",
+    "z": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "t": "Gut rühren, bis alles kalt ist.",
+    "z": []
+   },
+   {
+    "t": "In die gekühlte Schale abseihen und mit Kirsche und Zeste garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "wuerzig": 3,
+   "suess": 2,
+   "herb": 2
+  },
+  "basis": [
+   "gin",
+   "likoer"
+  ],
+  "stil": [
+   "klassiker"
+  ]
+ },
+ {
   "id": "espresso-martini",
   "name": "Espresso Martini",
   "kategorie": "modern",
@@ -10938,6 +11023,71 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "whisky-highball",
+  "name": "Whisky Highball",
+  "kategorie": "longdrink",
+  "glas": "Highball",
+  "technik": "Bauen",
+  "staerke": 2,
+  "zeit": 2,
+  "geschmack": [
+   "frisch",
+   "herb"
+  ],
+  "beschreibung": "Whisky und eiskaltes Sodawasser auf viel Eis: schlicht, spritzig und in Japan ein Kult-Drink.",
+  "garnitur": "Zitronenzeste",
+  "zutaten": [
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Whisky",
+    "v": 40
+   },
+   {
+    "m": 135,
+    "e": "ml",
+    "n": "Sodawasser, sehr kalt",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Highball-Glas randvoll mit Eis füllen und kurz rühren, damit es kalt wird.",
+    "z": []
+   },
+   {
+    "t": "Whisky eingießen und einige Male rühren.",
+    "z": [
+     0
+    ]
+   },
+   {
+    "t": "Soda langsam am Barlöffel entlang dazugießen.",
+    "z": [
+     1
+    ]
+   },
+   {
+    "t": "Einmal sanft von unten nach oben rühren und mit Zitronenzeste garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "herb": 2,
+   "wuerzig": 1
+  },
+  "basis": [
+   "whiskey"
+  ],
+  "stil": [
+   "longdrink"
+  ]
+ },
+ {
   "id": "virgin-colada",
   "name": "Virgin Colada",
   "kategorie": "alkoholfrei",
@@ -12429,6 +12579,70 @@ window.REZEPTE = [
    "fruchtig": 3,
    "suess": 2,
    "sauer": 1
+  },
+  "basis": [],
+  "stil": [
+   "alkoholfrei"
+  ]
+ },
+ {
+  "id": "arnold-palmer",
+  "name": "Arnold Palmer",
+  "kategorie": "alkoholfrei",
+  "glas": "Highball",
+  "technik": "Bauen",
+  "staerke": 0,
+  "zeit": 2,
+  "geschmack": [
+   "frisch",
+   "sauer"
+  ],
+  "beschreibung": "Halb Eistee, halb Zitronenlimonade auf Eis: der erfrischende amerikanische Klassiker ohne Alkohol.",
+  "garnitur": "Zitronenscheibe",
+  "zutaten": [
+   {
+    "m": 100,
+    "e": "ml",
+    "n": "Schwarzer Eistee, ungesüßt",
+    "v": 0
+   },
+   {
+    "m": 100,
+    "e": "ml",
+    "n": "Zitronenlimonade",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Highball-Glas mit Eiswürfeln füllen.",
+    "z": []
+   },
+   {
+    "t": "Eistee eingießen.",
+    "z": [
+     0
+    ]
+   },
+   {
+    "t": "Mit Zitronenlimonade auffüllen und kurz umrühren.",
+    "z": [
+     1
+    ]
+   },
+   {
+    "t": "Mit einer Zitronenscheibe garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Alkoholfreier Klassiker nach gängigem Standardrezept, Mengen redaktionell festgelegt.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "sauer": 2,
+   "suess": 2,
+   "herb": 1
   },
   "basis": [],
   "stil": [
