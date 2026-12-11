@@ -7176,6 +7176,72 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "garibaldi",
+  "name": "Garibaldi",
+  "kategorie": "modern",
+  "glas": "Highball",
+  "technik": "Bauen",
+  "staerke": 1,
+  "zeit": 2,
+  "geschmack": [
+   "bitter",
+   "fruchtig"
+  ],
+  "beschreibung": "Campari mit frisch gepresstem, aufgeschäumtem Orangensaft: zwei Zutaten, bittersüß und luftig, ein Mailänder Aperitivo.",
+  "garnitur": "Orangenspalte",
+  "zutaten": [
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Campari",
+    "v": 25
+   },
+   {
+    "m": 120,
+    "e": "ml",
+    "n": "Frisch gepresster Orangensaft, aufgeschäumt",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Highball-Glas mit Eiswürfeln füllen.",
+    "z": []
+   },
+   {
+    "t": "Campari eingießen.",
+    "z": [
+     0
+    ]
+   },
+   {
+    "t": "Orangensaft im Mixer oder Shaker kurz aufschäumen.",
+    "z": [
+     1
+    ]
+   },
+   {
+    "t": "Den fluffigen Saft obenauf gießen und mit einer Orangenspalte garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Aperitivo außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "bitter": 2,
+   "fruchtig": 3,
+   "suess": 1
+  },
+  "basis": [
+   "bitter"
+  ],
+  "stil": [
+   "modern"
+  ]
+ },
+ {
   "id": "pina-colada",
   "name": "Piña Colada",
   "kategorie": "exotisch",
@@ -9054,6 +9120,107 @@ window.REZEPTE = [
   "stil": [
    "exotisch",
    "klassiker"
+  ]
+ },
+ {
+  "id": "rum-runner",
+  "name": "Rum Runner",
+  "kategorie": "exotisch",
+  "glas": "Hurricane-Glas",
+  "technik": "Shaken",
+  "staerke": 3,
+  "zeit": 3,
+  "geschmack": [
+   "fruchtig",
+   "süß"
+  ],
+  "beschreibung": "Weißer und dunkler Rum mit Bananen- und Brombeerlikör, Ananas und Orange: der Tiki-Klassiker aus den Florida Keys.",
+  "garnitur": "Orangenscheibe und Kirsche",
+  "zutaten": [
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Weißer Rum",
+    "v": 40
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Dunkler Rum",
+    "v": 40
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Bananenlikör",
+    "v": 25
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Brombeerlikör",
+    "v": 25
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Ananassaft",
+    "v": 0
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Orangensaft",
+    "v": 0
+   },
+   {
+    "m": 10,
+    "e": "ml",
+    "n": "Grenadine",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Glas mit Eiswürfeln füllen.",
+    "z": []
+   },
+   {
+    "t": "Alle Zutaten in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "t": "Mit Eis füllen und kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "Ins Glas auf das Eis abseihen und mit Orangenscheibe und Kirsche garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Tiki-Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 3,
+   "suess": 3,
+   "sauer": 1
+  },
+  "basis": [
+   "rum",
+   "likoer"
+  ],
+  "stil": [
+   "exotisch"
   ]
  },
  {
@@ -11082,6 +11249,87 @@ window.REZEPTE = [
   },
   "basis": [
    "whiskey"
+  ],
+  "stil": [
+   "longdrink"
+  ]
+ },
+ {
+  "id": "lynchburg-lemonade",
+  "name": "Lynchburg Lemonade",
+  "kategorie": "longdrink",
+  "glas": "Highball",
+  "technik": "Bauen",
+  "staerke": 2,
+  "zeit": 2,
+  "geschmack": [
+   "sauer",
+   "süß"
+  ],
+  "beschreibung": "Tennessee Whiskey, Orangenlikör und Zitrone, aufgefüllt mit Zitronenlimonade: spritzig, zitronig und ideal für warme Tage.",
+  "garnitur": "Zitronenscheibe",
+  "zutaten": [
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Tennessee Whiskey",
+    "v": 40
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Triple Sec (Orangenlikör)",
+    "v": 40
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Frischer Zitronensaft",
+    "v": 0
+   },
+   {
+    "m": 120,
+    "e": "ml",
+    "n": "Zitronenlimonade",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Highball-Glas mit Eiswürfeln füllen.",
+    "z": []
+   },
+   {
+    "t": "Whiskey, Triple Sec und Zitronensaft ins Glas geben.",
+    "z": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Mit Zitronenlimonade auffüllen und kurz umrühren.",
+    "z": [
+     3
+    ]
+   },
+   {
+    "t": "Mit einer Zitronenscheibe garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "sauer": 2,
+   "suess": 2,
+   "fruchtig": 1
+  },
+  "basis": [
+   "whiskey",
+   "likoer"
   ],
   "stil": [
    "longdrink"
