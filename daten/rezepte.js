@@ -4629,6 +4629,83 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "bobby-burns",
+  "name": "Bobby Burns",
+  "kategorie": "klassiker",
+  "glas": "Cocktailschale",
+  "technik": "Rühren",
+  "staerke": 4,
+  "zeit": 3,
+  "geschmack": [
+   "würzig",
+   "herb"
+  ],
+  "beschreibung": "Scotch, roter Wermut und ein Schuss Bénédictine: ein Rob Roy mit Kräuternote, benannt nach dem schottischen Dichter.",
+  "garnitur": "Zitronenzeste",
+  "zutaten": [
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Blended Scotch Whisky",
+    "v": 40
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Roter Wermut",
+    "v": 16
+   },
+   {
+    "m": 7.5,
+    "e": "ml",
+    "n": "Bénédictine",
+    "v": 40
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Cocktailschale kühlen.",
+    "z": []
+   },
+   {
+    "t": "Rührglas mit Eis füllen.",
+    "z": []
+   },
+   {
+    "t": "Scotch, Wermut und Bénédictine dazugeben.",
+    "z": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Etwa 20 Sekunden rühren.",
+    "z": []
+   },
+   {
+    "t": "In die gekühlte Schale abseihen und mit Zitronenzeste garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "wuerzig": 3,
+   "herb": 2,
+   "suess": 2
+  },
+  "basis": [
+   "whiskey",
+   "wermut"
+  ],
+  "stil": [
+   "klassiker"
+  ]
+ },
+ {
   "id": "espresso-martini",
   "name": "Espresso Martini",
   "kategorie": "modern",
@@ -7242,6 +7319,86 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "jasmine",
+  "name": "Jasmine",
+  "kategorie": "modern",
+  "glas": "Cocktailschale",
+  "technik": "Shaken",
+  "staerke": 3,
+  "zeit": 3,
+  "geschmack": [
+   "sauer",
+   "bitter"
+  ],
+  "beschreibung": "Gin, Zitrone, Cointreau und ein Hauch Campari: zartrosa und schmeckt erstaunlich nach Grapefruit, ein Klassiker der 1990er.",
+  "garnitur": "Zitronenzeste",
+  "zutaten": [
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Gin",
+    "v": 40
+   },
+   {
+    "m": 7.5,
+    "e": "ml",
+    "n": "Campari",
+    "v": 25
+   },
+   {
+    "m": 7.5,
+    "e": "ml",
+    "n": "Cointreau",
+    "v": 40
+   },
+   {
+    "m": 22.5,
+    "e": "ml",
+    "n": "Frischer Zitronensaft",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Cocktailschale kühlen.",
+    "z": []
+   },
+   {
+    "t": "Gin, Campari, Cointreau und Zitronensaft in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "t": "Mit Eis füllen und kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "In die gekühlte Schale abseihen und mit Zitronenzeste garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Moderner Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "sauer": 2,
+   "bitter": 2,
+   "fruchtig": 1,
+   "herb": 1
+  },
+  "basis": [
+   "gin"
+  ],
+  "stil": [
+   "modern"
+  ]
+ },
+ {
   "id": "pina-colada",
   "name": "Piña Colada",
   "kategorie": "exotisch",
@@ -9221,6 +9378,79 @@ window.REZEPTE = [
   ],
   "stil": [
    "exotisch"
+  ]
+ },
+ {
+  "id": "pisco-punch",
+  "name": "Pisco Punch",
+  "kategorie": "exotisch",
+  "glas": "Tumbler (Rocks)",
+  "technik": "Shaken",
+  "staerke": 3,
+  "zeit": 3,
+  "geschmack": [
+   "fruchtig",
+   "sauer"
+  ],
+  "beschreibung": "Pisco mit Ananassirup und Zitrone: der Kult-Drink aus dem San Francisco des Goldrauschs, tropisch und frisch.",
+  "garnitur": "Ananasstück",
+  "zutaten": [
+   {
+    "m": 60,
+    "e": "ml",
+    "n": "Pisco",
+    "v": 40
+   },
+   {
+    "m": 22.5,
+    "e": "ml",
+    "n": "Ananassirup",
+    "v": 0
+   },
+   {
+    "m": 22.5,
+    "e": "ml",
+    "n": "Frischer Zitronensaft",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Tumbler mit Eiswürfeln füllen.",
+    "z": []
+   },
+   {
+    "t": "Pisco, Ananassirup und Zitronensaft in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Mit Eis füllen und kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "Ins Glas auf das Eis abseihen und mit einem Ananasstück garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 3,
+   "sauer": 2,
+   "suess": 2
+  },
+  "basis": [
+   "pisco"
+  ],
+  "stil": [
+   "exotisch",
+   "klassiker"
   ]
  },
  {
