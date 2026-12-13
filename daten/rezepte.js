@@ -4706,6 +4706,87 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "bronx",
+  "name": "Bronx",
+  "kategorie": "klassiker",
+  "glas": "Cocktailschale",
+  "technik": "Shaken",
+  "staerke": 3,
+  "zeit": 3,
+  "geschmack": [
+   "fruchtig",
+   "herb"
+  ],
+  "beschreibung": "Gin mit trockenem und rotem Wermut und frischem Orangensaft: ein „Perfect Martini“ mit Orange, beliebt in den 1920ern.",
+  "garnitur": "Orangenzeste",
+  "zutaten": [
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Gin",
+    "v": 40
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Trockener Wermut",
+    "v": 18
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Roter Wermut",
+    "v": 16
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Frischer Orangensaft",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Cocktailschale kühlen.",
+    "z": []
+   },
+   {
+    "t": "Gin, beide Wermutsorten und Orangensaft in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "t": "Mit Eis füllen und kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "In die gekühlte Schale abseihen und mit Orangenzeste garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 2,
+   "herb": 2,
+   "suess": 1,
+   "wuerzig": 1
+  },
+  "basis": [
+   "gin",
+   "wermut"
+  ],
+  "stil": [
+   "klassiker"
+  ]
+ },
+ {
   "id": "espresso-martini",
   "name": "Espresso Martini",
   "kategorie": "modern",
@@ -9454,6 +9535,100 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "bahama-mama",
+  "name": "Bahama Mama",
+  "kategorie": "exotisch",
+  "glas": "Hurricane-Glas",
+  "technik": "Shaken",
+  "staerke": 2,
+  "zeit": 3,
+  "geschmack": [
+   "fruchtig",
+   "süß"
+  ],
+  "beschreibung": "Dunkler Rum und Kokoslikör mit Kaffeelikör, Ananas, Orange und Grenadine: ein süßer Strand-Klassiker aus der Karibik.",
+  "garnitur": "Ananasstück und Kirsche",
+  "zutaten": [
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Dunkler Rum",
+    "v": 40
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Kokoslikör (auf Rumbasis)",
+    "v": 21
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Kaffeelikör",
+    "v": 20
+   },
+   {
+    "m": 60,
+    "e": "ml",
+    "n": "Ananassaft",
+    "v": 0
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Orangensaft",
+    "v": 0
+   },
+   {
+    "m": 10,
+    "e": "ml",
+    "n": "Grenadine",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Glas mit Eiswürfeln füllen.",
+    "z": []
+   },
+   {
+    "t": "Alle Zutaten in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   {
+    "t": "Mit Eis füllen und kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "Ins Glas auf das Eis abseihen und mit Ananas und Kirsche garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Tiki-Drink außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 3,
+   "suess": 3,
+   "kaffee": 1
+  },
+  "basis": [
+   "rum",
+   "likoer"
+  ],
+  "stil": [
+   "exotisch"
+  ]
+ },
+ {
   "id": "mojito",
   "name": "Mojito",
   "kategorie": "longdrink",
@@ -13121,6 +13296,84 @@ window.REZEPTE = [
    "sauer": 2,
    "suess": 2,
    "herb": 1
+  },
+  "basis": [],
+  "stil": [
+   "alkoholfrei"
+  ]
+ },
+ {
+  "id": "pink-lemonade",
+  "name": "Pink Lemonade",
+  "kategorie": "alkoholfrei",
+  "glas": "Highball",
+  "technik": "Bauen",
+  "staerke": 0,
+  "zeit": 3,
+  "geschmack": [
+   "fruchtig",
+   "sauer"
+  ],
+  "beschreibung": "Frische Zitronen, ein Schuss Cranberry- oder Himbeersaft und Soda: rosa, spritzig und der Sommerklassiker ohne Alkohol.",
+  "garnitur": "Zitronenscheibe und Himbeeren",
+  "zutaten": [
+   {
+    "m": 40,
+    "e": "ml",
+    "n": "Frischer Zitronensaft",
+    "v": 0
+   },
+   {
+    "m": 25,
+    "e": "ml",
+    "n": "Zuckersirup",
+    "v": 0
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Cranberry- oder Himbeersaft",
+    "v": 0
+   },
+   {
+    "m": 100,
+    "e": "ml",
+    "n": "Sodawasser",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Highball-Glas mit Eiswürfeln füllen.",
+    "z": []
+   },
+   {
+    "t": "Zitronensaft, Zuckersirup und Cranberrysaft ins Glas geben und verrühren.",
+    "z": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Mit Sodawasser auffüllen.",
+    "z": [
+     3
+    ]
+   },
+   {
+    "t": "Kurz umrühren und mit Zitronenscheibe und Himbeeren garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Alkoholfreier Klassiker nach gängigem Standardrezept, Mengen redaktionell festgelegt.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "sauer": 2,
+   "fruchtig": 3,
+   "suess": 2
   },
   "basis": [],
   "stil": [
