@@ -4787,6 +4787,88 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "blood-and-sand",
+  "name": "Blood and Sand",
+  "kategorie": "klassiker",
+  "glas": "Cocktailschale",
+  "technik": "Shaken",
+  "staerke": 3,
+  "zeit": 3,
+  "geschmack": [
+   "fruchtig",
+   "süß"
+  ],
+  "beschreibung": "Scotch, Kirschlikör, roter Wermut und Orangensaft zu gleichen Teilen: benannt nach einem Stierkampf-Film von 1922, fruchtig und rund.",
+  "garnitur": "Orangenzeste",
+  "zutaten": [
+   {
+    "m": 22.5,
+    "e": "ml",
+    "n": "Blended Scotch Whisky",
+    "v": 40
+   },
+   {
+    "m": 22.5,
+    "e": "ml",
+    "n": "Kirschlikör (Cherry Heering)",
+    "v": 24
+   },
+   {
+    "m": 22.5,
+    "e": "ml",
+    "n": "Roter Wermut",
+    "v": 16
+   },
+   {
+    "m": 22.5,
+    "e": "ml",
+    "n": "Frischer Orangensaft",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Cocktailschale kühlen.",
+    "z": []
+   },
+   {
+    "t": "Scotch, Kirschlikör, Wermut und Orangensaft in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "t": "Mit Eis füllen und kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "In die gekühlte Schale abseihen und mit Orangenzeste garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 3,
+   "suess": 2,
+   "herb": 1,
+   "rauchig": 1
+  },
+  "basis": [
+   "whiskey",
+   "likoer",
+   "wermut"
+  ],
+  "stil": [
+   "klassiker"
+  ]
+ },
+ {
   "id": "espresso-martini",
   "name": "Espresso Martini",
   "kategorie": "modern",
@@ -7477,6 +7559,87 @@ window.REZEPTE = [
   ],
   "stil": [
    "modern"
+  ]
+ },
+ {
+  "id": "chartreuse-swizzle",
+  "name": "Chartreuse Swizzle",
+  "kategorie": "modern",
+  "glas": "Hohes Glas",
+  "technik": "Bauen",
+  "staerke": 3,
+  "zeit": 3,
+  "geschmack": [
+   "würzig",
+   "fruchtig"
+  ],
+  "beschreibung": "Grüner Chartreuse mit Falernum, Ananas und Limette auf crushed Eis gequirlt: kräuterig, tropisch und ein Bar-Liebling aus San Francisco.",
+  "garnitur": "Minzzweig und geriebene Muskatnuss",
+  "zutaten": [
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Grüner Chartreuse",
+    "v": 55
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Falernum",
+    "v": 11
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Ananassaft",
+    "v": 0
+   },
+   {
+    "m": 22.5,
+    "e": "ml",
+    "n": "Frischer Limettensaft",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Alle Zutaten ins Glas geben.",
+    "z": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "t": "Glas mit crushed Eis füllen.",
+    "z": []
+   },
+   {
+    "t": "Mit einem Swizzle-Stab oder Barlöffel quirlen, bis das Glas außen beschlägt.",
+    "z": []
+   },
+   {
+    "t": "Mit frischem crushed Eis auffüllen und mit Minze und Muskat garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Moderner Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "wuerzig": 3,
+   "fruchtig": 2,
+   "suess": 2,
+   "sauer": 1
+  },
+  "basis": [
+   "likoer"
+  ],
+  "stil": [
+   "modern",
+   "exotisch"
   ]
  },
  {
@@ -11735,6 +11898,72 @@ window.REZEPTE = [
   "basis": [
    "whiskey",
    "likoer"
+  ],
+  "stil": [
+   "longdrink"
+  ]
+ },
+ {
+  "id": "screwdriver",
+  "name": "Screwdriver",
+  "kategorie": "longdrink",
+  "glas": "Highball",
+  "technik": "Bauen",
+  "staerke": 2,
+  "zeit": 1,
+  "geschmack": [
+   "fruchtig",
+   "frisch"
+  ],
+  "beschreibung": "Wodka und frischer Orangensaft auf Eis: der einfachste Longdrink überhaupt, fruchtig und unkompliziert.",
+  "garnitur": "Orangenscheibe",
+  "zutaten": [
+   {
+    "m": 50,
+    "e": "ml",
+    "n": "Wodka",
+    "v": 40
+   },
+   {
+    "m": 120,
+    "e": "ml",
+    "n": "Frischer Orangensaft",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Highball-Glas mit Eiswürfeln füllen.",
+    "z": []
+   },
+   {
+    "t": "Wodka eingießen.",
+    "z": [
+     0
+    ]
+   },
+   {
+    "t": "Mit Orangensaft auffüllen und umrühren.",
+    "z": [
+     1
+    ]
+   },
+   {
+    "t": "Mit einer Orangenscheibe garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 3,
+   "suess": 1,
+   "sauer": 1
+  },
+  "basis": [
+   "wodka"
   ],
   "stil": [
    "longdrink"
