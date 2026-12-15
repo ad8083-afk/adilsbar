@@ -4869,6 +4869,83 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "corpse-reviver-1",
+  "name": "Corpse Reviver #1",
+  "kategorie": "klassiker",
+  "glas": "Cocktailschale",
+  "technik": "Rühren",
+  "staerke": 4,
+  "zeit": 3,
+  "geschmack": [
+   "würzig",
+   "herb"
+  ],
+  "beschreibung": "Cognac, Calvados und roter Wermut: der ältere, dunklere Bruder des Corpse Reviver #2, warm und fruchtig-würzig.",
+  "garnitur": "Orangenzeste",
+  "zutaten": [
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Cognac",
+    "v": 40
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Calvados",
+    "v": 40
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Roter Wermut",
+    "v": 16
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Cocktailschale kühlen.",
+    "z": []
+   },
+   {
+    "t": "Rührglas mit Eis füllen.",
+    "z": []
+   },
+   {
+    "t": "Cognac, Calvados und Wermut dazugeben.",
+    "z": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Gut rühren, bis alles kalt ist.",
+    "z": []
+   },
+   {
+    "t": "In die gekühlte Schale abseihen und mit Orangenzeste garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "wuerzig": 2,
+   "herb": 2,
+   "fruchtig": 1,
+   "suess": 1
+  },
+  "basis": [
+   "brandy"
+  ],
+  "stil": [
+   "klassiker"
+  ]
+ },
+ {
   "id": "espresso-martini",
   "name": "Espresso Martini",
   "kategorie": "modern",
@@ -9792,6 +9869,93 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "saturn",
+  "name": "Saturn",
+  "kategorie": "exotisch",
+  "glas": "Tumbler oder Tiki-Becher",
+  "technik": "Mixen",
+  "staerke": 3,
+  "zeit": 3,
+  "geschmack": [
+   "fruchtig",
+   "süß"
+  ],
+  "beschreibung": "Ein seltener Tiki-Drink mit Gin statt Rum: Maracuja, Zitrone, Falernum und Mandelsirup, kurz mit Eis gemixt.",
+  "garnitur": "Zitronenzeste und Kirsche",
+  "zutaten": [
+   {
+    "m": 37.5,
+    "e": "ml",
+    "n": "Gin",
+    "v": 40
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Maracujasirup",
+    "v": 0
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Frischer Zitronensaft",
+    "v": 0
+   },
+   {
+    "m": 7.5,
+    "e": "ml",
+    "n": "Falernum",
+    "v": 11
+   },
+   {
+    "m": 7.5,
+    "e": "ml",
+    "n": "Mandelsirup (Orgeat)",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Alle Zutaten mit einer Handvoll crushed Eis in den Mixer geben.",
+    "z": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "t": "Wenige Sekunden kurz mixen.",
+    "z": []
+   },
+   {
+    "t": "Ins Glas gießen.",
+    "z": []
+   },
+   {
+    "t": "Mit Zitronenzeste und Kirsche garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Tiki-Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 3,
+   "suess": 2,
+   "sauer": 2,
+   "wuerzig": 1
+  },
+  "basis": [
+   "gin"
+  ],
+  "stil": [
+   "exotisch"
+  ]
+ },
+ {
   "id": "mojito",
   "name": "Mojito",
   "kategorie": "longdrink",
@@ -11960,6 +12124,72 @@ window.REZEPTE = [
   "profil": {
    "fruchtig": 3,
    "suess": 1,
+   "sauer": 1
+  },
+  "basis": [
+   "wodka"
+  ],
+  "stil": [
+   "longdrink"
+  ]
+ },
+ {
+  "id": "cape-codder",
+  "name": "Cape Codder",
+  "kategorie": "longdrink",
+  "glas": "Highball",
+  "technik": "Bauen",
+  "staerke": 2,
+  "zeit": 1,
+  "geschmack": [
+   "fruchtig",
+   "herb"
+  ],
+  "beschreibung": "Wodka mit Cranberrysaft und einer Limettenspalte: herb-fruchtig, einfach und benannt nach der Halbinsel Cape Cod.",
+  "garnitur": "Limettenspalte",
+  "zutaten": [
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Wodka",
+    "v": 40
+   },
+   {
+    "m": 120,
+    "e": "ml",
+    "n": "Cranberrysaft",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Highball-Glas mit Eiswürfeln füllen.",
+    "z": []
+   },
+   {
+    "t": "Wodka eingießen.",
+    "z": [
+     0
+    ]
+   },
+   {
+    "t": "Mit Cranberrysaft auffüllen und umrühren.",
+    "z": [
+     1
+    ]
+   },
+   {
+    "t": "Mit einer Limettenspalte garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 3,
+   "herb": 1,
    "sauer": 1
   },
   "basis": [
