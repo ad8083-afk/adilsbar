@@ -4946,6 +4946,84 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "old-pal",
+  "name": "Old Pal",
+  "kategorie": "klassiker",
+  "glas": "Cocktailschale",
+  "technik": "Rühren",
+  "staerke": 4,
+  "zeit": 3,
+  "geschmack": [
+   "bitter",
+   "herb"
+  ],
+  "beschreibung": "Rye, Campari und trockener Wermut zu gleichen Teilen: ein trockenerer Verwandter des Boulevardier aus dem Paris der 1920er.",
+  "garnitur": "Zitronenzeste",
+  "zutaten": [
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Rye Whiskey",
+    "v": 40
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Campari",
+    "v": 25
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Trockener Wermut",
+    "v": 18
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Cocktailschale kühlen.",
+    "z": []
+   },
+   {
+    "t": "Rührglas mit Eis füllen.",
+    "z": []
+   },
+   {
+    "t": "Rye, Campari und Wermut dazugeben.",
+    "z": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Etwa 20 Sekunden rühren.",
+    "z": []
+   },
+   {
+    "t": "In die gekühlte Schale abseihen und mit Zitronenzeste garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "bitter": 3,
+   "herb": 3,
+   "wuerzig": 1
+  },
+  "basis": [
+   "whiskey",
+   "bitter",
+   "wermut"
+  ],
+  "stil": [
+   "klassiker"
+  ]
+ },
+ {
   "id": "espresso-martini",
   "name": "Espresso Martini",
   "kategorie": "modern",
@@ -9956,6 +10034,101 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "queens-park-swizzle",
+  "name": "Queen's Park Swizzle",
+  "kategorie": "exotisch",
+  "glas": "Hohes Glas",
+  "technik": "Bauen",
+  "staerke": 3,
+  "zeit": 4,
+  "geschmack": [
+   "frisch",
+   "würzig"
+  ],
+  "beschreibung": "Demerara-Rum mit Minze, Limette und Zucker auf crushed Eis gequirlt, gekrönt von Bitters: ein Klassiker aus Trinidad, wie ein Mojito mit Tiefe.",
+  "garnitur": "Minzzweig",
+  "zutaten": [
+   {
+    "m": 8,
+    "e": "Blätter",
+    "n": "Frische Minze",
+    "v": 0,
+    "ml": 0
+   },
+   {
+    "m": 20,
+    "e": "ml",
+    "n": "Frischer Limettensaft",
+    "v": 0
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Demerara-Zuckersirup",
+    "v": 0
+   },
+   {
+    "m": 60,
+    "e": "ml",
+    "n": "Demerara-Rum",
+    "v": 40
+   },
+   {
+    "m": 4,
+    "e": "Dash",
+    "n": "Angostura Bitters",
+    "v": 44.7,
+    "ml": 0.8
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Minze, Limettensaft und Zuckersirup im Glas sanft andrücken.",
+    "z": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Rum dazugeben und das Glas mit crushed Eis füllen.",
+    "z": [
+     3
+    ]
+   },
+   {
+    "t": "Mit einem Swizzle-Stab oder Barlöffel quirlen, bis das Glas beschlägt.",
+    "z": []
+   },
+   {
+    "t": "Mit crushed Eis auffüllen und die Bitters obenauf träufeln.",
+    "z": [
+     4
+    ]
+   },
+   {
+    "t": "Mit einem Minzzweig garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "wuerzig": 2,
+   "sauer": 2,
+   "suess": 2,
+   "herb": 1
+  },
+  "basis": [
+   "rum"
+  ],
+  "stil": [
+   "exotisch"
+  ]
+ },
+ {
   "id": "mojito",
   "name": "Mojito",
   "kategorie": "longdrink",
@@ -13833,6 +14006,86 @@ window.REZEPTE = [
    "sauer": 2,
    "fruchtig": 3,
    "suess": 2
+  },
+  "basis": [],
+  "stil": [
+   "alkoholfrei"
+  ]
+ },
+ {
+  "id": "virgin-hugo",
+  "name": "Virgin Hugo",
+  "kategorie": "alkoholfrei",
+  "glas": "Weinglas",
+  "technik": "Bauen",
+  "staerke": 0,
+  "zeit": 2,
+  "geschmack": [
+   "fruchtig",
+   "frisch"
+  ],
+  "beschreibung": "Holunderblütensirup, Minze und Limette mit Soda: der beliebte Sommer-Spritz ganz ohne Alkohol.",
+  "garnitur": "Minzzweig und Limettenscheibe",
+  "zutaten": [
+   {
+    "m": 25,
+    "e": "ml",
+    "n": "Holunderblütensirup",
+    "v": 0
+   },
+   {
+    "m": 4,
+    "e": "Blätter",
+    "n": "Frische Minze",
+    "v": 0,
+    "ml": 0
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Frischer Limettensaft",
+    "v": 0
+   },
+   {
+    "m": 150,
+    "e": "ml",
+    "n": "Sodawasser",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Weinglas mit Eiswürfeln füllen.",
+    "z": []
+   },
+   {
+    "t": "Holunderblütensirup, Minze und Limettensaft ins Glas geben.",
+    "z": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Mit Sodawasser auffüllen und sanft umrühren.",
+    "z": [
+     3
+    ]
+   },
+   {
+    "t": "Mit Minzzweig und Limettenscheibe garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Alkoholfreie Variante nach gängigem Standardrezept, Mengen redaktionell festgelegt.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 2,
+   "suess": 2,
+   "sauer": 1,
+   "wuerzig": 1
   },
   "basis": [],
   "stil": [
