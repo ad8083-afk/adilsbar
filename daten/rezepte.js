@@ -5024,6 +5024,78 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "algonquin",
+  "name": "Algonquin",
+  "kategorie": "klassiker",
+  "glas": "Cocktailschale",
+  "technik": "Shaken",
+  "staerke": 3,
+  "zeit": 3,
+  "geschmack": [
+   "fruchtig",
+   "herb"
+  ],
+  "beschreibung": "Rye Whiskey mit trockenem Wermut und Ananassaft: benannt nach dem New Yorker Hotel, würzig mit tropischer Note.",
+  "garnitur": "Keine",
+  "zutaten": [
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Rye Whiskey",
+    "v": 40
+   },
+   {
+    "m": 22.5,
+    "e": "ml",
+    "n": "Trockener Wermut",
+    "v": 18
+   },
+   {
+    "m": 22.5,
+    "e": "ml",
+    "n": "Ananassaft",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Cocktailschale kühlen.",
+    "z": []
+   },
+   {
+    "t": "Rye, Wermut und Ananassaft in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Mit Eis füllen und kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "In die gekühlte Schale abseihen.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 2,
+   "herb": 2,
+   "wuerzig": 1
+  },
+  "basis": [
+   "whiskey"
+  ],
+  "stil": [
+   "klassiker"
+  ]
+ },
+ {
   "id": "espresso-martini",
   "name": "Espresso Martini",
   "kategorie": "modern",
@@ -7795,6 +7867,87 @@ window.REZEPTE = [
   "stil": [
    "modern",
    "exotisch"
+  ]
+ },
+ {
+  "id": "aperol-sour",
+  "name": "Aperol Sour",
+  "kategorie": "modern",
+  "glas": "Tumbler (Rocks)",
+  "technik": "Shaken",
+  "staerke": 1,
+  "zeit": 4,
+  "geschmack": [
+   "fruchtig",
+   "sauer"
+  ],
+  "beschreibung": "Aperol mit Zitrone, Zucker und Eiweiß: orange leuchtend, bittersüß und mit seidiger Schaumkrone.",
+  "garnitur": "Orangenzeste",
+  "zutaten": [
+   {
+    "m": 60,
+    "e": "ml",
+    "n": "Aperol",
+    "v": 11
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Frischer Zitronensaft",
+    "v": 0
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Zuckersirup",
+    "v": 0
+   },
+   {
+    "m": 20,
+    "e": "ml",
+    "n": "Eiweiß",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Aperol, Zitronensaft, Zuckersirup und Eiweiß in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "t": "Zuerst ohne Eis kräftig shaken (Dry Shake).",
+    "z": []
+   },
+   {
+    "t": "Eis hinzufügen und nochmals kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "In einen Tumbler auf frisches Eis abseihen und mit Orangenzeste garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter moderner Drink außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 2,
+   "sauer": 2,
+   "bitter": 1,
+   "suess": 2,
+   "cremig": 1
+  },
+  "basis": [
+   "bitter"
+  ],
+  "stil": [
+   "modern"
   ]
  },
  {
@@ -12367,6 +12520,79 @@ window.REZEPTE = [
   },
   "basis": [
    "wodka"
+  ],
+  "stil": [
+   "longdrink"
+  ]
+ },
+ {
+  "id": "kentucky-mule",
+  "name": "Kentucky Mule",
+  "kategorie": "longdrink",
+  "glas": "Kupferbecher",
+  "technik": "Bauen",
+  "staerke": 2,
+  "zeit": 2,
+  "geschmack": [
+   "würzig",
+   "frisch"
+  ],
+  "beschreibung": "Bourbon mit Limette und scharfem Ginger Beer im Kupferbecher: der Moscow Mule mit Whiskey, wärmer und runder.",
+  "garnitur": "Limettenspalte und Minzzweig",
+  "zutaten": [
+   {
+    "m": 50,
+    "e": "ml",
+    "n": "Bourbon",
+    "v": 40
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Frischer Limettensaft",
+    "v": 0
+   },
+   {
+    "m": 120,
+    "e": "ml",
+    "n": "Ginger Beer",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Kupferbecher mit Eiswürfeln füllen.",
+    "z": []
+   },
+   {
+    "t": "Bourbon und Limettensaft hineingeben.",
+    "z": [
+     0,
+     1
+    ]
+   },
+   {
+    "t": "Mit Ginger Beer auffüllen und kurz umrühren.",
+    "z": [
+     2
+    ]
+   },
+   {
+    "t": "Mit Limettenspalte und Minzzweig garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannte Mule-Variante außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "wuerzig": 3,
+   "sauer": 1,
+   "suess": 1
+  },
+  "basis": [
+   "whiskey"
   ],
   "stil": [
    "longdrink"
