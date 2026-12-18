@@ -5096,6 +5096,90 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "brandy-milk-punch",
+  "name": "Brandy Milk Punch",
+  "kategorie": "klassiker",
+  "glas": "Tumbler (Rocks)",
+  "technik": "Shaken",
+  "staerke": 2,
+  "zeit": 3,
+  "geschmack": [
+   "cremig",
+   "süß"
+  ],
+  "beschreibung": "Brandy, Milch, Zucker und Vanille, mit Muskat bestäubt: der cremige Brunch-Klassiker aus New Orleans.",
+  "garnitur": "Frisch geriebene Muskatnuss",
+  "zutaten": [
+   {
+    "m": 60,
+    "e": "ml",
+    "n": "Brandy",
+    "v": 40
+   },
+   {
+    "m": 90,
+    "e": "ml",
+    "n": "Vollmilch",
+    "v": 0
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Zuckersirup",
+    "v": 0
+   },
+   {
+    "m": 2,
+    "e": "Tropfen",
+    "n": "Vanilleextrakt",
+    "v": 0,
+    "ml": 0.1
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Tumbler mit Eiswürfeln füllen.",
+    "z": []
+   },
+   {
+    "t": "Brandy, Milch, Zuckersirup und Vanille in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "t": "Mit Eis füllen und kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "Ins Glas auf das Eis abseihen.",
+    "z": []
+   },
+   {
+    "t": "Etwas Muskatnuss darüberreiben.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "cremig": 3,
+   "suess": 2,
+   "wuerzig": 1
+  },
+  "basis": [
+   "brandy"
+  ],
+  "stil": [
+   "klassiker"
+  ]
+ },
+ {
   "id": "espresso-martini",
   "name": "Espresso Martini",
   "kategorie": "modern",
@@ -7951,6 +8035,93 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "earl-grey-martini",
+  "name": "Earl Grey MarTEAni",
+  "kategorie": "modern",
+  "glas": "Cocktailschale",
+  "technik": "Shaken",
+  "staerke": 3,
+  "zeit": 4,
+  "geschmack": [
+   "frisch",
+   "sauer"
+  ],
+  "beschreibung": "Mit Earl-Grey-Tee aromatisierter Gin, Zitrone, Zucker und Eiweiß: ein New Yorker Klassiker der 2000er, zart nach Bergamotte.",
+  "garnitur": "Zitronenzeste",
+  "zutaten": [
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Gin, mit Earl-Grey-Tee aromatisiert",
+    "v": 40
+   },
+   {
+    "m": 22.5,
+    "e": "ml",
+    "n": "Frischer Zitronensaft",
+    "v": 0
+   },
+   {
+    "m": 22.5,
+    "e": "ml",
+    "n": "Zuckersirup",
+    "v": 0
+   },
+   {
+    "m": 20,
+    "e": "ml",
+    "n": "Eiweiß",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Vorher: 1 EL Earl-Grey-Tee 2 Stunden in 250 ml Gin ziehen lassen und abseihen.",
+    "z": [
+     0
+    ]
+   },
+   {
+    "t": "Cocktailschale kühlen.",
+    "z": []
+   },
+   {
+    "t": "Tee-Gin, Zitronensaft, Zuckersirup und Eiweiß in den Shaker geben und ohne Eis shaken.",
+    "z": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "t": "Eis hinzufügen und nochmals kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "In die gekühlte Schale abseihen und mit Zitronenzeste garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Moderner Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "sauer": 2,
+   "herb": 1,
+   "suess": 2,
+   "cremig": 1,
+   "wuerzig": 1
+  },
+  "basis": [
+   "gin"
+  ],
+  "stil": [
+   "modern"
+  ]
+ },
+ {
   "id": "pina-colada",
   "name": "Piña Colada",
   "kategorie": "exotisch",
@@ -10276,6 +10447,114 @@ window.REZEPTE = [
   },
   "basis": [
    "rum"
+  ],
+  "stil": [
+   "exotisch"
+  ]
+ },
+ {
+  "id": "fog-cutter",
+  "name": "Fog Cutter",
+  "kategorie": "exotisch",
+  "glas": "Tiki-Becher oder großes Glas",
+  "technik": "Shaken",
+  "staerke": 4,
+  "zeit": 4,
+  "geschmack": [
+   "fruchtig",
+   "würzig"
+  ],
+  "beschreibung": "Rum, Brandy und Gin mit Orangen- und Zitronensaft und Mandelsirup, dazu ein Schuss Sherry obenauf: ein kräftiger Tiki-Klassiker.",
+  "garnitur": "Minzzweig und Orangenscheibe",
+  "zutaten": [
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Weißer Rum",
+    "v": 40
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Brandy",
+    "v": 40
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Gin",
+    "v": 40
+   },
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Orangensaft",
+    "v": 0
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Frischer Zitronensaft",
+    "v": 0
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Mandelsirup (Orgeat)",
+    "v": 0
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Amontillado-Sherry",
+    "v": 17
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Glas mit Eiswürfeln füllen.",
+    "z": []
+   },
+   {
+    "t": "Rum, Brandy, Gin, Orangen- und Zitronensaft sowie Mandelsirup in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   {
+    "t": "Mit Eis füllen und kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "Ins Glas abseihen.",
+    "z": []
+   },
+   {
+    "t": "Den Sherry obenauf gießen und mit Minze und Orangenscheibe garnieren.",
+    "z": [
+     6
+    ]
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Tiki-Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 3,
+   "wuerzig": 2,
+   "sauer": 2,
+   "suess": 1
+  },
+  "basis": [
+   "rum",
+   "brandy",
+   "gin"
   ],
   "stil": [
    "exotisch"
