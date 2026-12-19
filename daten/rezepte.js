@@ -5180,6 +5180,91 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "gin-daisy",
+  "name": "Gin Daisy",
+  "kategorie": "klassiker",
+  "glas": "Tumbler (Rocks)",
+  "technik": "Shaken",
+  "staerke": 2,
+  "zeit": 3,
+  "geschmack": [
+   "sauer",
+   "fruchtig"
+  ],
+  "beschreibung": "Gin mit Zitrone und Grenadine, mit einem Schuss Soda gekrönt: ein rosiger Sour-Klassiker aus dem 19. Jahrhundert.",
+  "garnitur": "Zitronenscheibe und Minzzweig",
+  "zutaten": [
+   {
+    "m": 50,
+    "e": "ml",
+    "n": "Gin",
+    "v": 40
+   },
+   {
+    "m": 25,
+    "e": "ml",
+    "n": "Frischer Zitronensaft",
+    "v": 0
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Grenadine",
+    "v": 0
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Sodawasser",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Tumbler mit crushed Eis füllen.",
+    "z": []
+   },
+   {
+    "t": "Gin, Zitronensaft und Grenadine in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Mit Eis füllen und kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "Ins Glas abseihen und mit einem Schuss Soda toppen.",
+    "z": [
+     3
+    ]
+   },
+   {
+    "t": "Mit Zitronenscheibe und Minzzweig garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "sauer": 2,
+   "fruchtig": 2,
+   "suess": 1,
+   "herb": 1
+  },
+  "basis": [
+   "gin"
+  ],
+  "stil": [
+   "klassiker"
+  ]
+ },
+ {
   "id": "espresso-martini",
   "name": "Espresso Martini",
   "kategorie": "modern",
@@ -12878,6 +12963,72 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "greyhound",
+  "name": "Greyhound",
+  "kategorie": "longdrink",
+  "glas": "Highball",
+  "technik": "Bauen",
+  "staerke": 2,
+  "zeit": 1,
+  "geschmack": [
+   "herb",
+   "fruchtig"
+  ],
+  "beschreibung": "Wodka mit frischem Grapefruitsaft auf Eis: herb, erfrischend und mit Salzrand als „Salty Dog“ bekannt.",
+  "garnitur": "Grapefruitspalte",
+  "zutaten": [
+   {
+    "m": 50,
+    "e": "ml",
+    "n": "Wodka",
+    "v": 40
+   },
+   {
+    "m": 120,
+    "e": "ml",
+    "n": "Frischer Grapefruitsaft",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Highball-Glas mit Eiswürfeln füllen.",
+    "z": []
+   },
+   {
+    "t": "Wodka eingießen.",
+    "z": [
+     0
+    ]
+   },
+   {
+    "t": "Mit Grapefruitsaft auffüllen und umrühren.",
+    "z": [
+     1
+    ]
+   },
+   {
+    "t": "Mit einer Grapefruitspalte garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation. Variante Salty Dog: mit Salzrand servieren.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "herb": 2,
+   "fruchtig": 2,
+   "sauer": 2
+  },
+  "basis": [
+   "wodka"
+  ],
+  "stil": [
+   "longdrink"
+  ]
+ },
+ {
   "id": "virgin-colada",
   "name": "Virgin Colada",
   "kategorie": "alkoholfrei",
@@ -14591,6 +14742,102 @@ window.REZEPTE = [
    "suess": 2,
    "sauer": 1,
    "wuerzig": 1
+  },
+  "basis": [],
+  "stil": [
+   "alkoholfrei"
+  ]
+ },
+ {
+  "id": "alkoholfreier-gluehwein",
+  "name": "Alkoholfreier Glühwein",
+  "kategorie": "alkoholfrei",
+  "glas": "Glühweinbecher",
+  "technik": "Bauen",
+  "staerke": 0,
+  "zeit": 10,
+  "geschmack": [
+   "würzig",
+   "fruchtig"
+  ],
+  "beschreibung": "Roter Traubensaft mit Orange, Zimt, Nelken und Sternanis heiß serviert: das Weihnachtsmarkt-Aroma ganz ohne Alkohol.",
+  "garnitur": "Orangenscheibe und Zimtstange",
+  "zutaten": [
+   {
+    "m": 200,
+    "e": "ml",
+    "n": "Roter Traubensaft",
+    "v": 0
+   },
+   {
+    "m": 1,
+    "e": "Scheibe",
+    "n": "Bio-Orange",
+    "v": 0,
+    "ml": 0
+   },
+   {
+    "m": 1,
+    "e": "Stk",
+    "n": "Zimtstange",
+    "v": 0,
+    "ml": 0
+   },
+   {
+    "m": 3,
+    "e": "Stk",
+    "n": "Gewürznelken",
+    "v": 0,
+    "ml": 0
+   },
+   {
+    "m": 1,
+    "e": "Stk",
+    "n": "Sternanis",
+    "v": 0,
+    "ml": 0
+   },
+   {
+    "m": 10,
+    "e": "ml",
+    "n": "Frischer Zitronensaft",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Traubensaft und Zitronensaft in einen Topf geben.",
+    "z": [
+     0,
+     5
+    ]
+   },
+   {
+    "t": "Orangenscheibe, Zimt, Nelken und Sternanis dazugeben.",
+    "z": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "t": "Langsam erhitzen und etwa 10 Minuten ziehen lassen, nicht kochen.",
+    "z": []
+   },
+   {
+    "t": "In vorgewärmte Becher gießen und mit Orangenscheibe und Zimtstange servieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Alkoholfreie Variante nach gängigem Standardrezept, Mengen redaktionell festgelegt.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "wuerzig": 3,
+   "fruchtig": 2,
+   "suess": 2
   },
   "basis": [],
   "stil": [
