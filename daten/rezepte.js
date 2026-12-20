@@ -5265,6 +5265,91 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "brooklyn",
+  "name": "Brooklyn",
+  "kategorie": "klassiker",
+  "glas": "Cocktailschale",
+  "technik": "Rühren",
+  "staerke": 4,
+  "zeit": 3,
+  "geschmack": [
+   "herb",
+   "würzig"
+  ],
+  "beschreibung": "Rye Whiskey mit trockenem Wermut, Maraschino und einem Schuss bitterem Orangenlikör: der trockenere, kantigere Bruder des Manhattan.",
+  "garnitur": "Cocktailkirsche",
+  "zutaten": [
+   {
+    "m": 60,
+    "e": "ml",
+    "n": "Rye Whiskey",
+    "v": 40
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Trockener Wermut",
+    "v": 18
+   },
+   {
+    "m": 7.5,
+    "e": "ml",
+    "n": "Maraschino-Likör",
+    "v": 32
+   },
+   {
+    "m": 7.5,
+    "e": "ml",
+    "n": "Amer Picon (oder anderer Orangen-Amaro)",
+    "v": 18
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Cocktailschale kühlen.",
+    "z": []
+   },
+   {
+    "t": "Rührglas mit Eis füllen.",
+    "z": []
+   },
+   {
+    "t": "Rye, Wermut, Maraschino und Amaro dazugeben.",
+    "z": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "t": "Etwa 20 Sekunden rühren.",
+    "z": []
+   },
+   {
+    "t": "In die gekühlte Schale abseihen und mit einer Kirsche garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "herb": 3,
+   "wuerzig": 2,
+   "bitter": 1,
+   "suess": 1
+  },
+  "basis": [
+   "whiskey",
+   "wermut"
+  ],
+  "stil": [
+   "klassiker"
+  ]
+ },
+ {
   "id": "espresso-martini",
   "name": "Espresso Martini",
   "kategorie": "modern",
@@ -8207,6 +8292,101 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "spicy-margarita",
+  "name": "Spicy Margarita",
+  "kategorie": "modern",
+  "glas": "Tumbler (Rocks)",
+  "technik": "Shaken",
+  "staerke": 3,
+  "zeit": 3,
+  "geschmack": [
+   "würzig",
+   "sauer"
+  ],
+  "beschreibung": "Tequila, Orangenlikör, Limette und Agave mit frischen Jalapeño-Scheiben: die Margarita mit feurigem Kick.",
+  "garnitur": "Salz-Chili-Rand und Jalapeño-Scheibe",
+  "zutaten": [
+   {
+    "m": 2,
+    "e": "Scheiben",
+    "n": "Frische Jalapeño",
+    "v": 0,
+    "ml": 0
+   },
+   {
+    "m": 50,
+    "e": "ml",
+    "n": "Tequila Blanco",
+    "v": 40
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Triple Sec (Orangenlikör)",
+    "v": 40
+   },
+   {
+    "m": 25,
+    "e": "ml",
+    "n": "Frischer Limettensaft",
+    "v": 0
+   },
+   {
+    "m": 10,
+    "e": "ml",
+    "n": "Agavensirup",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Glasrand mit Limette befeuchten und in eine Mischung aus Salz und Chili tauchen.",
+    "z": []
+   },
+   {
+    "t": "Jalapeño-Scheiben im Shaker leicht andrücken.",
+    "z": [
+     0
+    ]
+   },
+   {
+    "t": "Tequila, Triple Sec, Limettensaft und Agavensirup dazugeben.",
+    "z": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "t": "Mit Eis füllen und kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "Doppelt ins Glas auf frisches Eis abseihen und mit einer Jalapeño-Scheibe garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Beliebte Margarita-Variante außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "wuerzig": 3,
+   "sauer": 2,
+   "suess": 1,
+   "salzig": 1
+  },
+  "basis": [
+   "tequila",
+   "likoer"
+  ],
+  "stil": [
+   "modern",
+   "exotisch"
+  ]
+ },
+ {
   "id": "pina-colada",
   "name": "Piña Colada",
   "kategorie": "exotisch",
@@ -10640,6 +10820,107 @@ window.REZEPTE = [
    "rum",
    "brandy",
    "gin"
+  ],
+  "stil": [
+   "exotisch"
+  ]
+ },
+ {
+  "id": "rum-swizzle",
+  "name": "Rum Swizzle",
+  "kategorie": "exotisch",
+  "glas": "Hohes Glas",
+  "technik": "Bauen",
+  "staerke": 3,
+  "zeit": 4,
+  "geschmack": [
+   "fruchtig",
+   "würzig"
+  ],
+  "beschreibung": "Dunkler und goldener Rum mit Ananas, Orange, Falernum und Bitters auf crushed Eis gequirlt: der Nationaldrink der Bermudas.",
+  "garnitur": "Orangenscheibe und Kirsche",
+  "zutaten": [
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Dunkler Rum",
+    "v": 40
+   },
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Goldener Rum",
+    "v": 40
+   },
+   {
+    "m": 60,
+    "e": "ml",
+    "n": "Ananassaft",
+    "v": 0
+   },
+   {
+    "m": 60,
+    "e": "ml",
+    "n": "Orangensaft",
+    "v": 0
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Falernum",
+    "v": 11
+   },
+   {
+    "m": 10,
+    "e": "ml",
+    "n": "Grenadine",
+    "v": 0
+   },
+   {
+    "m": 3,
+    "e": "Dash",
+    "n": "Angostura Bitters",
+    "v": 44.7,
+    "ml": 0.6
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Alle Zutaten in ein großes Glas oder einen Krug geben.",
+    "z": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "t": "Mit crushed Eis füllen.",
+    "z": []
+   },
+   {
+    "t": "Mit einem Swizzle-Stab kräftig quirlen, bis sich Schaum bildet.",
+    "z": []
+   },
+   {
+    "t": "In hohe Gläser auf frisches Eis gießen und mit Orangenscheibe und Kirsche garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 3,
+   "wuerzig": 2,
+   "suess": 2
+  },
+  "basis": [
+   "rum"
   ],
   "stil": [
    "exotisch"
