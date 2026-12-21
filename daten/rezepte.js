@@ -5350,6 +5350,92 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "widows-kiss",
+  "name": "Widow's Kiss",
+  "kategorie": "klassiker",
+  "glas": "Cocktailschale",
+  "technik": "Rühren",
+  "staerke": 4,
+  "zeit": 3,
+  "geschmack": [
+   "würzig",
+   "süß"
+  ],
+  "beschreibung": "Calvados mit gelbem Chartreuse, Bénédictine und Bitters: ein Kräuter-Apfel-Klassiker aus den 1890ern, warm und komplex.",
+  "garnitur": "Cocktailkirsche",
+  "zutaten": [
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Calvados",
+    "v": 40
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Gelber Chartreuse",
+    "v": 40
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Bénédictine",
+    "v": 40
+   },
+   {
+    "m": 2,
+    "e": "Dash",
+    "n": "Angostura Bitters",
+    "v": 44.7,
+    "ml": 0.4
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Cocktailschale kühlen.",
+    "z": []
+   },
+   {
+    "t": "Rührglas mit Eis füllen.",
+    "z": []
+   },
+   {
+    "t": "Calvados, Chartreuse, Bénédictine und Bitters dazugeben.",
+    "z": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "t": "Gut rühren, bis alles kalt ist.",
+    "z": []
+   },
+   {
+    "t": "In die gekühlte Schale abseihen und mit einer Kirsche garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "wuerzig": 3,
+   "suess": 2,
+   "fruchtig": 1,
+   "herb": 1
+  },
+  "basis": [
+   "brandy",
+   "likoer"
+  ],
+  "stil": [
+   "klassiker"
+  ]
+ },
+ {
   "id": "espresso-martini",
   "name": "Espresso Martini",
   "kategorie": "modern",
@@ -8384,6 +8470,80 @@ window.REZEPTE = [
   "stil": [
    "modern",
    "exotisch"
+  ]
+ },
+ {
+  "id": "white-negroni",
+  "name": "White Negroni",
+  "kategorie": "modern",
+  "glas": "Tumbler (Rocks)",
+  "technik": "Rühren",
+  "staerke": 3,
+  "zeit": 3,
+  "geschmack": [
+   "bitter",
+   "herb"
+  ],
+  "beschreibung": "Gin, Lillet Blanc und Enzianlikör: der helle Negroni aus London, blumig-bitter statt rot und süß.",
+  "garnitur": "Zitronenzeste",
+  "zutaten": [
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Gin",
+    "v": 40
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Lillet Blanc",
+    "v": 17
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Enzianlikör (z. B. Suze)",
+    "v": 15
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Rührglas mit Eis füllen.",
+    "z": []
+   },
+   {
+    "t": "Gin, Lillet und Enzianlikör dazugeben.",
+    "z": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Etwa 20 Sekunden rühren.",
+    "z": []
+   },
+   {
+    "t": "In einen Tumbler auf frisches Eis abseihen und mit Zitronenzeste garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Moderner Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "bitter": 2,
+   "herb": 3,
+   "wuerzig": 1,
+   "suess": 1
+  },
+  "basis": [
+   "gin",
+   "wermut"
+  ],
+  "stil": [
+   "modern"
   ]
  },
  {
@@ -13304,6 +13464,80 @@ window.REZEPTE = [
   },
   "basis": [
    "wodka"
+  ],
+  "stil": [
+   "longdrink"
+  ]
+ },
+ {
+  "id": "harvey-wallbanger",
+  "name": "Harvey Wallbanger",
+  "kategorie": "longdrink",
+  "glas": "Highball",
+  "technik": "Bauen",
+  "staerke": 2,
+  "zeit": 2,
+  "geschmack": [
+   "fruchtig",
+   "süß"
+  ],
+  "beschreibung": "Wodka mit Orangensaft und einem Schuss Galliano obenauf: der Screwdriver mit Vanille-Anis-Note, Kult der 1970er.",
+  "garnitur": "Orangenscheibe und Kirsche",
+  "zutaten": [
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Wodka",
+    "v": 40
+   },
+   {
+    "m": 90,
+    "e": "ml",
+    "n": "Orangensaft",
+    "v": 0
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Galliano",
+    "v": 42.3
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Highball-Glas mit Eiswürfeln füllen.",
+    "z": []
+   },
+   {
+    "t": "Wodka und Orangensaft eingießen und umrühren.",
+    "z": [
+     0,
+     1
+    ]
+   },
+   {
+    "t": "Galliano langsam über einen Löffelrücken obenauf gießen.",
+    "z": [
+     2
+    ]
+   },
+   {
+    "t": "Mit Orangenscheibe und Kirsche garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 3,
+   "suess": 2,
+   "wuerzig": 1
+  },
+  "basis": [
+   "wodka",
+   "likoer"
   ],
   "stil": [
    "longdrink"
