@@ -5436,6 +5436,101 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "hot-buttered-rum",
+  "name": "Hot Buttered Rum",
+  "kategorie": "klassiker",
+  "glas": "Glas mit Henkel",
+  "technik": "Bauen",
+  "staerke": 2,
+  "zeit": 5,
+  "geschmack": [
+   "würzig",
+   "süß"
+  ],
+  "beschreibung": "Dunkler Rum mit Butter, braunem Zucker und Wintergewürzen, mit heißem Wasser aufgegossen: ein wärmender Klassiker aus Neuengland.",
+  "garnitur": "Zimtstange und frisch geriebene Muskatnuss",
+  "zutaten": [
+   {
+    "m": 1,
+    "e": "TL",
+    "n": "Weiche Butter",
+    "v": 0,
+    "ml": 0
+   },
+   {
+    "m": 1,
+    "e": "TL",
+    "n": "Brauner Zucker",
+    "v": 0,
+    "ml": 0
+   },
+   {
+    "m": 1,
+    "e": "Prise",
+    "n": "Zimt, Nelke und Muskat",
+    "v": 0,
+    "ml": 0
+   },
+   {
+    "m": 60,
+    "e": "ml",
+    "n": "Dunkler Rum",
+    "v": 40
+   },
+   {
+    "m": 120,
+    "e": "ml",
+    "n": "Heißes Wasser",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Glas mit heißem Wasser vorwärmen, dann ausleeren.",
+    "z": []
+   },
+   {
+    "t": "Butter, braunen Zucker und Gewürze im Glas verrühren.",
+    "z": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Rum dazugeben.",
+    "z": [
+     3
+    ]
+   },
+   {
+    "t": "Mit heißem Wasser aufgießen und rühren, bis sich die Butter gelöst hat.",
+    "z": [
+     4
+    ]
+   },
+   {
+    "t": "Mit Zimtstange und Muskat garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Traditionelles Rezept, Mengen redaktionell festgelegt.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "wuerzig": 3,
+   "suess": 2,
+   "cremig": 1
+  },
+  "basis": [
+   "rum"
+  ],
+  "stil": [
+   "klassiker"
+  ]
+ },
+ {
   "id": "espresso-martini",
   "name": "Espresso Martini",
   "kategorie": "modern",
@@ -11087,6 +11182,86 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "blue-hawaiian",
+  "name": "Blue Hawaiian",
+  "kategorie": "exotisch",
+  "glas": "Hurricane-Glas",
+  "technik": "Shaken",
+  "staerke": 2,
+  "zeit": 3,
+  "geschmack": [
+   "fruchtig",
+   "cremig"
+  ],
+  "beschreibung": "Weißer Rum mit Blue Curaçao, Ananas und Kokoscreme: türkisblau wie eine hawaiianische Lagune, süß und cremig.",
+  "garnitur": "Ananasstück und Kirsche",
+  "zutaten": [
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Weißer Rum",
+    "v": 40
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Blue Curaçao",
+    "v": 25
+   },
+   {
+    "m": 60,
+    "e": "ml",
+    "n": "Ananassaft",
+    "v": 0
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Kokoscreme",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Glas mit crushed Eis füllen.",
+    "z": []
+   },
+   {
+    "t": "Rum, Blue Curaçao, Ananassaft und Kokoscreme in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "t": "Mit Eis füllen und kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "Ins Glas abseihen und mit Ananas und Kirsche garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Tiki-Drink außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 3,
+   "cremig": 2,
+   "suess": 3
+  },
+  "basis": [
+   "rum",
+   "likoer"
+  ],
+  "stil": [
+   "exotisch"
+  ]
+ },
+ {
   "id": "mojito",
   "name": "Mojito",
   "kategorie": "longdrink",
@@ -15352,6 +15527,93 @@ window.REZEPTE = [
   "profil": {
    "wuerzig": 3,
    "fruchtig": 2,
+   "suess": 2
+  },
+  "basis": [],
+  "stil": [
+   "alkoholfrei"
+  ]
+ },
+ {
+  "id": "bratapfelpunsch",
+  "name": "Bratapfelpunsch",
+  "kategorie": "alkoholfrei",
+  "glas": "Glühweinbecher",
+  "technik": "Bauen",
+  "staerke": 0,
+  "zeit": 10,
+  "geschmack": [
+   "fruchtig",
+   "würzig"
+  ],
+  "beschreibung": "Naturtrüber Apfelsaft mit Vanille, Zimt und einem Hauch Mandel heiß serviert: schmeckt wie ein Bratapfel aus dem Ofen, ganz ohne Alkohol.",
+  "garnitur": "Apfelscheibe und Zimtstange",
+  "zutaten": [
+   {
+    "m": 200,
+    "e": "ml",
+    "n": "Naturtrüber Apfelsaft",
+    "v": 0
+   },
+   {
+    "m": 1,
+    "e": "Stk",
+    "n": "Zimtstange",
+    "v": 0,
+    "ml": 0
+   },
+   {
+    "m": 0.5,
+    "e": "Stk",
+    "n": "Vanilleschote",
+    "v": 0,
+    "ml": 0
+   },
+   {
+    "m": 10,
+    "e": "ml",
+    "n": "Mandelsirup",
+    "v": 0
+   },
+   {
+    "m": 10,
+    "e": "ml",
+    "n": "Frischer Zitronensaft",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Apfelsaft, Mandelsirup und Zitronensaft in einen Topf geben.",
+    "z": [
+     0,
+     3,
+     4
+    ]
+   },
+   {
+    "t": "Zimtstange und aufgeschnittene Vanilleschote dazugeben.",
+    "z": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Langsam erhitzen und etwa 10 Minuten ziehen lassen, nicht kochen.",
+    "z": []
+   },
+   {
+    "t": "In vorgewärmte Becher gießen und mit Apfelscheibe und Zimtstange servieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Alkoholfreies Winterrezept nach gängigem Standardrezept, Mengen redaktionell festgelegt.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 3,
+   "wuerzig": 2,
    "suess": 2
   },
   "basis": [],
