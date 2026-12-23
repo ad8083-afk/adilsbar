@@ -5531,6 +5531,138 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "white-russian",
+  "name": "White Russian",
+  "kategorie": "klassiker",
+  "glas": "Tumbler",
+  "technik": "Bauen",
+  "staerke": 2,
+  "zeit": 2,
+  "geschmack": [
+   "cremig",
+   "süß"
+  ],
+  "beschreibung": "Wodka und Kaffeelikör mit einer Haube aus Sahne: samtig, süß und mit feinem Kaffeearoma.",
+  "garnitur": "Keine",
+  "zutaten": [
+   {
+    "m": 50,
+    "e": "ml",
+    "n": "Wodka",
+    "v": 40
+   },
+   {
+    "m": 20,
+    "e": "ml",
+    "n": "Kaffeelikör",
+    "v": 20
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Sahne",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Tumbler mit Eiswürfeln füllen.",
+    "z": []
+   },
+   {
+    "t": "Wodka und Kaffeelikör ins Glas geben und kurz rühren.",
+    "z": [
+     0,
+     1
+    ]
+   },
+   {
+    "t": "Sahne vorsichtig obenauf gießen.",
+    "z": [
+     2
+    ]
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "cremig": 3,
+   "suess": 2,
+   "kaffee": 2
+  },
+  "basis": [
+   "wodka",
+   "likoer"
+  ],
+  "stil": [
+   "klassiker"
+  ]
+ },
+ {
+  "id": "godfather",
+  "name": "Godfather",
+  "kategorie": "klassiker",
+  "glas": "Tumbler",
+  "technik": "Bauen",
+  "staerke": 3,
+  "zeit": 2,
+  "geschmack": [
+   "süß",
+   "herb"
+  ],
+  "beschreibung": "Scotch Whisky und Amaretto zu gleichen Teilen auf Eis: kräftig, mit süßem Mandelton und rauchig-malzigem Abgang.",
+  "garnitur": "Keine",
+  "zutaten": [
+   {
+    "m": 35,
+    "e": "ml",
+    "n": "Scotch Whisky",
+    "v": 40
+   },
+   {
+    "m": 35,
+    "e": "ml",
+    "n": "Amaretto",
+    "v": 28
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Tumbler mit Eiswürfeln füllen.",
+    "z": []
+   },
+   {
+    "t": "Whisky und Amaretto ins Glas geben.",
+    "z": [
+     0,
+     1
+    ]
+   },
+   {
+    "t": "Kurz umrühren und servieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "suess": 2,
+   "herb": 2,
+   "rauchig": 1
+  },
+  "basis": [
+   "whiskey",
+   "likoer"
+  ],
+  "stil": [
+   "klassiker"
+  ]
+ },
+ {
   "id": "espresso-martini",
   "name": "Espresso Martini",
   "kategorie": "modern",
@@ -13713,6 +13845,86 @@ window.REZEPTE = [
   "basis": [
    "wodka",
    "likoer"
+  ],
+  "stil": [
+   "longdrink"
+  ]
+ },
+ {
+  "id": "tom-collins",
+  "name": "Tom Collins",
+  "kategorie": "longdrink",
+  "glas": "Collins-Glas",
+  "technik": "Bauen",
+  "staerke": 1,
+  "zeit": 3,
+  "geschmack": [
+   "sauer",
+   "spritzig"
+  ],
+  "beschreibung": "Gin mit frischer Zitrone und Zucker, aufgefüllt mit Soda: der Urahn aller Collins-Drinks, spritzig und erfrischend.",
+  "garnitur": "Zitronenscheibe und Cocktailkirsche",
+  "zutaten": [
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Gin",
+    "v": 40
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Frischer Zitronensaft",
+    "v": 0
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Zuckersirup",
+    "v": 0
+   },
+   {
+    "m": 60,
+    "e": "ml",
+    "n": "Sodawasser",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Collins-Glas mit Eiswürfeln füllen.",
+    "z": []
+   },
+   {
+    "t": "Gin, Zitronensaft und Zuckersirup ins Glas geben.",
+    "z": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Mit Sodawasser auffüllen und kurz umrühren.",
+    "z": [
+     3
+    ]
+   },
+   {
+    "t": "Mit Zitronenscheibe und Kirsche garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "sauer": 2,
+   "fruchtig": 1,
+   "suess": 1
+  },
+  "basis": [
+   "gin"
   ],
   "stil": [
    "longdrink"
