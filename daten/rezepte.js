@@ -5663,6 +5663,109 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "tom-and-jerry",
+  "name": "Tom and Jerry",
+  "kategorie": "klassiker",
+  "glas": "Glas mit Henkel",
+  "technik": "Bauen",
+  "staerke": 2,
+  "zeit": 8,
+  "geschmack": [
+   "cremig",
+   "würzig"
+  ],
+  "beschreibung": "Heißer Weihnachtsklassiker aus Amerika: schaumig geschlagenes Ei mit Zucker und Gewürzen, dazu Rum, Cognac und heiße Milch.",
+  "garnitur": "Frisch geriebene Muskatnuss",
+  "zutaten": [
+   {
+    "m": 1,
+    "e": "Stk",
+    "n": "Ei (getrennt)",
+    "v": 0,
+    "ml": 50
+   },
+   {
+    "m": 1,
+    "e": "EL",
+    "n": "Zucker",
+    "v": 0,
+    "ml": 0
+   },
+   {
+    "m": 1,
+    "e": "Prise",
+    "n": "Zimt, Nelke und Piment",
+    "v": 0,
+    "ml": 0
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Dunkler Rum",
+    "v": 40
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Cognac",
+    "v": 40
+   },
+   {
+    "m": 120,
+    "e": "ml",
+    "n": "Heiße Milch",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Eiweiß steif schlagen, Eigelb mit Zucker und Gewürzen cremig rühren.",
+    "z": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Beides vorsichtig zu einem lockeren Teig vermengen und in ein vorgewärmtes Glas geben.",
+    "z": []
+   },
+   {
+    "t": "Rum und Cognac dazugeben und unterrühren.",
+    "z": [
+     3,
+     4
+    ]
+   },
+   {
+    "t": "Mit heißer Milch aufgießen und dabei rühren, bis es schäumt.",
+    "z": [
+     5
+    ]
+   },
+   {
+    "t": "Mit Muskatnuss bestreuen.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Traditionelles Rezept, Mengen redaktionell festgelegt. Enthält rohes Ei.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "cremig": 3,
+   "wuerzig": 2,
+   "suess": 2
+  },
+  "basis": [
+   "rum",
+   "brandy"
+  ],
+  "stil": [
+   "klassiker"
+  ]
+ },
+ {
   "id": "espresso-martini",
   "name": "Espresso Martini",
   "kategorie": "modern",
@@ -8768,6 +8871,67 @@ window.REZEPTE = [
   "basis": [
    "gin",
    "wermut"
+  ],
+  "stil": [
+   "modern"
+  ]
+ },
+ {
+  "id": "rossini",
+  "name": "Rossini",
+  "kategorie": "modern",
+  "glas": "Sektflöte",
+  "technik": "Bauen",
+  "staerke": 1,
+  "zeit": 3,
+  "geschmack": [
+   "fruchtig",
+   "spritzig"
+  ],
+  "beschreibung": "Püree aus frischen Erdbeeren, aufgefüllt mit eiskaltem Prosecco: die rote Schwester des Bellini, benannt nach dem Komponisten.",
+  "garnitur": "Halbe Erdbeere am Glasrand",
+  "zutaten": [
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Erdbeerpüree",
+    "v": 0
+   },
+   {
+    "m": 120,
+    "e": "ml",
+    "n": "Prosecco (gekühlt)",
+    "v": 11
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Erdbeerpüree in die gekühlte Sektflöte geben.",
+    "z": [
+     0
+    ]
+   },
+   {
+    "t": "Langsam mit Prosecco auffüllen.",
+    "z": [
+     1
+    ]
+   },
+   {
+    "t": "Einmal vorsichtig umrühren und mit Erdbeere garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 3,
+   "suess": 2
+  },
+  "basis": [
+   "schaumwein"
   ],
   "stil": [
    "modern"
@@ -13925,6 +14089,74 @@ window.REZEPTE = [
   },
   "basis": [
    "gin"
+  ],
+  "stil": [
+   "longdrink"
+  ]
+ },
+ {
+  "id": "bay-breeze",
+  "name": "Bay Breeze",
+  "kategorie": "longdrink",
+  "glas": "Highball-Glas",
+  "technik": "Bauen",
+  "staerke": 1,
+  "zeit": 2,
+  "geschmack": [
+   "fruchtig",
+   "süß"
+  ],
+  "beschreibung": "Wodka mit Cranberry- und Ananassaft: ein leichter, fruchtiger Longdrink aus der Familie des Sea Breeze.",
+  "garnitur": "Limettenspalte",
+  "zutaten": [
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Wodka",
+    "v": 40
+   },
+   {
+    "m": 90,
+    "e": "ml",
+    "n": "Cranberrysaft",
+    "v": 0
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Ananassaft",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Highball-Glas mit Eiswürfeln füllen.",
+    "z": []
+   },
+   {
+    "t": "Wodka, Cranberrysaft und Ananassaft ins Glas geben.",
+    "z": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Umrühren und mit Limettenspalte garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 3,
+   "suess": 2,
+   "sauer": 1
+  },
+  "basis": [
+   "wodka"
   ],
   "stil": [
    "longdrink"
