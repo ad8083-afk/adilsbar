@@ -5766,6 +5766,63 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "kir-royal",
+  "name": "Kir Royal",
+  "kategorie": "klassiker",
+  "glas": "Sektflöte",
+  "technik": "Bauen",
+  "staerke": 1,
+  "zeit": 2,
+  "geschmack": [
+   "fruchtig",
+   "spritzig"
+  ],
+  "beschreibung": "Johannisbeerlikör mit Champagner aufgefüllt: die festliche Variante des Kir, tiefrot und prickelnd.",
+  "garnitur": "Keine",
+  "zutaten": [
+   {
+    "m": 10,
+    "e": "ml",
+    "n": "Crème de Cassis",
+    "v": 16
+   },
+   {
+    "m": 120,
+    "e": "ml",
+    "n": "Champagner (gekühlt)",
+    "v": 12
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Crème de Cassis in die gekühlte Sektflöte geben.",
+    "z": [
+     0
+    ]
+   },
+   {
+    "t": "Langsam mit Champagner auffüllen.",
+    "z": [
+     1
+    ]
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 2,
+   "suess": 1
+  },
+  "basis": [
+   "schaumwein"
+  ],
+  "stil": [
+   "klassiker"
+  ]
+ },
+ {
   "id": "espresso-martini",
   "name": "Espresso Martini",
   "kategorie": "modern",
@@ -8932,6 +8989,86 @@ window.REZEPTE = [
   },
   "basis": [
    "schaumwein"
+  ],
+  "stil": [
+   "modern"
+  ]
+ },
+ {
+  "id": "mudslide",
+  "name": "Mudslide",
+  "kategorie": "modern",
+  "glas": "Tumbler",
+  "technik": "Shaken",
+  "staerke": 2,
+  "zeit": 3,
+  "geschmack": [
+   "cremig",
+   "süß"
+  ],
+  "beschreibung": "Wodka mit Kaffeelikör, Irish Cream und Sahne: ein schokoladig-cremiger Dessertdrink, wie ein flüssiges Tiramisu.",
+  "garnitur": "Geraspelte Schokolade",
+  "zutaten": [
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Wodka",
+    "v": 40
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Kaffeelikör",
+    "v": 20
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Irish Cream",
+    "v": 17
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Sahne",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Tumbler mit Eiswürfeln füllen.",
+    "z": []
+   },
+   {
+    "t": "Wodka, Kaffeelikör, Irish Cream und Sahne in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "t": "Mit Eis kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "Ins Glas abseihen und mit Schokolade bestreuen.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "cremig": 3,
+   "suess": 3,
+   "kaffee": 2
+  },
+  "basis": [
+   "wodka",
+   "likoer"
   ],
   "stil": [
    "modern"
@@ -16057,6 +16194,92 @@ window.REZEPTE = [
   "credit": null,
   "profil": {
    "fruchtig": 3,
+   "wuerzig": 2,
+   "suess": 2
+  },
+  "basis": [],
+  "stil": [
+   "alkoholfrei"
+  ]
+ },
+ {
+  "id": "alkoholfreier-eggnog",
+  "name": "Alkoholfreier Eggnog",
+  "kategorie": "alkoholfrei",
+  "glas": "Tumbler",
+  "technik": "Shaken",
+  "staerke": 0,
+  "zeit": 4,
+  "geschmack": [
+   "cremig",
+   "würzig"
+  ],
+  "beschreibung": "Der Weihnachtsklassiker ohne Alkohol: Milch, Sahne und Ei mit Vanille, Zimt und Muskat, samtig geshakt.",
+  "garnitur": "Frisch geriebene Muskatnuss und Zimtstange",
+  "zutaten": [
+   {
+    "m": 1,
+    "e": "Stk",
+    "n": "Eigelb",
+    "v": 0,
+    "ml": 20
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Zuckersirup",
+    "v": 0
+   },
+   {
+    "m": 90,
+    "e": "ml",
+    "n": "Milch",
+    "v": 0
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Sahne",
+    "v": 0
+   },
+   {
+    "m": 1,
+    "e": "Prise",
+    "n": "Vanille, Zimt und Muskat",
+    "v": 0,
+    "ml": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Eigelb, Zuckersirup, Milch, Sahne und Gewürze in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "t": "Erst ohne Eis kräftig shaken, dann mit Eis noch einmal.",
+    "z": []
+   },
+   {
+    "t": "In den Tumbler abseihen.",
+    "z": []
+   },
+   {
+    "t": "Mit Muskatnuss und Zimtstange garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Alkoholfreie Variante nach gängigem Standardrezept, Mengen redaktionell festgelegt. Enthält rohes Ei.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "cremig": 3,
    "wuerzig": 2,
    "suess": 2
   },
