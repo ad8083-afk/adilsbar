@@ -5823,6 +5823,74 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "charlie-chaplin",
+  "name": "Charlie Chaplin",
+  "kategorie": "klassiker",
+  "glas": "Coupette",
+  "technik": "Shaken",
+  "staerke": 2,
+  "zeit": 3,
+  "geschmack": [
+   "fruchtig",
+   "sauer"
+  ],
+  "beschreibung": "Schlehenlikör, Aprikosenlikör und Limette zu gleichen Teilen: ein fruchtig-saurer Klassiker aus dem New York der Vorkriegszeit.",
+  "garnitur": "Limettenzeste",
+  "zutaten": [
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Sloe Gin",
+    "v": 26
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Aprikosenlikör",
+    "v": 24
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Frischer Limettensaft",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Sloe Gin, Aprikosenlikör und Limettensaft in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Mit Eis kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "In die gekühlte Coupette abseihen und mit Limettenzeste garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 3,
+   "sauer": 2,
+   "suess": 2
+  },
+  "basis": [
+   "likoer"
+  ],
+  "stil": [
+   "klassiker"
+  ]
+ },
+ {
   "id": "espresso-martini",
   "name": "Espresso Martini",
   "kategorie": "modern",
@@ -9068,6 +9136,66 @@ window.REZEPTE = [
   },
   "basis": [
    "wodka",
+   "likoer"
+  ],
+  "stil": [
+   "modern"
+  ]
+ },
+ {
+  "id": "fuzzy-navel",
+  "name": "Fuzzy Navel",
+  "kategorie": "modern",
+  "glas": "Highball-Glas",
+  "technik": "Bauen",
+  "staerke": 1,
+  "zeit": 2,
+  "geschmack": [
+   "fruchtig",
+   "süß"
+  ],
+  "beschreibung": "Pfirsichlikör mit Orangensaft: ein einfacher, sonniger Drink aus den 1980er-Jahren, fruchtig und leicht.",
+  "garnitur": "Orangenscheibe",
+  "zutaten": [
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Pfirsichlikör",
+    "v": 20
+   },
+   {
+    "m": 120,
+    "e": "ml",
+    "n": "Orangensaft",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Highball-Glas mit Eiswürfeln füllen.",
+    "z": []
+   },
+   {
+    "t": "Pfirsichlikör und Orangensaft dazugeben.",
+    "z": [
+     0,
+     1
+    ]
+   },
+   {
+    "t": "Umrühren und mit Orangenscheibe garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 3,
+   "suess": 2
+  },
+  "basis": [
    "likoer"
   ],
   "stil": [
@@ -14294,6 +14422,81 @@ window.REZEPTE = [
   },
   "basis": [
    "wodka"
+  ],
+  "stil": [
+   "longdrink"
+  ]
+ },
+ {
+  "id": "salty-dog",
+  "name": "Salty Dog",
+  "kategorie": "longdrink",
+  "glas": "Highball-Glas",
+  "technik": "Bauen",
+  "staerke": 1,
+  "zeit": 3,
+  "geschmack": [
+   "herb",
+   "salzig"
+  ],
+  "beschreibung": "Gin mit frischem Grapefruitsaft im Glas mit Salzrand: herb, erfrischend und mit feiner salziger Note.",
+  "garnitur": "Salzrand und Grapefruitspalte",
+  "zutaten": [
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Gin",
+    "v": 40
+   },
+   {
+    "m": 120,
+    "e": "ml",
+    "n": "Grapefruitsaft",
+    "v": 0
+   },
+   {
+    "m": 1,
+    "e": "Prise",
+    "n": "Grobes Salz für den Rand",
+    "v": 0,
+    "ml": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Glasrand mit Grapefruit befeuchten und in Salz tupfen.",
+    "z": [
+     2
+    ]
+   },
+   {
+    "t": "Glas mit Eiswürfeln füllen.",
+    "z": []
+   },
+   {
+    "t": "Gin und Grapefruitsaft dazugeben und umrühren.",
+    "z": [
+     0,
+     1
+    ]
+   },
+   {
+    "t": "Mit Grapefruitspalte garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "herb": 2,
+   "salzig": 2,
+   "fruchtig": 2,
+   "sauer": 1
+  },
+  "basis": [
+   "gin"
   ],
   "stil": [
    "longdrink"
