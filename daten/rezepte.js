@@ -5891,6 +5891,90 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "rosita",
+  "name": "Rosita",
+  "kategorie": "klassiker",
+  "glas": "Tumbler",
+  "technik": "Rühren",
+  "staerke": 3,
+  "zeit": 3,
+  "geschmack": [
+   "bitter",
+   "herb"
+  ],
+  "beschreibung": "Tequila mit süßem und trockenem Wermut und einem Schuss Campari: ein eleganter, bittersüßer Verwandter des Negroni.",
+  "garnitur": "Zitronenzeste",
+  "zutaten": [
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Tequila Reposado",
+    "v": 40
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Roter Wermut",
+    "v": 16
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Trockener Wermut",
+    "v": 18
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Campari",
+    "v": 25
+   },
+   {
+    "m": 1,
+    "e": "Spritzer",
+    "n": "Angostura Bitters",
+    "v": 44,
+    "ml": 1
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Alle Zutaten in ein Rührglas mit Eis geben.",
+    "z": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "t": "Etwa 30 Sekunden kalt rühren.",
+    "z": []
+   },
+   {
+    "t": "In einen Tumbler auf frisches Eis abseihen und mit Zitronenzeste garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "bitter": 2,
+   "herb": 2,
+   "suess": 1
+  },
+  "basis": [
+   "tequila",
+   "wermut"
+  ],
+  "stil": [
+   "klassiker"
+  ]
+ },
+ {
   "id": "espresso-martini",
   "name": "Espresso Martini",
   "kategorie": "modern",
@@ -11823,6 +11907,98 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "missionarys-downfall",
+  "name": "Missionary's Downfall",
+  "kategorie": "exotisch",
+  "glas": "Coupette",
+  "technik": "Mixen",
+  "staerke": 2,
+  "zeit": 4,
+  "geschmack": [
+   "fruchtig",
+   "frisch"
+  ],
+  "beschreibung": "Weißer Rum mit Pfirsichlikör, Honig, Limette, Ananas und frischer Minze, im Mixer mit Eis aufgeschlagen: ein Tiki-Klassiker aus den 1940ern.",
+  "garnitur": "Minzzweig",
+  "zutaten": [
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Weißer Rum",
+    "v": 40
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Pfirsichlikör",
+    "v": 20
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Honigsirup",
+    "v": 0
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Frischer Limettensaft",
+    "v": 0
+   },
+   {
+    "m": 3,
+    "e": "Stk",
+    "n": "Frische Ananasstücke",
+    "v": 0,
+    "ml": 30
+   },
+   {
+    "m": 10,
+    "e": "Blätter",
+    "n": "Minze",
+    "v": 0,
+    "ml": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Alle Zutaten in den Mixer geben.",
+    "z": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   {
+    "t": "Eine Handvoll crushed Eis dazugeben und kurz glatt mixen.",
+    "z": []
+   },
+   {
+    "t": "In die gekühlte Coupette gießen und mit Minzzweig garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Tiki-Drink außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 3,
+   "sauer": 1,
+   "suess": 2,
+   "herb": 1
+  },
+  "basis": [
+   "rum"
+  ],
+  "stil": [
+   "exotisch"
+  ]
+ },
+ {
   "id": "mojito",
   "name": "Mojito",
   "kategorie": "longdrink",
@@ -14497,6 +14673,86 @@ window.REZEPTE = [
   },
   "basis": [
    "gin"
+  ],
+  "stil": [
+   "longdrink"
+  ]
+ },
+ {
+  "id": "sloe-gin-fizz",
+  "name": "Sloe Gin Fizz",
+  "kategorie": "longdrink",
+  "glas": "Highball-Glas",
+  "technik": "Shaken",
+  "staerke": 1,
+  "zeit": 3,
+  "geschmack": [
+   "fruchtig",
+   "spritzig"
+  ],
+  "beschreibung": "Schlehenlikör mit Zitrone und Zucker geshakt und mit Soda aufgefüllt: rubinrot, fruchtig-herb und prickelnd.",
+  "garnitur": "Zitronenscheibe",
+  "zutaten": [
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Sloe Gin",
+    "v": 26
+   },
+   {
+    "m": 25,
+    "e": "ml",
+    "n": "Frischer Zitronensaft",
+    "v": 0
+   },
+   {
+    "m": 10,
+    "e": "ml",
+    "n": "Zuckersirup",
+    "v": 0
+   },
+   {
+    "m": 60,
+    "e": "ml",
+    "n": "Sodawasser",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Sloe Gin, Zitronensaft und Zuckersirup in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Mit Eis kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "In ein Highball-Glas auf Eis abseihen.",
+    "z": []
+   },
+   {
+    "t": "Mit Sodawasser auffüllen und mit Zitronenscheibe garnieren.",
+    "z": [
+     3
+    ]
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 3,
+   "sauer": 2,
+   "suess": 1
+  },
+  "basis": [
+   "likoer"
   ],
   "stil": [
    "longdrink"
