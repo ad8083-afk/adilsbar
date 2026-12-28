@@ -5975,6 +5975,83 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "el-presidente",
+  "name": "El Presidente",
+  "kategorie": "klassiker",
+  "glas": "Coupette",
+  "technik": "Rühren",
+  "staerke": 3,
+  "zeit": 3,
+  "geschmack": [
+   "fruchtig",
+   "herb"
+  ],
+  "beschreibung": "Weißer Rum mit Wermut Blanc, Orangenlikör und einem Hauch Grenadine: ein eleganter Klassiker aus dem Havanna der 1920er-Jahre.",
+  "garnitur": "Orangenzeste",
+  "zutaten": [
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Weißer Rum",
+    "v": 40
+   },
+   {
+    "m": 22,
+    "e": "ml",
+    "n": "Wermut Blanc",
+    "v": 16
+   },
+   {
+    "m": 7,
+    "e": "ml",
+    "n": "Orangenlikör (Curaçao)",
+    "v": 40
+   },
+   {
+    "m": 1,
+    "e": "TL",
+    "n": "Grenadine",
+    "v": 0,
+    "ml": 5
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Alle Zutaten in ein Rührglas mit Eis geben.",
+    "z": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "t": "Etwa 30 Sekunden kalt rühren.",
+    "z": []
+   },
+   {
+    "t": "In die gekühlte Coupette abseihen und mit Orangenzeste garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 2,
+   "herb": 1,
+   "suess": 2
+  },
+  "basis": [
+   "rum"
+  ],
+  "stil": [
+   "klassiker",
+   "exotisch"
+  ]
+ },
+ {
   "id": "espresso-martini",
   "name": "Espresso Martini",
   "kategorie": "modern",
@@ -11999,6 +12076,74 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "matador",
+  "name": "Matador",
+  "kategorie": "exotisch",
+  "glas": "Coupette",
+  "technik": "Shaken",
+  "staerke": 2,
+  "zeit": 3,
+  "geschmack": [
+   "fruchtig",
+   "sauer"
+  ],
+  "beschreibung": "Tequila mit Ananassaft und frischer Limette: ein einfacher, sonnig-fruchtiger Drink aus Mexiko.",
+  "garnitur": "Ananasstück oder Limettenrad",
+  "zutaten": [
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Tequila Blanco",
+    "v": 40
+   },
+   {
+    "m": 60,
+    "e": "ml",
+    "n": "Ananassaft",
+    "v": 0
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Frischer Limettensaft",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Tequila, Ananassaft und Limettensaft in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Mit Eis kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "In die gekühlte Coupette abseihen und garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 3,
+   "sauer": 2,
+   "suess": 1
+  },
+  "basis": [
+   "tequila"
+  ],
+  "stil": [
+   "exotisch"
+  ]
+ },
+ {
   "id": "mojito",
   "name": "Mojito",
   "kategorie": "longdrink",
@@ -16741,6 +16886,91 @@ window.REZEPTE = [
    "cremig": 3,
    "wuerzig": 2,
    "suess": 2
+  },
+  "basis": [],
+  "stil": [
+   "alkoholfrei"
+  ]
+ },
+ {
+  "id": "florida",
+  "name": "Florida",
+  "kategorie": "alkoholfrei",
+  "glas": "Highball-Glas",
+  "technik": "Shaken",
+  "staerke": 0,
+  "zeit": 3,
+  "geschmack": [
+   "fruchtig",
+   "spritzig"
+  ],
+  "beschreibung": "Grapefruit, Orange und Zitrone mit etwas Zucker geshakt und mit Soda aufgefüllt: ein spritziger alkoholfreier Barklassiker.",
+  "garnitur": "Orangenscheibe",
+  "zutaten": [
+   {
+    "m": 60,
+    "e": "ml",
+    "n": "Grapefruitsaft",
+    "v": 0
+   },
+   {
+    "m": 60,
+    "e": "ml",
+    "n": "Orangensaft",
+    "v": 0
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Frischer Zitronensaft",
+    "v": 0
+   },
+   {
+    "m": 10,
+    "e": "ml",
+    "n": "Zuckersirup",
+    "v": 0
+   },
+   {
+    "m": 60,
+    "e": "ml",
+    "n": "Sodawasser",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Grapefruit-, Orangen- und Zitronensaft mit Zuckersirup in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "t": "Mit Eis kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "In ein Highball-Glas auf Eis abseihen.",
+    "z": []
+   },
+   {
+    "t": "Mit Sodawasser auffüllen und mit Orangenscheibe garnieren.",
+    "z": [
+     4
+    ]
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter alkoholfreier Klassiker, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 3,
+   "sauer": 2,
+   "herb": 1
   },
   "basis": [],
   "stil": [
