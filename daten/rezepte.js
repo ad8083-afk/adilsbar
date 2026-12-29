@@ -6052,6 +6052,64 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "death-in-the-afternoon",
+  "name": "Death in the Afternoon",
+  "kategorie": "klassiker",
+  "glas": "Sektflöte",
+  "technik": "Bauen",
+  "staerke": 2,
+  "zeit": 2,
+  "geschmack": [
+   "herb",
+   "spritzig"
+  ],
+  "beschreibung": "Absinth mit eiskaltem Champagner aufgefüllt, bis er milchig schimmert: ein Klassiker aus den 1930er-Jahren mit Anis und feiner Perlage.",
+  "garnitur": "Keine",
+  "zutaten": [
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Absinth",
+    "v": 68
+   },
+   {
+    "m": 120,
+    "e": "ml",
+    "n": "Champagner (gekühlt)",
+    "v": 12
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Absinth in die gekühlte Sektflöte geben.",
+    "z": [
+     0
+    ]
+   },
+   {
+    "t": "Langsam mit Champagner auffüllen, bis der Drink milchig wird.",
+    "z": [
+     1
+    ]
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "herb": 2,
+   "wuerzig": 2
+  },
+  "basis": [
+   "absinth",
+   "schaumwein"
+  ],
+  "stil": [
+   "klassiker"
+  ]
+ },
+ {
   "id": "espresso-martini",
   "name": "Espresso Martini",
   "kategorie": "modern",
@@ -12144,6 +12202,115 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "three-dots-and-a-dash",
+  "name": "Three Dots and a Dash",
+  "kategorie": "exotisch",
+  "glas": "Tiki-Becher",
+  "technik": "Shaken",
+  "staerke": 2,
+  "zeit": 5,
+  "geschmack": [
+   "fruchtig",
+   "würzig"
+  ],
+  "beschreibung": "Zwei Rumsorten mit Piment-Likör, Falernum, Limette, Orange und Honig: ein würziger Tiki-Klassiker, benannt nach dem Morsecode für V wie Victory.",
+  "garnitur": "Drei Cocktailkirschen und ein Ananasstück am Spieß",
+  "zutaten": [
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Rhum Agricole (gereift)",
+    "v": 50
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Demerara-Rum",
+    "v": 40
+   },
+   {
+    "m": 7,
+    "e": "ml",
+    "n": "Piment-Likör (Allspice Dram)",
+    "v": 22
+   },
+   {
+    "m": 7,
+    "e": "ml",
+    "n": "Falernum",
+    "v": 11
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Frischer Limettensaft",
+    "v": 0
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Orangensaft",
+    "v": 0
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Honigsirup",
+    "v": 0
+   },
+   {
+    "m": 1,
+    "e": "Spritzer",
+    "n": "Angostura Bitters",
+    "v": 44,
+    "ml": 1
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Becher mit crushed Eis füllen.",
+    "z": []
+   },
+   {
+    "t": "Alle Zutaten in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "t": "Mit etwas crushed Eis kurz und kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "Ungefiltert in den Becher gießen und mit drei Kirschen und Ananas garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Tiki-Drink außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 2,
+   "wuerzig": 3,
+   "suess": 2,
+   "sauer": 1
+  },
+  "basis": [
+   "rum"
+  ],
+  "stil": [
+   "exotisch"
+  ]
+ },
+ {
   "id": "mojito",
   "name": "Mojito",
   "kategorie": "longdrink",
@@ -14897,6 +15064,75 @@ window.REZEPTE = [
    "suess": 1
   },
   "basis": [
+   "likoer"
+  ],
+  "stil": [
+   "longdrink"
+  ]
+ },
+ {
+  "id": "woo-woo",
+  "name": "Woo Woo",
+  "kategorie": "longdrink",
+  "glas": "Highball-Glas",
+  "technik": "Bauen",
+  "staerke": 1,
+  "zeit": 2,
+  "geschmack": [
+   "fruchtig",
+   "süß"
+  ],
+  "beschreibung": "Wodka mit Pfirsichlikör und Cranberrysaft: fruchtig, leicht herb und unkompliziert, ein Partydrink aus den 1980ern.",
+  "garnitur": "Limettenspalte",
+  "zutaten": [
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Wodka",
+    "v": 40
+   },
+   {
+    "m": 20,
+    "e": "ml",
+    "n": "Pfirsichlikör",
+    "v": 20
+   },
+   {
+    "m": 90,
+    "e": "ml",
+    "n": "Cranberrysaft",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Highball-Glas mit Eiswürfeln füllen.",
+    "z": []
+   },
+   {
+    "t": "Wodka, Pfirsichlikör und Cranberrysaft dazugeben.",
+    "z": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Umrühren und mit Limettenspalte garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "fruchtig": 3,
+   "suess": 2,
+   "sauer": 1
+  },
+  "basis": [
+   "wodka",
    "likoer"
   ],
   "stil": [
