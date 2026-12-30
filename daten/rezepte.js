@@ -6110,6 +6110,94 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "seelbach",
+  "name": "Seelbach",
+  "kategorie": "klassiker",
+  "glas": "Sektflöte",
+  "technik": "Bauen",
+  "staerke": 2,
+  "zeit": 3,
+  "geschmack": [
+   "würzig",
+   "spritzig"
+  ],
+  "beschreibung": "Bourbon mit Orangenlikör und reichlich Bitters, mit Champagner aufgefüllt: ein festlicher Drink aus einem Hotel in Louisville, würzig und prickelnd.",
+  "garnitur": "Orangenzeste",
+  "zutaten": [
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Bourbon Whiskey",
+    "v": 45
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Orangenlikör (Cointreau)",
+    "v": 40
+   },
+   {
+    "m": 7,
+    "e": "Spritzer",
+    "n": "Angostura Bitters",
+    "v": 44,
+    "ml": 2
+   },
+   {
+    "m": 7,
+    "e": "Spritzer",
+    "n": "Peychaud's Bitters",
+    "v": 35,
+    "ml": 2
+   },
+   {
+    "m": 90,
+    "e": "ml",
+    "n": "Champagner (gekühlt)",
+    "v": 12
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Bourbon, Orangenlikör und beide Bitters in die gekühlte Sektflöte geben.",
+    "z": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "t": "Langsam mit Champagner auffüllen.",
+    "z": [
+     4
+    ]
+   },
+   {
+    "t": "Mit Orangenzeste garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "wuerzig": 2,
+   "herb": 2,
+   "fruchtig": 1,
+   "bitter": 1
+  },
+  "basis": [
+   "whiskey",
+   "likoer",
+   "schaumwein"
+  ],
+  "stil": [
+   "klassiker"
+  ]
+ },
+ {
   "id": "espresso-martini",
   "name": "Espresso Martini",
   "kategorie": "modern",
@@ -9415,6 +9503,165 @@ window.REZEPTE = [
    "suess": 2
   },
   "basis": [
+   "likoer"
+  ],
+  "stil": [
+   "modern"
+  ]
+ },
+ {
+  "id": "kamikaze",
+  "name": "Kamikaze",
+  "kategorie": "modern",
+  "glas": "Coupette",
+  "technik": "Shaken",
+  "staerke": 2,
+  "zeit": 3,
+  "geschmack": [
+   "sauer",
+   "fruchtig"
+  ],
+  "beschreibung": "Wodka, Orangenlikör und frische Limette zu gleichen Teilen: spritzig-sauer und klar, ein Vorläufer des Cosmopolitan.",
+  "garnitur": "Limettenspalte",
+  "zutaten": [
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Wodka",
+    "v": 40
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Orangenlikör (Triple Sec)",
+    "v": 40
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Frischer Limettensaft",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Wodka, Orangenlikör und Limettensaft in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Mit Eis kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "In die gekühlte Coupette abseihen und mit Limettenspalte garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "sauer": 3,
+   "fruchtig": 2,
+   "suess": 1
+  },
+  "basis": [
+   "wodka",
+   "likoer"
+  ],
+  "stil": [
+   "modern"
+  ]
+ },
+ {
+  "id": "cable-car",
+  "name": "Cable Car",
+  "kategorie": "modern",
+  "glas": "Coupette",
+  "technik": "Shaken",
+  "staerke": 2,
+  "zeit": 4,
+  "geschmack": [
+   "würzig",
+   "sauer"
+  ],
+  "beschreibung": "Spiced Rum mit Orangenlikör und Zitrone im Glas mit Zimt-Zucker-Rand: ein moderner Klassiker aus San Francisco, benannt nach der berühmten Seilbahn.",
+  "garnitur": "Zimt-Zucker-Rand und Orangenspirale",
+  "zutaten": [
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Spiced Rum",
+    "v": 35
+   },
+   {
+    "m": 22,
+    "e": "ml",
+    "n": "Orangenlikör (Curaçao)",
+    "v": 30
+   },
+   {
+    "m": 22,
+    "e": "ml",
+    "n": "Frischer Zitronensaft",
+    "v": 0
+   },
+   {
+    "m": 10,
+    "e": "ml",
+    "n": "Zuckersirup",
+    "v": 0
+   },
+   {
+    "m": 1,
+    "e": "TL",
+    "n": "Zimt-Zucker für den Rand",
+    "v": 0,
+    "ml": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Rand der Coupette befeuchten und in Zimt-Zucker tupfen.",
+    "z": [
+     4
+    ]
+   },
+   {
+    "t": "Rum, Orangenlikör, Zitronensaft und Zuckersirup in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "t": "Mit Eis kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "In die Coupette abseihen und mit Orangenspirale garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "",
+  "credit": null,
+  "profil": {
+   "wuerzig": 2,
+   "sauer": 2,
+   "suess": 2,
+   "fruchtig": 1
+  },
+  "basis": [
+   "rum",
    "likoer"
   ],
   "stil": [
