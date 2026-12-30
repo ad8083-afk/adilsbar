@@ -6,7 +6,7 @@ Web-App (reines HTML/CSS/JS, kein Build) mit Cocktailrezepten und freihändigem 
 - `v1-…` bis `v5-….html`: fünf Design-Varianten, jede eigenständig. `v6-geschmack.html` kombiniert die Rückmeldungen (Geschmacks-Finder, Tinder-Zufallsmodus, Bestellungen mit Playlist). **`v7-amber.html` ist der aktuelle Favorit zum Weiterentwickeln**: dieselben Funktionen im Amber-Stil von `v5-bernstein.html` (Stil-Referenz).
 - `daten/rezepte.js`: alle Rezepte (`window.REZEPTE`, `window.KATEGORIEN`), inklusive Foto-Credits. Wird für `file://` als Skript geladen, nicht per `fetch`.
 - `daten/kern.js` und `daten/kern.css`: gemeinsame Helfer (`window.Bar`) und der Zubereitungsmodus `Bar.kochen(rezept, portionen)`. Design über CSS-Variablen (`--bk-*`) pro Version anpassen.
-- `bilder/<id>.jpg`: Fotos, Dateiname = Rezept-ID.
+- `bilder/<id>.jpg`: Fotos, Dateiname = Rezept-ID. `bilder/<id>.svg`: gezeichnete Illustrationen für Drinks ohne Foto, erzeugt von `werkzeuge/illustration.js` aus Glas, Zutatenfarben, Eis, Schaum und Garnitur.
 - `daten/iba-roh.json`: unveränderte Quelldaten (IBA, CC BY 4.0).
 
 ## Regeln
@@ -17,7 +17,7 @@ Web-App (reines HTML/CSS/JS, kein Build) mit Cocktailrezepten und freihändigem 
 - Bestellungen liegen in `Bar.queue` (`add`, `get`, `set`, `gesamt`, `abspielen`) unter dem Speicherschlüssel `queue`, Dauer über `Bar.dauer(rezept, n)`. `Bar.queue.abspielen(onChange)` startet die Playlist, `Bar.kochen(r, n, fertig, liste)` bekommt dafür den vierten Parameter.
 - Auto-Weiter im Zubereitungsmodus ist standardmäßig an (6 Sekunden), Einstellungen liegen in `Bar.store` unter `auto` und `sek`.
 - Neue Rezepte am besten mit `node werkzeuge/neue-rezepte.js neue.json` einfügen (JSON-Array): prüft Pflichtfelder, Zutaten-Indizes, `basis`/`profil`/`stil`, sortiert nach Kategorie ein, zählt `VERSION` in `sw.js` hoch und trägt Fotos in `BILDER` ein.
-- Bilder immer über `Bar.bild(r)` ausgeben. Ohne Foto (`bild: ""`, `credit: null`) erscheint eine Platzhalter-Grafik.
+- Bilder immer über `Bar.bild(r)` ausgeben. Neue Rezepte mit `bild: ""` bekommen beim Einfügen automatisch eine Illustration (`bild: "bilder/<id>.svg"`, `credit: null`, Nachweis „Illustration: Adil's Bar“ über `Bar.credit`). Nach Änderungen am Zeichenstil alle mit `node werkzeuge/illustration.js` neu zeichnen. Ein echtes Foto ersetzt die Illustration (`bild` auf `.jpg`, `credit` setzen).
 - Fotos nur mit freier Lizenz (Wikimedia Commons), Autor und Lizenz immer mit speichern und anzeigen.
 - Selbst erfundene Rezepte mit `quelle: "Hausrezept"` und `hinweis` kennzeichnen.
 - Nutzereingaben und Rezepttexte immer mit `Bar.esc()` ausgeben.

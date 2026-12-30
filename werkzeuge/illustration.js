@@ -1,6 +1,8 @@
 // Erzeugt aus einem Rezept eine Illustration (SVG): Glas, Farbe, Eis und Garnitur
 // werden aus glas, zutaten, technik, schritte und garnitur abgeleitet.
 // Nutzung:  const { svg } = require("./illustration.js");  svg(rezept) -> String
+// Alle Illustrationen neu zeichnen: node werkzeuge/illustration.js
+//   (für jedes Rezept ohne Foto bzw. mit bild bilder/<id>.svg; trägt sie in rezepte.js und BILDER in sw.js ein, zählt VERSION hoch)
 "use strict";
 
 const W = 800, H = 880, BASIS_Y = 790; // Glasfuß steht auf BASIS_Y
@@ -521,3 +523,23 @@ function eisOben(f, rnd, y, wh) {
 }
 
 module.exports = { svg, glasArt, getraenkFarbe, merkmale, garnituren };
+
+if (require.main === module) {
+  const fs = require("fs"), path = require("path");
+  const datei = (p) => path.join(__dirname, "..", p);
+  global.window = {};
+  require(datei("daten/rezepte.js"));
+  const { REZEPTE, KATEGORIEN } = window;
+  let sw = fs.readFileSync(datei("sw.js"), "utf8"), n = 0;
+  for (const r of REZEPTE) {
+    if (r.bild && !r.bild.endsWith(".svg")) continue;
+    r.bild = `bilder/${r.id}.svg`; r.credit = null;
+    fs.writeFileSync(datei(r.bild), svg(r)); n++;
+    if (!sw.includes(`'./${r.bild}'`)) sw = sw.replace("const BILDER = [", `const BILDER = [   './${r.bild}',`);
+  }
+  const kopf = fs.readFileSync(datei("daten/rezepte.js"), "utf8").split("\n")[0];
+  fs.writeFileSync(datei("daten/rezepte.js"), `${kopf}\nwindow.KATEGORIEN = ${JSON.stringify(KATEGORIEN, null, 1)};\nwindow.REZEPTE = ${JSON.stringify(REZEPTE, null, 1)};\n`);
+  sw = sw.replace(/const VERSION = "adilsbar-(\d+)";/, (_, v) => `const VERSION = "adilsbar-${+v + 1}";`);
+  fs.writeFileSync(datei("sw.js"), sw);
+  console.log(`${n} Illustrationen gezeichnet. ${sw.match(/const VERSION = "[^"]+"/)[0]}`);
+}

@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 /* Fügt neue Rezepte aus einer JSON-Datei (Array) in daten/rezepte.js ein, prüft sie und zählt VERSION in sw.js hoch.
    Aufruf im Projektordner: node werkzeuge/neue-rezepte.js neue.json
-   Jedes Rezept landet hinter dem letzten Rezept seiner Kategorie. Fotos unter bilder/<id>.jpg werden in BILDER (sw.js) eingetragen. */
+   Jedes Rezept landet hinter dem letzten Rezept seiner Kategorie. Fotos unter bilder/<id>.jpg werden in BILDER (sw.js) eingetragen.
+   Rezepte mit bild "" bekommen automatisch eine Illustration bilder/<id>.svg (werkzeuge/illustration.js). */
 const fs = require("fs");
 const path = require("path");
 
@@ -47,9 +48,13 @@ for (const r of neu) {
   if (r.kategorie === "alkoholfrei" && (!alkoholfrei || r.staerke !== 0 || (r.basis || []).length)) f("alkoholfrei: staerke 0, basis leer, alle Zutaten v: 0");
   if (r.quelle === "Hausrezept" && !r.hinweis) f("Hausrezept braucht einen hinweis");
   if (r.bild && !fs.existsSync(datei(r.bild))) f(`Foto ${r.bild} fehlt`);
-  if (r.bild && !(r.credit && r.credit.autor && r.credit.lizenz && r.credit.quelle)) f("Foto ohne vollständigen credit (autor, lizenz, quelle)");
+  if (r.bild && !r.bild.endsWith(".svg") && !(r.credit && r.credit.autor && r.credit.lizenz && r.credit.quelle)) f("Foto ohne vollständigen credit (autor, lizenz, quelle)");
 }
 if (fehler.length) { console.error("Nicht eingefügt:\n- " + fehler.join("\n- ")); process.exit(1); }
+
+// Drinks ohne Foto bekommen eine gezeichnete Illustration (bilder/<id>.svg)
+const { svg } = require("./illustration.js");
+for (const r of neu) if (!r.bild) { r.bild = `bilder/${r.id}.svg`; r.credit = null; fs.writeFileSync(datei(r.bild), svg(r)); }
 
 for (const r of neu) {
   let pos = -1;

@@ -17,7 +17,7 @@
   /* Foto oder, solange noch keins da ist, eine Platzhalter-Grafik (Glas in Bernstein auf dunklem Grund) */
   const PLATZHALTER = "data:image/svg+xml," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><defs><radialGradient id="g" cx="50%" cy="35%" r="75%"><stop offset="0" stop-color="#3a2a1c"/><stop offset="1" stop-color="#120f0d"/></radialGradient></defs><rect width="400" height="400" fill="url(#g)"/><g transform="translate(200 200) scale(.45) translate(-200 -210)" fill="none" stroke="#ffb04a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity=".85"><path d="M120 110h160l-80 110z"/><path d="M200 220v90M150 310h100"/><path d="M146 146h108" opacity=".5"/><circle cx="262" cy="96" r="16"/></g></svg>');
   Bar.bild = (r) => r.bild || PLATZHALTER;
-  Bar.credit = (r) => !r.credit ? "Noch kein Foto: Platzhalter-Grafik." : `Foto: ${Bar.esc(r.credit.autor)}, ${Bar.esc(r.credit.lizenz)} (<a href="${Bar.esc(r.credit.quelle)}" target="_blank" rel="noopener">Wikimedia Commons</a>)`;
+  Bar.credit = (r) => (r.bild || "").endsWith(".svg") ? "Illustration: Adil's Bar, aus dem Rezept gezeichnet." : !r.credit ? "Noch kein Foto: Platzhalter-Grafik." : `Foto: ${Bar.esc(r.credit.autor)}, ${Bar.esc(r.credit.lizenz)} (<a href="${Bar.esc(r.credit.quelle)}" target="_blank" rel="noopener">Wikimedia Commons</a>)`;
   Bar.staerkeText = (s) => ["alkoholfrei", "sehr mild", "mild", "mittel", "kräftig", "sehr stark"][s] || "";
 
   /* Geschmacks-Empfehlung: Jeder wählt, was er mag, die Rezepte werden nach Passung sortiert. */

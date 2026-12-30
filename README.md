@@ -16,7 +16,7 @@ Web-App mit Cocktailrezepten, die Schritt für Schritt und freihändig durch die
 ## Aufbau
 - `v1-…` bis `v7-….html`: Design-Varianten, `v7-amber.html` ist der Favorit
 - `daten/rezepte.js`: Rezepte, `daten/kern.js` und `daten/kern.css`: gemeinsamer Kern
-- `bilder/`: Fotos
+- `bilder/`: Fotos (`.jpg`) und gezeichnete Illustrationen (`.svg`) für Drinks ohne Foto
 - Produktanforderungen und Entscheidungen: nicht im öffentlichen Repo, liegen bei Maik in Google Drive
 
 Kein Build nötig, reines HTML, CSS und JavaScript. Lokal per Doppelklick oder mit `python -m http.server` starten.

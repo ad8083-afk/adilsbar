@@ -684,7 +684,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/sidecar.svg",
   "credit": null,
   "profil": {
    "sauer": 2,
@@ -762,7 +762,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/alexander.svg",
   "credit": null,
   "profil": {
    "cremig": 3,
@@ -859,7 +859,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/pisco-sour.svg",
   "credit": null,
   "profil": {
    "sauer": 3,
@@ -937,7 +937,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/boulevardier.svg",
   "credit": null,
   "profil": {
    "bitter": 3,
@@ -1021,7 +1021,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/manhattan.svg",
   "credit": null,
   "profil": {
    "herb": 3,
@@ -1100,7 +1100,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/americano.svg",
   "credit": null,
   "profil": {
    "bitter": 3,
@@ -1188,7 +1188,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/irish-coffee.svg",
   "credit": null,
   "profil": {
    "kaffee": 3,
@@ -1273,7 +1273,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/french-75.svg",
   "credit": null,
   "profil": {
    "sauer": 2,
@@ -1366,7 +1366,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/mint-julep.svg",
   "credit": null,
   "profil": {
    "wuerzig": 2,
@@ -1450,7 +1450,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/aviation.svg",
   "credit": null,
   "profil": {
    "sauer": 2,
@@ -1517,7 +1517,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/rusty-nail.svg",
   "credit": null,
   "profil": {
    "wuerzig": 2,
@@ -1588,7 +1588,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/stinger.svg",
   "credit": null,
   "profil": {
    "wuerzig": 2,
@@ -1681,7 +1681,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/sazerac.svg",
   "credit": null,
   "profil": {
    "wuerzig": 3,
@@ -1766,7 +1766,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/clover-club.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -1839,7 +1839,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/white-lady.svg",
   "credit": null,
   "profil": {
    "sauer": 2,
@@ -1902,7 +1902,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "Variante White Russian: frische Sahne obenauf geben und langsam einrühren.",
-  "bild": "",
+  "bild": "bilder/black-russian.svg",
   "credit": null,
   "profil": {
    "kaffee": 3,
@@ -1973,7 +1973,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "Varianten: Puccini mit Mandarinensaft, Rossini mit Erdbeerpüree, Tintoretto mit Granatapfelsaft.",
-  "bild": "",
+  "bild": "bilder/bellini.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -2052,7 +2052,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/between-the-sheets.svg",
   "credit": null,
   "profil": {
    "sauer": 2,
@@ -2134,7 +2134,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/golden-dream.svg",
   "credit": null,
   "profil": {
    "cremig": 3,
@@ -2227,7 +2227,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/vieux-carre.svg",
   "credit": null,
   "profil": {
    "wuerzig": 3,
@@ -2317,7 +2317,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/corpse-reviver-2.svg",
   "credit": null,
   "profil": {
    "sauer": 3,
@@ -2400,7 +2400,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/last-word.svg",
   "credit": null,
   "profil": {
    "wuerzig": 3,
@@ -2468,7 +2468,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/mimosa.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -2529,7 +2529,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/french-connection.svg",
   "credit": null,
   "profil": {
    "suess": 3,
@@ -2602,7 +2602,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/grasshopper.svg",
   "credit": null,
   "profil": {
    "cremig": 3,
@@ -2674,7 +2674,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/vesper.svg",
   "credit": null,
   "profil": {
    "herb": 3,
@@ -2747,7 +2747,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/angel-face.svg",
   "credit": null,
   "profil": {
    "fruchtig": 2,
@@ -2825,7 +2825,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/hanky-panky.svg",
   "credit": null,
   "profil": {
    "bitter": 2,
@@ -2912,7 +2912,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/martinez.svg",
   "credit": null,
   "profil": {
    "wuerzig": 2,
@@ -3010,7 +3010,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/champagne-cocktail.svg",
   "credit": null,
   "profil": {
    "herb": 2,
@@ -3112,7 +3112,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/brandy-crusta.svg",
   "credit": null,
   "profil": {
    "sauer": 2,
@@ -3193,7 +3193,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/casino.svg",
   "credit": null,
   "profil": {
    "sauer": 2,
@@ -3271,7 +3271,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/porto-flip.svg",
   "credit": null,
   "profil": {
    "cremig": 3,
@@ -3345,7 +3345,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/paradise.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -3439,7 +3439,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/tuxedo.svg",
   "credit": null,
   "profil": {
    "herb": 3,
@@ -3522,7 +3522,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/monkey-gland.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -3585,7 +3585,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "Variante Kir Royal: Champagner statt Weißwein verwenden.",
-  "bild": "",
+  "bild": "bilder/kir.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -3657,7 +3657,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/gimlet.svg",
   "credit": null,
   "profil": {
    "sauer": 3,
@@ -3759,7 +3759,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/hot-toddy.svg",
   "credit": null,
   "profil": {
    "wuerzig": 3,
@@ -3862,7 +3862,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Traditionelles Rezept, Mengen redaktionell festgelegt. Der Alkoholgehalt bleibt beim sanften Erhitzen weitgehend erhalten.",
-  "bild": "",
+  "bild": "bilder/gluehwein.svg",
   "credit": null,
   "profil": {
    "wuerzig": 3,
@@ -3960,7 +3960,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Traditionelles Rezept, Mengen redaktionell festgelegt. Enthält rohes Ei.",
-  "bild": "",
+  "bild": "bilder/eggnog.svg",
   "credit": null,
   "profil": {
    "cremig": 3,
@@ -4033,7 +4033,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/jack-rose.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -4120,7 +4120,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/whiskey-smash.svg",
   "credit": null,
   "profil": {
    "sauer": 2,
@@ -4198,7 +4198,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/rob-roy.svg",
   "credit": null,
   "profil": {
    "herb": 3,
@@ -4271,7 +4271,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/brown-derby.svg",
   "credit": null,
   "profil": {
    "fruchtig": 2,
@@ -4362,7 +4362,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/pink-lady.svg",
   "credit": null,
   "profil": {
    "fruchtig": 2,
@@ -4443,7 +4443,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/ward-eight.svg",
   "credit": null,
   "profil": {
    "sauer": 2,
@@ -4528,7 +4528,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/toronto.svg",
   "credit": null,
   "profil": {
    "herb": 3,
@@ -4613,7 +4613,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/bijou.svg",
   "credit": null,
   "profil": {
    "wuerzig": 3,
@@ -4690,7 +4690,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/bobby-burns.svg",
   "credit": null,
   "profil": {
    "wuerzig": 3,
@@ -4770,7 +4770,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/bronx.svg",
   "credit": null,
   "profil": {
    "fruchtig": 2,
@@ -4851,7 +4851,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/blood-and-sand.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -4930,7 +4930,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/corpse-reviver-1.svg",
   "credit": null,
   "profil": {
    "wuerzig": 2,
@@ -5007,7 +5007,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/old-pal.svg",
   "credit": null,
   "profil": {
    "bitter": 3,
@@ -5081,7 +5081,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/algonquin.svg",
   "credit": null,
   "profil": {
    "fruchtig": 2,
@@ -5165,7 +5165,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/brandy-milk-punch.svg",
   "credit": null,
   "profil": {
    "cremig": 3,
@@ -5249,7 +5249,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/gin-daisy.svg",
   "credit": null,
   "profil": {
    "sauer": 2,
@@ -5333,7 +5333,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/brooklyn.svg",
   "credit": null,
   "profil": {
    "herb": 3,
@@ -5419,7 +5419,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/widows-kiss.svg",
   "credit": null,
   "profil": {
    "wuerzig": 3,
@@ -5516,7 +5516,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Traditionelles Rezept, Mengen redaktionell festgelegt.",
-  "bild": "",
+  "bild": "bilder/hot-buttered-rum.svg",
   "credit": null,
   "profil": {
    "wuerzig": 3,
@@ -5585,7 +5585,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/white-russian.svg",
   "credit": null,
   "profil": {
    "cremig": 3,
@@ -5647,7 +5647,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/godfather.svg",
   "credit": null,
   "profil": {
    "suess": 2,
@@ -5750,7 +5750,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Traditionelles Rezept, Mengen redaktionell festgelegt. Enthält rohes Ei.",
-  "bild": "",
+  "bild": "bilder/tom-and-jerry.svg",
   "credit": null,
   "profil": {
    "cremig": 3,
@@ -5809,7 +5809,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/kir-royal.svg",
   "credit": null,
   "profil": {
    "fruchtig": 2,
@@ -5876,7 +5876,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/charlie-chaplin.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -5959,7 +5959,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/rosita.svg",
   "credit": null,
   "profil": {
    "bitter": 2,
@@ -6036,7 +6036,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/el-presidente.svg",
   "credit": null,
   "profil": {
    "fruchtig": 2,
@@ -6095,7 +6095,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/death-in-the-afternoon.svg",
   "credit": null,
   "profil": {
    "herb": 2,
@@ -6180,7 +6180,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/seelbach.svg",
   "credit": null,
   "profil": {
    "wuerzig": 2,
@@ -6628,7 +6628,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/naked-and-famous.svg",
   "credit": null,
   "profil": {
    "rauchig": 2,
@@ -6707,7 +6707,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/tommys-margarita.svg",
   "credit": null,
   "profil": {
    "sauer": 3,
@@ -6804,7 +6804,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/russian-spring-punch.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -6877,7 +6877,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/lemon-drop-martini.svg",
   "credit": null,
   "profil": {
    "sauer": 3,
@@ -6963,7 +6963,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/bees-knees.svg",
   "credit": null,
   "profil": {
    "sauer": 2,
@@ -7055,7 +7055,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/spicy-fifty.svg",
   "credit": null,
   "profil": {
    "wuerzig": 2,
@@ -7148,7 +7148,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/southside.svg",
   "credit": null,
   "profil": {
    "sauer": 2,
@@ -7245,7 +7245,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/new-york-sour.svg",
   "credit": null,
   "profil": {
    "sauer": 3,
@@ -7322,7 +7322,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/french-martini.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -7401,7 +7401,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/trinidad-sour.svg",
   "credit": null,
   "profil": {
    "bitter": 3,
@@ -7507,7 +7507,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/old-cuban.svg",
   "credit": null,
   "profil": {
    "wuerzig": 2,
@@ -7612,7 +7612,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/illegal.svg",
   "credit": null,
   "profil": {
    "rauchig": 2,
@@ -7700,7 +7700,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/tipperary.svg",
   "credit": null,
   "profil": {
    "wuerzig": 3,
@@ -7792,7 +7792,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/vento.svg",
   "credit": null,
   "profil": {
    "sauer": 2,
@@ -7876,7 +7876,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/amaretto-sour.svg",
   "credit": null,
   "profil": {
    "suess": 3,
@@ -7962,7 +7962,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Moderner Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/gin-basil-smash.svg",
   "credit": null,
   "profil": {
    "wuerzig": 3,
@@ -8062,7 +8062,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Moderner Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/pornstar-martini.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -8136,7 +8136,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannte Negroni-Variante außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/negroni-sbagliato.svg",
   "credit": null,
   "profil": {
    "bitter": 3,
@@ -8211,7 +8211,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Moderner Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/gold-rush.svg",
   "credit": null,
   "profil": {
    "suess": 2,
@@ -8296,7 +8296,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/air-mail.svg",
   "credit": null,
   "profil": {
    "sauer": 2,
@@ -8370,7 +8370,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannte Negroni-Variante außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/mezcal-negroni.svg",
   "credit": null,
   "profil": {
    "rauchig": 2,
@@ -8457,7 +8457,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Moderner Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/oaxaca-old-fashioned.svg",
   "credit": null,
   "profil": {
    "rauchig": 2,
@@ -8546,7 +8546,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Moderner Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/siesta.svg",
   "credit": null,
   "profil": {
    "bitter": 2,
@@ -8642,7 +8642,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Moderner Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/gin-gin-mule.svg",
   "credit": null,
   "profil": {
    "wuerzig": 2,
@@ -8728,7 +8728,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Moderner Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/breakfast-martini.svg",
   "credit": null,
   "profil": {
    "fruchtig": 2,
@@ -8796,7 +8796,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Aperitivo außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/garibaldi.svg",
   "credit": null,
   "profil": {
    "bitter": 2,
@@ -8875,7 +8875,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Moderner Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/jasmine.svg",
   "credit": null,
   "profil": {
    "sauer": 2,
@@ -8955,7 +8955,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Moderner Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/chartreuse-swizzle.svg",
   "credit": null,
   "profil": {
    "wuerzig": 3,
@@ -9036,7 +9036,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter moderner Drink außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/aperol-sour.svg",
   "credit": null,
   "profil": {
    "fruchtig": 2,
@@ -9123,7 +9123,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Moderner Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/earl-grey-martini.svg",
   "credit": null,
   "profil": {
    "sauer": 2,
@@ -9217,7 +9217,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Beliebte Margarita-Variante außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/spicy-margarita.svg",
   "credit": null,
   "profil": {
    "wuerzig": 3,
@@ -9292,7 +9292,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Moderner Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/white-negroni.svg",
   "credit": null,
   "profil": {
    "bitter": 2,
@@ -9356,7 +9356,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/rossini.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -9434,7 +9434,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/mudslide.svg",
   "credit": null,
   "profil": {
    "cremig": 3,
@@ -9496,7 +9496,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/fuzzy-navel.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -9563,7 +9563,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/kamikaze.svg",
   "credit": null,
   "profil": {
    "sauer": 3,
@@ -9652,7 +9652,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/cable-car.svg",
   "credit": null,
   "profil": {
    "wuerzig": 2,
@@ -10497,7 +10497,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/planters-punch.svg",
   "credit": null,
   "profil": {
    "suess": 2,
@@ -10586,7 +10586,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/canchanchara.svg",
   "credit": null,
   "profil": {
    "suess": 2,
@@ -10665,7 +10665,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/mary-pickford.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -10745,7 +10745,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/yellow-bird.svg",
   "credit": null,
   "profil": {
    "fruchtig": 2,
@@ -10844,7 +10844,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/barracuda.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -10926,7 +10926,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/hemingway-special.svg",
   "credit": null,
   "profil": {
    "sauer": 3,
@@ -11015,7 +11015,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Tiki-Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/jungle-bird.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -11110,7 +11110,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/hurricane.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -11193,7 +11193,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Tiki-Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/painkiller.svg",
   "credit": null,
   "profil": {
    "cremig": 2,
@@ -11274,7 +11274,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/corn-n-oil.svg",
   "credit": null,
   "profil": {
    "wuerzig": 3,
@@ -11365,7 +11365,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Tiki-Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation (vereinfacht auf zwei Rumsorten).",
-  "bild": "",
+  "bild": "bilder/navy-grog.svg",
   "credit": null,
   "profil": {
    "fruchtig": 2,
@@ -11452,7 +11452,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Tiki-Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/scorpion.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -11533,7 +11533,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/mexican-firing-squad.svg",
   "credit": null,
   "profil": {
    "fruchtig": 2,
@@ -11635,7 +11635,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Tiki-Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/rum-runner.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -11708,7 +11708,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/pisco-punch.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -11802,7 +11802,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Tiki-Drink außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/bahama-mama.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -11889,7 +11889,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Tiki-Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/saturn.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -11984,7 +11984,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/queens-park-swizzle.svg",
   "credit": null,
   "profil": {
    "wuerzig": 2,
@@ -12090,7 +12090,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Tiki-Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/fog-cutter.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -12194,7 +12194,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/rum-swizzle.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -12273,7 +12273,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Tiki-Drink außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/blue-hawaiian.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -12365,7 +12365,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Tiki-Drink außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/missionarys-downfall.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -12434,7 +12434,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/matador.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -12542,7 +12542,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Tiki-Drink außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/three-dots-and-a-dash.svg",
   "credit": null,
   "profil": {
    "fruchtig": 2,
@@ -13255,7 +13255,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/gin-fizz.svg",
   "credit": null,
   "profil": {
    "sauer": 2,
@@ -13322,7 +13322,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/dark-n-stormy.svg",
   "credit": null,
   "profil": {
    "wuerzig": 3,
@@ -13416,7 +13416,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/suffering-bastard.svg",
   "credit": null,
   "profil": {
    "wuerzig": 3,
@@ -13485,7 +13485,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/fernandito.svg",
   "credit": null,
   "profil": {
    "bitter": 3,
@@ -13560,7 +13560,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/horses-neck.svg",
   "credit": null,
   "profil": {
    "wuerzig": 2,
@@ -13632,7 +13632,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/sea-breeze.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -13713,7 +13713,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "Variante Tom Collins: Old Tom Gin statt London Dry Gin verwenden.",
-  "bild": "",
+  "bild": "bilder/john-collins.svg",
   "credit": null,
   "profil": {
    "sauer": 2,
@@ -13823,7 +13823,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "Alkoholfreie Variante: Virgin Mary.",
-  "bild": "",
+  "bild": "bilder/bloody-mary.svg",
   "credit": null,
   "profil": {
    "salzig": 3,
@@ -13950,7 +13950,7 @@ window.REZEPTE = [
   ],
   "quelle": "IBA",
   "hinweis": "",
-  "bild": "",
+  "bild": "bilder/ramos-fizz.svg",
   "credit": null,
   "profil": {
    "cremig": 3,
@@ -14048,7 +14048,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Aperitif außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/hugo.svg",
   "credit": null,
   "profil": {
    "fruchtig": 2,
@@ -14124,7 +14124,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannte Variante der Caipirinha, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/caipiroska.svg",
   "credit": null,
   "profil": {
    "sauer": 3,
@@ -14210,7 +14210,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/el-diablo.svg",
   "credit": null,
   "profil": {
    "wuerzig": 3,
@@ -14278,7 +14278,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/gin-tonic.svg",
   "credit": null,
   "profil": {
    "herb": 3,
@@ -14360,7 +14360,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/batanga.svg",
   "credit": null,
   "profil": {
    "salzig": 2,
@@ -14436,7 +14436,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/gin-rickey.svg",
   "credit": null,
   "profil": {
    "sauer": 3,
@@ -14508,7 +14508,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/blue-lagoon.svg",
   "credit": null,
   "profil": {
    "fruchtig": 2,
@@ -14575,7 +14575,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/whisky-highball.svg",
   "credit": null,
   "profil": {
    "herb": 2,
@@ -14654,7 +14654,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/lynchburg-lemonade.svg",
   "credit": null,
   "profil": {
    "sauer": 2,
@@ -14721,7 +14721,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/screwdriver.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -14787,7 +14787,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/cape-codder.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -14860,7 +14860,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannte Mule-Variante außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/kentucky-mule.svg",
   "credit": null,
   "profil": {
    "wuerzig": 3,
@@ -14926,7 +14926,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation. Variante Salty Dog: mit Salzrand servieren.",
-  "bild": "",
+  "bild": "bilder/greyhound.svg",
   "credit": null,
   "profil": {
    "herb": 2,
@@ -14999,7 +14999,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/harvey-wallbanger.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -15080,7 +15080,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/tom-collins.svg",
   "credit": null,
   "profil": {
    "sauer": 2,
@@ -15148,7 +15148,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/bay-breeze.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -15222,7 +15222,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/salty-dog.svg",
   "credit": null,
   "profil": {
    "herb": 2,
@@ -15303,7 +15303,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/sloe-gin-fizz.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -15371,7 +15371,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/woo-woo.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -15976,7 +15976,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Alkoholfreie Variante der IBA-Bloody-Mary, Mengen redaktionell festgelegt.",
-  "bild": "",
+  "bild": "bilder/virgin-mary.svg",
   "credit": null,
   "profil": {
    "salzig": 3,
@@ -16065,7 +16065,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Alkoholfreie Variante nach gängigem Standardrezept, Mengen redaktionell festgelegt.",
-  "bild": "",
+  "bild": "bilder/ipanema.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -16160,7 +16160,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Alkoholfreier Klassiker nach gängigem Standardrezept, Mengen redaktionell festgelegt.",
-  "bild": "",
+  "bild": "bilder/cinderella.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -16231,7 +16231,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Alkoholfreie Variante nach gängigem Standardrezept, Mengen redaktionell festgelegt.",
-  "bild": "",
+  "bild": "bilder/virgin-sunrise.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -16313,7 +16313,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Alkoholfreie Variante nach gängigem Standardrezept, Mengen redaktionell festgelegt.",
-  "bild": "",
+  "bild": "bilder/virgin-sex-on-the-beach.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -16391,7 +16391,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Alkoholfreie Variante nach gängigem Standardrezept, Mengen redaktionell festgelegt.",
-  "bild": "",
+  "bild": "bilder/virgin-mule.svg",
   "credit": null,
   "profil": {
    "wuerzig": 3,
@@ -16455,7 +16455,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Alkoholfreier Klassiker nach gängigem Standardrezept, Mengen redaktionell festgelegt.",
-  "bild": "",
+  "bild": "bilder/roy-rogers.svg",
   "credit": null,
   "profil": {
    "suess": 3,
@@ -16531,7 +16531,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Alkoholfreie Variante nach gängigem Standardrezept, Mengen redaktionell festgelegt.",
-  "bild": "",
+  "bild": "bilder/virgin-paloma.svg",
   "credit": null,
   "profil": {
    "sauer": 2,
@@ -16622,7 +16622,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Alkoholfreier Klassiker nach gängigem Standardrezept, Mengen redaktionell festgelegt.",
-  "bild": "",
+  "bild": "bilder/coconut-kiss.svg",
   "credit": null,
   "profil": {
    "cremig": 3,
@@ -16726,7 +16726,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Alkoholfreies Traditionsrezept, Mengen redaktionell festgelegt.",
-  "bild": "",
+  "bild": "bilder/kinderpunsch.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -16808,7 +16808,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Alkoholfreie Variante nach gängigem Standardrezept, Mengen redaktionell festgelegt.",
-  "bild": "",
+  "bild": "bilder/virgin-strawberry-daiquiri.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -16872,7 +16872,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Alkoholfreie Variante nach gängigem Standardrezept, Mengen redaktionell festgelegt. Alkoholfreier Sekt kann Spuren von Alkohol enthalten.",
-  "bild": "",
+  "bild": "bilder/virgin-bellini.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -16936,7 +16936,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Alkoholfreier Klassiker nach gängigem Standardrezept, Mengen redaktionell festgelegt.",
-  "bild": "",
+  "bild": "bilder/arnold-palmer.svg",
   "credit": null,
   "profil": {
    "sauer": 2,
@@ -17014,7 +17014,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Alkoholfreier Klassiker nach gängigem Standardrezept, Mengen redaktionell festgelegt.",
-  "bild": "",
+  "bild": "bilder/pink-lemonade.svg",
   "credit": null,
   "profil": {
    "sauer": 2,
@@ -17093,7 +17093,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Alkoholfreie Variante nach gängigem Standardrezept, Mengen redaktionell festgelegt.",
-  "bild": "",
+  "bild": "bilder/virgin-hugo.svg",
   "credit": null,
   "profil": {
    "fruchtig": 2,
@@ -17190,7 +17190,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Alkoholfreie Variante nach gängigem Standardrezept, Mengen redaktionell festgelegt.",
-  "bild": "",
+  "bild": "bilder/alkoholfreier-gluehwein.svg",
   "credit": null,
   "profil": {
    "wuerzig": 3,
@@ -17277,7 +17277,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Alkoholfreies Winterrezept nach gängigem Standardrezept, Mengen redaktionell festgelegt.",
-  "bild": "",
+  "bild": "bilder/bratapfelpunsch.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
@@ -17363,7 +17363,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Alkoholfreie Variante nach gängigem Standardrezept, Mengen redaktionell festgelegt. Enthält rohes Ei.",
-  "bild": "",
+  "bild": "bilder/alkoholfreier-eggnog.svg",
   "credit": null,
   "profil": {
    "cremig": 3,
@@ -17448,7 +17448,7 @@ window.REZEPTE = [
   ],
   "quelle": "Standardrezept",
   "hinweis": "Bekannter alkoholfreier Klassiker, Mengen nach gängiger Spezifikation.",
-  "bild": "",
+  "bild": "bilder/florida.svg",
   "credit": null,
   "profil": {
    "fruchtig": 3,
