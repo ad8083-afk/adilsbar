@@ -9669,6 +9669,74 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "japanese-slipper",
+  "name": "Japanese Slipper",
+  "kategorie": "modern",
+  "glas": "Cocktailschale",
+  "technik": "Shaken",
+  "staerke": 2,
+  "zeit": 3,
+  "geschmack": [
+   "fruchtig",
+   "sauer"
+  ],
+  "beschreibung": "Melonenlikör, Orangenlikör und frische Zitrone zu gleichen Teilen: leuchtend grün, süß-sauer und fruchtig, ein Klassiker der 1980er aus Melbourne.",
+  "garnitur": "Melonenkugel oder Cocktailkirsche",
+  "zutaten": [
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Melonenlikör",
+    "v": 20
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Orangenlikör (Cointreau)",
+    "v": 40
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Frischer Zitronensaft",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Melonenlikör, Orangenlikör und Zitronensaft in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Mit Eis kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "In die gekühlte Cocktailschale abseihen und garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "bilder/japanese-slipper.svg",
+  "credit": null,
+  "profil": {
+   "fruchtig": 3,
+   "sauer": 2,
+   "suess": 2
+  },
+  "basis": [
+   "likoer"
+  ],
+  "stil": [
+   "modern"
+  ]
+ },
+ {
   "id": "pina-colada",
   "name": "Piña Colada",
   "kategorie": "exotisch",
@@ -12549,6 +12617,81 @@ window.REZEPTE = [
    "wuerzig": 3,
    "suess": 2,
    "sauer": 1
+  },
+  "basis": [
+   "rum"
+  ],
+  "stil": [
+   "exotisch"
+  ]
+ },
+ {
+  "id": "caipirissima",
+  "name": "Caipirissima",
+  "kategorie": "exotisch",
+  "glas": "Tumbler",
+  "technik": "Bauen",
+  "staerke": 2,
+  "zeit": 4,
+  "geschmack": [
+   "sauer",
+   "frisch"
+  ],
+  "beschreibung": "Die Rum-Variante der Caipirinha: Limettenachtel mit braunem Zucker zerdrückt, mit weißem Rum und viel Crushed Ice.",
+  "garnitur": "Limettenachtel",
+  "zutaten": [
+   {
+    "m": 0.5,
+    "e": "Stk",
+    "n": "Limette, in Achtel geschnitten",
+    "v": 0,
+    "ml": 20
+   },
+   {
+    "m": 2,
+    "e": "TL",
+    "n": "Brauner Rohrzucker",
+    "v": 0,
+    "ml": 0
+   },
+   {
+    "m": 50,
+    "e": "ml",
+    "n": "Weißer Rum",
+    "v": 40
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Limettenachtel und Zucker in den Tumbler geben.",
+    "z": [
+     0,
+     1
+    ]
+   },
+   {
+    "t": "Mit dem Stößel kräftig andrücken, bis Saft austritt.",
+    "z": []
+   },
+   {
+    "t": "Glas mit Crushed Ice füllen und den Rum darübergießen.",
+    "z": [
+     2
+    ]
+   },
+   {
+    "t": "Gut durchrühren und mit etwas Crushed Ice auffüllen.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "bilder/caipirissima.svg",
+  "credit": null,
+  "profil": {
+   "sauer": 3,
+   "suess": 2,
+   "fruchtig": 1
   },
   "basis": [
    "rum"
@@ -17454,6 +17597,65 @@ window.REZEPTE = [
    "fruchtig": 3,
    "sauer": 2,
    "herb": 1
+  },
+  "basis": [],
+  "stil": [
+   "alkoholfrei"
+  ]
+ },
+ {
+  "id": "alkoholfreier-kir-royal",
+  "name": "Alkoholfreier Kir Royal",
+  "kategorie": "alkoholfrei",
+  "glas": "Sektflöte",
+  "technik": "Bauen",
+  "staerke": 0,
+  "zeit": 2,
+  "geschmack": [
+   "fruchtig",
+   "spritzig"
+  ],
+  "beschreibung": "Johannisbeersirup mit alkoholfreiem Sekt aufgefüllt: tiefrot, prickelnd und festlich, perfekt zum Anstoßen ohne Alkohol.",
+  "garnitur": "Ein paar Johannisbeeren oder Brombeeren",
+  "zutaten": [
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Johannisbeersirup",
+    "v": 0
+   },
+   {
+    "m": 120,
+    "e": "ml",
+    "n": "Alkoholfreier Sekt (gekühlt)",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Johannisbeersirup in die gekühlte Sektflöte geben.",
+    "z": [
+     0
+    ]
+   },
+   {
+    "t": "Langsam mit alkoholfreiem Sekt auffüllen.",
+    "z": [
+     1
+    ]
+   },
+   {
+    "t": "Mit Beeren garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Alkoholfreie Variante nach gängigem Standardrezept, Mengen redaktionell festgelegt.",
+  "bild": "bilder/alkoholfreier-kir-royal.svg",
+  "credit": null,
+  "profil": {
+   "fruchtig": 3,
+   "suess": 2
   },
   "basis": [],
   "stil": [

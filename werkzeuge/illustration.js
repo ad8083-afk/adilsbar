@@ -27,7 +27,7 @@ const FARBEN = [
   [/basilikum/, "#6fa83a", .8, 3], [/minze/, "#8fbf5a", .4, 1], [/gurke/, "#a6cf7a", .5, 1],
   [/menthe.*grün|grüne crème de menthe/, "#1f9e4a", 1, 4], [/grüner chartreuse/, "#7fae2a", .9], [/gelber chartreuse/, "#e2c13a", .8],
   [/campari/, "#d4142a", 1, 3], [/aperol/, "#f2581b", 1, 3], [/violette/, "#8a6bc4", .8, 2],
-  [/cassis|brombeer/, "#5a0f2e", 1, 3], [/himbeer|cranberry|erdbeer|hibiskus|früchtetee/, "#c8203d", .9],
+  [/cassis|brombeer|johannisbeer/, "#5a0f2e", 1, 3], [/melone|midori/, "#7fd13a", 1, 3], [/himbeer|cranberry|erdbeer|hibiskus|früchtetee/, "#c8203d", .9],
   [/rotwein|traubensaft.*rot|roter traubensaft|portwein/, "#6e1426", 1], [/kirschlikör|cherry/, "#7d1022", 1],
   [/kaffee|cacao.*braun|crème de cacao \(braun\)/, "#2b160c", 1, 2], [/cola/, "#3a1a0c", 1, 2],
   [/irish cream/, "#c9a57a", .9], [/sahne|milch|kokoscreme|kokoslikör|ei\b|eigelb|frisches ei|butter/, "#f1e6cf", .95],
