@@ -6198,6 +6198,155 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "gibson",
+  "name": "Gibson",
+  "kategorie": "klassiker",
+  "glas": "Martiniglas",
+  "technik": "Rühren",
+  "staerke": 3,
+  "zeit": 3,
+  "geschmack": [
+   "herb",
+   "trocken"
+  ],
+  "beschreibung": "Ein sehr trockener Gin-Martini, garniert mit eingelegten Perlzwiebeln statt Olive: klar, kühl und mit feiner, würzig-saurer Note.",
+  "garnitur": "Zwei bis drei Perlzwiebeln am Spieß",
+  "zutaten": [
+   {
+    "m": 60,
+    "e": "ml",
+    "n": "Gin",
+    "v": 40
+   },
+   {
+    "m": 10,
+    "e": "ml",
+    "n": "Trockener Wermut",
+    "v": 18
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Martiniglas im Gefrierfach oder mit Eiswasser kühlen.",
+    "z": []
+   },
+   {
+    "t": "Gin und Wermut in ein Rührglas mit Eis geben.",
+    "z": [
+     0,
+     1
+    ]
+   },
+   {
+    "t": "Etwa 30 Sekunden kalt rühren.",
+    "z": []
+   },
+   {
+    "t": "In das gekühlte Glas abseihen und mit Perlzwiebeln am Spieß garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "bilder/gibson.svg",
+  "credit": null,
+  "profil": {
+   "herb": 3,
+   "salzig": 1
+  },
+  "basis": [
+   "gin"
+  ],
+  "stil": [
+   "klassiker"
+  ]
+ },
+ {
+  "id": "scofflaw",
+  "name": "Scofflaw",
+  "kategorie": "klassiker",
+  "glas": "Cocktailschale",
+  "technik": "Shaken",
+  "staerke": 2,
+  "zeit": 3,
+  "geschmack": [
+   "fruchtig",
+   "herb"
+  ],
+  "beschreibung": "Rye Whiskey mit trockenem Wermut, Zitrone und Grenadine: ein fruchtig-herber Klassiker aus der Prohibitionszeit, benannt nach den Verächtern des Alkoholverbots.",
+  "garnitur": "Orangenzeste",
+  "zutaten": [
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Rye Whiskey",
+    "v": 45
+   },
+   {
+    "m": 30,
+    "e": "ml",
+    "n": "Trockener Wermut",
+    "v": 18
+   },
+   {
+    "m": 20,
+    "e": "ml",
+    "n": "Frischer Zitronensaft",
+    "v": 0
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Grenadine",
+    "v": 0
+   },
+   {
+    "m": 1,
+    "e": "Spritzer",
+    "n": "Orange Bitters",
+    "v": 28,
+    "ml": 1
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Alle Zutaten in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "t": "Mit Eis kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "In die gekühlte Cocktailschale abseihen und mit Orangenzeste garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "bilder/scofflaw.svg",
+  "credit": null,
+  "profil": {
+   "fruchtig": 2,
+   "herb": 2,
+   "sauer": 2,
+   "suess": 1
+  },
+  "basis": [
+   "whiskey",
+   "wermut"
+  ],
+  "stil": [
+   "klassiker"
+  ]
+ },
+ {
   "id": "espresso-martini",
   "name": "Espresso Martini",
   "kategorie": "modern",
@@ -9734,6 +9883,100 @@ window.REZEPTE = [
   ],
   "stil": [
    "modern"
+  ]
+ },
+ {
+  "id": "tequila-sour",
+  "name": "Tequila Sour",
+  "kategorie": "modern",
+  "glas": "Tumbler",
+  "technik": "Shaken",
+  "staerke": 2,
+  "zeit": 4,
+  "geschmack": [
+   "sauer",
+   "frisch"
+  ],
+  "beschreibung": "Tequila mit Limette, Agavensirup und Eiweiß zu einem samtigen Sour geshakt: frisch, leicht süß und mit schöner Schaumkrone.",
+  "garnitur": "Einige Tropfen Angostura auf dem Schaum",
+  "zutaten": [
+   {
+    "m": 50,
+    "e": "ml",
+    "n": "Tequila Blanco",
+    "v": 40
+   },
+   {
+    "m": 25,
+    "e": "ml",
+    "n": "Frischer Limettensaft",
+    "v": 0
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Agavensirup",
+    "v": 0
+   },
+   {
+    "m": 1,
+    "e": "Stk",
+    "n": "Eiweiß",
+    "v": 0,
+    "ml": 25
+   },
+   {
+    "m": 2,
+    "e": "Spritzer",
+    "n": "Angostura Bitters",
+    "v": 44,
+    "ml": 1
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Tequila, Limettensaft, Agavensirup und Eiweiß in den Shaker geben.",
+    "z": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "t": "Erst ohne Eis kräftig shaken, damit das Eiweiß aufschäumt.",
+    "z": []
+   },
+   {
+    "t": "Eis dazugeben und noch einmal kräftig shaken.",
+    "z": []
+   },
+   {
+    "t": "In einen Tumbler auf frisches Eis abseihen.",
+    "z": []
+   },
+   {
+    "t": "Ein paar Tropfen Angostura auf den Schaum geben.",
+    "z": [
+     4
+    ]
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation. Enthält rohes Eiweiß.",
+  "bild": "bilder/tequila-sour.svg",
+  "credit": null,
+  "profil": {
+   "sauer": 3,
+   "suess": 1,
+   "cremig": 1
+  },
+  "basis": [
+   "tequila"
+  ],
+  "stil": [
+   "modern",
+   "exotisch"
   ]
  },
  {

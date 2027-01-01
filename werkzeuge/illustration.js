@@ -162,7 +162,7 @@ function merkmale(r) {
   const heiss = hat(r, /heiß|heißer kaffee|heiße milch|heißes wasser/) || /erhitzen|erwärmen|heiß servieren/.test(st);
   const crushed = /crushed|zerstoßen|gestoßen/.test(st);
   const saetze = r.schritte.map((x) => x.t.toLowerCase());
-  const eisImGlas = saetze.some((t) => /eis/.test(t) && !/shaker|rührglas|mixer|mixing/.test(t) && /glas|tumbler|becher|auf (frisches |viel )?(crushed )?eis|über eis|auf eiswürfel/.test(t))
+  const eisImGlas = saetze.some((t) => /eis/.test(t) && !/shaker|rührglas|mixer|mixing|kühl|eiswasser|gefrier/.test(t) && /glas|tumbler|becher|auf (frisches |viel )?(crushed )?eis|über eis|auf eiswürfel/.test(t))
     || saetze.some((t) => /(abseihen|gießen|abgießen).*(auf|über) (frisches |neues )?(crushed )?eis/.test(t));
   const eis = !heiss && (crushed || eisImGlas || (/highball|collins|hohes|kupfer|hurricane|tiki/.test(gl) && !/ohne eis/.test(st)));
   const perlend = hat(r, /soda|tonic|ginger|prosecco|sekt|champagner|cola|limonade/);
@@ -186,6 +186,7 @@ function garnituren(ga) {
     break;
   }
   if (/kirsch/.test(ga)) out.push({ t: "kirsche", n: /drei/.test(ga) ? 3 : 1 });
+  if (/zwiebel|olive/.test(ga)) out.push({ t: "spiess", c: /olive/.test(ga) ? "#7a8a2a" : "#f4f1e4" });
   if (/minz/.test(ga)) out.push({ t: "kraut", c: "#3f8f3a" });
   if (/basilikum/.test(ga)) out.push({ t: "kraut", c: "#2f7d32", gross: true });
   if (/ananas/.test(ga)) out.push({ t: "ananas" });
@@ -381,6 +382,13 @@ ${[[-30, -230], [0, -250], [28, -228]].map(([a, b]) => `<path d="M${x} ${ry - 17
       case "maracuja":
         vorn += `<g><circle cx="${ex}" cy="${ey - 34}" r="44" fill="#5a2a4a"/><circle cx="${ex}" cy="${ey - 34}" r="37" fill="#f3b21f"/>${Array.from({ length: 14 }, () => `<circle cx="${(ex + (rnd() - .5) * 50).toFixed(1)}" cy="${(ey - 34 + (rnd() - .5) * 50).toFixed(1)}" r="3.5" fill="#2a1a10"/>`).join("")}</g>`;
         break;
+      case "spiess": {
+        const x1 = cx - rx * .55, y1 = ry - 90, x2 = cx + rx * .15, y2 = ry + 90;
+        let d = `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#d9c39a" stroke-width="5" stroke-linecap="round"/>`;
+        for (let i = 0; i < 3; i++) { const t = .45 + i * .16, x = x1 + (x2 - x1) * t, y = y1 + (y2 - y1) * t; d += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="17" fill="${g.c}" stroke="${dunkel(g.c, .25)}" stroke-width="2"/><ellipse cx="${(x - 5).toFixed(1)}" cy="${(y - 6).toFixed(1)}" rx="5" ry="3.5" fill="#fff" opacity=".7"/>`; }
+        vorn += d;
+        break;
+      }
       case "staub": {
         let d = "";
         for (let i = 0; i < 60; i++) d += `<circle cx="${(cx + (rnd() * 2 - 1) * rx * .6).toFixed(1)}" cy="${(ry + (rnd() * 2 - 1) * f.rand.ry * .5 + (m.fuellY - ry)).toFixed(1)}" r="${(1 + rnd() * 2).toFixed(1)}" fill="${g.c}" opacity=".8"/>`;
