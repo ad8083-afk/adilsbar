@@ -6347,6 +6347,145 @@ window.REZEPTE = [
   ]
  },
  {
+  "id": "alaska",
+  "name": "Alaska",
+  "kategorie": "klassiker",
+  "glas": "Cocktailschale",
+  "technik": "Rühren",
+  "staerke": 3,
+  "zeit": 3,
+  "geschmack": [
+   "herb",
+   "würzig"
+  ],
+  "beschreibung": "Gin mit gelbem Chartreuse und einem Spritzer Orange Bitters: goldgelb, kräuterwürzig und elegant, ein Klassiker aus den 1910er-Jahren.",
+  "garnitur": "Zitronenzeste",
+  "zutaten": [
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Gin",
+    "v": 40
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Gelber Chartreuse",
+    "v": 40
+   },
+   {
+    "m": 2,
+    "e": "Spritzer",
+    "n": "Orange Bitters",
+    "v": 28,
+    "ml": 1
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Gin, Chartreuse und Orange Bitters in ein Rührglas mit Eis geben.",
+    "z": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Etwa 30 Sekunden kalt rühren.",
+    "z": []
+   },
+   {
+    "t": "In die gekühlte Cocktailschale abseihen und mit Zitronenzeste garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "bilder/alaska.svg",
+  "credit": null,
+  "profil": {
+   "herb": 2,
+   "wuerzig": 3,
+   "suess": 1
+  },
+  "basis": [
+   "gin",
+   "likoer"
+  ],
+  "stil": [
+   "klassiker"
+  ]
+ },
+ {
+  "id": "japanese-cocktail",
+  "name": "Japanese Cocktail",
+  "kategorie": "klassiker",
+  "glas": "Coupette",
+  "technik": "Rühren",
+  "staerke": 3,
+  "zeit": 3,
+  "geschmack": [
+   "süß",
+   "würzig"
+  ],
+  "beschreibung": "Cognac mit Mandelsirup und Bitters: einer der ältesten Cocktails überhaupt, 1862 von Jerry Thomas veröffentlicht, nussig, rund und mild.",
+  "garnitur": "Zitronenzeste",
+  "zutaten": [
+   {
+    "m": 60,
+    "e": "ml",
+    "n": "Cognac",
+    "v": 40
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Mandelsirup (Orgeat)",
+    "v": 0
+   },
+   {
+    "m": 2,
+    "e": "Spritzer",
+    "n": "Angostura Bitters",
+    "v": 44,
+    "ml": 1
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Cognac, Mandelsirup und Bitters in ein Rührglas mit Eis geben.",
+    "z": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Etwa 30 Sekunden kalt rühren.",
+    "z": []
+   },
+   {
+    "t": "In die gekühlte Coupette abseihen und mit Zitronenzeste garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "bilder/japanese-cocktail.svg",
+  "credit": null,
+  "profil": {
+   "suess": 2,
+   "wuerzig": 2,
+   "herb": 1
+  },
+  "basis": [
+   "brandy"
+  ],
+  "stil": [
+   "klassiker"
+  ]
+ },
+ {
   "id": "espresso-martini",
   "name": "Espresso Martini",
   "kategorie": "modern",
@@ -15770,6 +15909,80 @@ window.REZEPTE = [
   ],
   "stil": [
    "longdrink"
+  ]
+ },
+ {
+  "id": "mexican-mule",
+  "name": "Mexican Mule",
+  "kategorie": "longdrink",
+  "glas": "Kupferbecher",
+  "technik": "Bauen",
+  "staerke": 1,
+  "zeit": 2,
+  "geschmack": [
+   "würzig",
+   "frisch"
+  ],
+  "beschreibung": "Der Moscow Mule mit Tequila statt Wodka: Ginger Beer und frische Limette im eiskalten Kupferbecher, scharf, frisch und mit Agavennote.",
+  "garnitur": "Limettenspalte und Minzzweig",
+  "zutaten": [
+   {
+    "m": 45,
+    "e": "ml",
+    "n": "Tequila Blanco",
+    "v": 40
+   },
+   {
+    "m": 15,
+    "e": "ml",
+    "n": "Frischer Limettensaft",
+    "v": 0
+   },
+   {
+    "m": 120,
+    "e": "ml",
+    "n": "Ginger Beer",
+    "v": 0
+   }
+  ],
+  "schritte": [
+   {
+    "t": "Kupferbecher mit Eiswürfeln füllen.",
+    "z": []
+   },
+   {
+    "t": "Tequila und Limettensaft dazugeben.",
+    "z": [
+     0,
+     1
+    ]
+   },
+   {
+    "t": "Mit Ginger Beer auffüllen und kurz umrühren.",
+    "z": [
+     2
+    ]
+   },
+   {
+    "t": "Mit Limettenspalte und Minzzweig garnieren.",
+    "z": []
+   }
+  ],
+  "quelle": "Standardrezept",
+  "hinweis": "Bekannter Klassiker außerhalb der IBA-Liste, Mengen nach gängiger Spezifikation.",
+  "bild": "bilder/mexican-mule.svg",
+  "credit": null,
+  "profil": {
+   "wuerzig": 2,
+   "sauer": 2,
+   "fruchtig": 1
+  },
+  "basis": [
+   "tequila"
+  ],
+  "stil": [
+   "longdrink",
+   "exotisch"
   ]
  },
  {
